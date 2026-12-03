@@ -1,0 +1,862 @@
+[
+  {
+    "id": "man",
+    "name": "Мала академія наук України",
+    "url": "https://man.gov.ua/contests",
+    "kind": "Державна",
+    "description": "Національні та міжнародні учнівські конкурси, олімпіади й наукові програми.",
+    "adapter": "man",
+    "reviewed": "2026-12-02",
+    "discovery": "olympiad",
+    "monitor": true,
+    "indices": [
+      "https://man.gov.ua/all-ukrainian-olympiads",
+      "https://man.gov.ua/about/news"
+    ]
+  },
+  {
+    "id": "nenc",
+    "name": "НЕНЦ МОН України",
+    "url": "https://nenc.gov.ua/?page_id=52674",
+    "kind": "Державна",
+    "description": "Учнівські конкурси з природничих наук та екології.",
+    "adapter": "nenc",
+    "reviewed": "2026-12-02",
+    "monitor": true,
+    "indices": [
+      "https://nenc.gov.ua/"
+    ]
+  },
+  {
+    "id": "nss",
+    "name": "National Space Society",
+    "url": "https://isdc.nss.org/nss-space-settlement-contest/",
+    "kind": "Міжнародна",
+    "description": "Наукові та інженерні змагання з космічної тематики.",
+    "adapter": "nss",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "prometheus",
+    "name": "Prometheus",
+    "url": "https://prometheus.org.ua/",
+    "kind": "Освітня платформа",
+    "description": "Українська платформа відкритих онлайн-курсів.",
+    "adapter": "prometheus",
+    "reviewed": "2026-12-02",
+    "check_courses": true
+  },
+  {
+    "id": "olimpis",
+    "name": "Олімпіс",
+    "url": "https://www.olimpis.com.ua/ua/konkurs-z-ukrainskoi-movi/dati-konkursu",
+    "kind": "Приватна",
+    "description": "Дистанційні предметні конкурси для учнів.",
+    "adapter": "olimpis",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "code",
+    "name": "CodeAI",
+    "url": "https://code.org/en-US/hour-of-ai",
+    "kind": "Міжнародна",
+    "description": "Відкриті навчальні завдання з інформатики та ШІ.",
+    "adapter": "code",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "uoi",
+    "name": "Ukrainian Olympiad in Informatics",
+    "url": "https://ai.uoi.ua/",
+    "kind": "Громадська",
+    "description": "Інформація про всеукраїнські учнівські олімпіади з інформатики та ШІ.",
+    "adapter": "uoi",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "bober",
+    "name": "Бобер",
+    "url": "https://bober.in.ua/bober-2026/",
+    "kind": "Громадська",
+    "description": "Міжнародний учнівський конкурс з інформатики та обчислювального мислення.",
+    "adapter": "bober",
+    "reviewed": "2026-12-02",
+    "monitor": true,
+    "indices": [
+      "https://bober.in.ua/"
+    ]
+  },
+  {
+    "id": "teens",
+    "name": "Teens in AI",
+    "url": "https://www.teensinai.com/global-ai-techathon/",
+    "kind": "Міжнародна",
+    "description": "Програми та хакатони зі штучного інтелекту для підлітків.",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "upshift",
+    "name": "UPSHIFT Україна",
+    "url": "https://upshiftukraine.org/",
+    "kind": "Міжнародна",
+    "description": "Молодіжна програма соціальних інновацій із регіональними наборами.",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "tech",
+    "name": "Technovation",
+    "url": "https://my.technovation.org/register",
+    "kind": "Міжнародна",
+    "description": "Технологічна програма для дівчат, які створюють суспільно корисні проєкти.",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "ugs",
+    "name": "Ukraine Global Scholars",
+    "url": "https://ugs.foundation/applying-to-ugs/",
+    "kind": "Освітній фонд",
+    "description": "Супровід українських старшокласників у вступі до шкіл-пансіонів та університетів за кордоном.",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "flex",
+    "name": "FLEX Global",
+    "url": "https://www.discoverflexglobal.org/apply-to-flex",
+    "kind": "Міжнародна",
+    "description": "Програма шкільного обміну США, відбір адмініструє American Councils.",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "mon",
+    "name": "Міністерство освіти і науки України",
+    "url": "https://mon.gov.ua/",
+    "kind": "Державна",
+    "description": "Накази, положення й новини учнівських олімпіад.",
+    "reviewed": "2026-12-02",
+    "monitor": true
+  },
+  {
+    "id": "aplus",
+    "name": "Освітній холдинг А+",
+    "url": "https://aplus.ua/",
+    "kind": "Приватна",
+    "description": "Українська мережа закладів освіти.",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "genius",
+    "name": "GENIUS Olympiad",
+    "url": "https://geniusolympiad.org/",
+    "kind": "Міжнародна",
+    "description": "Міжнародний конкурс учнівських проєктів, зокрема з екології.",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "kpi",
+    "name": "КПІ ім. Ігоря Сікорського",
+    "url": "https://kpi.ua/",
+    "kind": "Університет",
+    "description": "Університетський сайт із новинами та анонсами.",
+    "reviewed": "2026-12-02",
+    "discovery": "olympiad",
+    "index": "https://kpi.ua/olimp",
+    "monitor": true,
+    "indices": [
+      "https://kpi.ua/olimp",
+      "https://kpi.ua/tv"
+    ],
+    "check_courses": true
+  },
+  {
+    "id": "kai",
+    "name": "Київський авіаційний інститут",
+    "url": "https://nau.edu.ua/",
+    "kind": "Університет",
+    "description": "Новини й освітні ініціативи авіаційного університету.",
+    "reviewed": "2026-12-02",
+    "discovery": "olympiad"
+  },
+  {
+    "id": "knu",
+    "name": "КНУ імені Тараса Шевченка",
+    "url": "https://knu.ua/",
+    "kind": "Університет",
+    "description": "Університетські анонси, освітні програми та профорієнтація.",
+    "reviewed": "2026-12-02",
+    "discovery": "olympiad",
+    "index": "https://csc.knu.ua/uk/",
+    "monitor": true,
+    "indices": [
+      "https://csc.knu.ua/uk/"
+    ]
+  },
+  {
+    "id": "naurok",
+    "name": "На Урок",
+    "url": "https://naurok.com.ua/olimpiada",
+    "kind": "Приватна",
+    "description": "Всеукраїнська інтернет-олімпіада з різних предметів.",
+    "reviewed": "2026-12-02",
+    "discovery": "naurok"
+  },
+  {
+    "id": "vseosvita",
+    "name": "Всеосвіта",
+    "url": "https://vseosvita.ua/olympiad",
+    "kind": "Приватна",
+    "description": "Каталог онлайн-конкурсів та олімпіад платформи.",
+    "reviewed": "2026-12-02",
+    "discovery": "vseosvita",
+    "featured": "https://vseosvita.ua/olympiad/s61"
+  },
+  {
+    "id": "fll",
+    "name": "FIRST LEGO League",
+    "url": "https://firstlegoleague.org/",
+    "kind": "Міжнародна",
+    "description": "Міжнародна освітня програма з робототехніки.",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "wro",
+    "name": "World Robot Olympiad",
+    "url": "https://wro-association.org/",
+    "kind": "Міжнародна",
+    "description": "Міжнародна мережа учнівських змагань із робототехніки.",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "erasmus",
+    "name": "Erasmus+",
+    "url": "https://erasmus-plus.ec.europa.eu/",
+    "kind": "Міжнародна",
+    "description": "Програми ЄС у сфері освіти, молоді та мобільності.",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "house",
+    "name": "House of Europe",
+    "url": "https://houseofeurope.org.ua/",
+    "kind": "Міжнародна",
+    "description": "Можливості міжнародного обміну та професійного розвитку.",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "uyf",
+    "name": "Український молодіжний фонд",
+    "url": "https://uyf.gov.ua/",
+    "kind": "Державна",
+    "description": "Конкурси підтримки молодіжних ініціатив.",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "unesco",
+    "name": "UNESCO IBE",
+    "url": "https://www.ibe.unesco.org/",
+    "kind": "Міжнародна",
+    "description": "Міжнародне бюро освіти ЮНЕСКО.",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "girls",
+    "name": "Girls Who Code",
+    "url": "https://girlswhocode.com/",
+    "kind": "Міжнародна",
+    "description": "Освітні програми з програмування для дівчат.",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "esa",
+    "name": "ESA Education",
+    "url": "https://education.esa.int/",
+    "kind": "Міжнародна",
+    "description": "Освітні матеріали й програми Європейської космічної агенції.",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "science-buddies",
+    "name": "Science Buddies",
+    "url": "https://www.sciencebuddies.org/",
+    "kind": "Міжнародна",
+    "description": "Навчальні матеріали й ідеї учнівських дослідницьких проєктів.",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "unicef",
+    "name": "UNICEF Україна",
+    "url": "https://www.unicef.org/ukraine/",
+    "kind": "Міжнародна",
+    "description": "Звіти, проєкти й програми для дітей та молоді.",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "edera",
+    "name": "EdEra",
+    "url": "https://ed-era.com/",
+    "kind": "Освітня платформа",
+    "description": "Українська студія онлайн-освіти.",
+    "reviewed": "2026-12-02",
+    "check_courses": true
+  },
+  {
+    "id": "kangaroo",
+    "name": "Математичний конкурс «Кенгуру»",
+    "url": "https://www.kangaroo.com.ua/",
+    "kind": "Громадська",
+    "description": "Всеукраїнський і міжнародний етапи конкурсу математичних задач.",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "ingenium",
+    "name": "inGENium",
+    "url": "https://ingenium.org.ua/",
+    "kind": "Університетська ініціатива",
+    "description": "Інженерна олімпіада КАІ, Освітнього холдингу А+ та Архітектурно-інженерного колегіуму А+.",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "diia",
+    "name": "Дія.Освіта",
+    "url": "https://osvita.diia.gov.ua/courses",
+    "kind": "Державна",
+    "description": "Освітні серіали, цифрові навички й профорієнтація.",
+    "reviewed": "2026-12-02",
+    "discovery": "diia",
+    "check_courses": true
+  },
+  {
+    "id": "harvard",
+    "name": "Harvard CS50",
+    "url": "https://cs50.harvard.edu/scratch/courses/",
+    "kind": "Університет",
+    "description": "Відкриті курси з інформатики, програмування й даних.",
+    "reviewed": "2026-12-02",
+    "discovery": "harvard",
+    "check_courses": true
+  },
+  {
+    "id": "oa",
+    "name": "Острозька академія",
+    "url": "https://olimp.oa.edu.ua/?lang=uk",
+    "kind": "Університет",
+    "description": "Офіційний портал університетських олімпіад.",
+    "reviewed": "2026-12-02",
+    "discovery": "olympiad",
+    "monitor": true
+  },
+  {
+    "id": "lpnu",
+    "name": "Львівська політехніка",
+    "url": "https://lpnu.ua/inntspko/olimpiada-dlia-shkoliariv-maibutnie-z-politekhnikoiu",
+    "kind": "Університет",
+    "description": "Предметні олімпіади для школярів.",
+    "reviewed": "2026-12-02",
+    "discovery": "olympiad",
+    "monitor": true
+  },
+  {
+    "id": "karazin",
+    "name": "ХНУ імені В. Н. Каразіна",
+    "url": "https://rbecs.karazin.ua/?lang=ua&page_id=6461",
+    "kind": "Університет",
+    "description": "Оголошення про радіоолімпіаду та матеріали факультету.",
+    "reviewed": "2026-12-02",
+    "discovery": "olympiad"
+  },
+  {
+    "id": "fcc",
+    "name": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/learn/",
+    "kind": "Освітня платформа",
+    "description": "Відкриті практичні програми з веброзробки.",
+    "reviewed": "2026-12-02",
+    "check_courses": true
+  },
+  {
+    "id": "khan",
+    "name": "Khan Academy",
+    "url": "https://www.khanacademy.org/computing",
+    "kind": "Освітня платформа",
+    "description": "Відкриті уроки з інформатики та веброзробки.",
+    "reviewed": "2026-12-02",
+    "check_courses": true
+  },
+  {
+    "id": "ophs",
+    "name": "Open Physics High School",
+    "url": "https://www.ophs-intolymp.org/uk/",
+    "kind": "Міжнародна",
+    "description": "Офіційний сайт міжнародної олімпіади з фізики.",
+    "reviewed": "2026-12-02",
+    "discovery": "olympiad"
+  },
+  {
+    "id": "uoi-news",
+    "name": "Всеукраїнські олімпіади з інформатики",
+    "url": "https://uoi.ua/news/uoi2027-registration",
+    "kind": "Громадська",
+    "description": "Календар та регіональні оголошення олімпіади з інформатики.",
+    "reviewed": "2026-12-02",
+    "discovery": "olympiad",
+    "monitor": true,
+    "indices": [
+      "https://uoi.ua/news",
+      "https://uoi.ua/calendar"
+    ]
+  },
+  {
+    "id": "kman",
+    "name": "Київська МАН",
+    "url": "https://kman.kyiv.ua/",
+    "kind": "Державна",
+    "description": "Оголошення київського відділення МАН.",
+    "reviewed": "2026-12-02",
+    "discovery": "olympiad",
+    "scope": "regional",
+    "monitor": true
+  },
+  {
+    "id": "man-lviv",
+    "name": "Львівська обласна МАН",
+    "url": "https://oman.lviv.ua/olimpiady-2026/",
+    "kind": "Державна",
+    "description": "Графіки обласних та районних етапів, регіональні координатори.",
+    "discovery": "olympiad",
+    "scope": "regional",
+    "reviewed": "2026-12-02",
+    "monitor": true
+  },
+  {
+    "id": "knu-mechmat",
+    "name": "Механіко-математичний факультет КНУ",
+    "url": "https://mechmat.knu.ua/golovna/abiturientu/olimpiada-dlya-abituriyentiv/",
+    "kind": "Університет",
+    "description": "Олімпіади з математики для абітурієнтів КНУ.",
+    "discovery": "olympiad",
+    "reviewed": "2026-12-02",
+    "monitor": true
+  },
+  {
+    "id": "lpml",
+    "name": "Львівський фізико-математичний ліцей",
+    "url": "https://www.lpml.com.ua/",
+    "kind": "Освітня установа",
+    "description": "Новини ліцею і математичні змагання.",
+    "discovery": "olympiad",
+    "reviewed": "2026-12-02",
+    "monitor": true
+  },
+  {
+    "id": "vsho",
+    "name": "Всеукраїнська школа онлайн",
+    "url": "https://lms.e-school.net.ua/",
+    "kind": "Державна",
+    "description": "Курси та відеоуроки, згруповані за шкільними класами.",
+    "reviewed": "2026-12-02",
+    "discovery": "school"
+  },
+  {
+    "id": "atcoder",
+    "name": "AtCoder",
+    "url": "https://atcoder.jp/contests/",
+    "kind": "Міжнародна",
+    "description": "Відкриті раунди з алгоритмічного програмування.",
+    "reviewed": "2026-12-02",
+    "discovery": "atcoder"
+  },
+  {
+    "id": "crest",
+    "name": "CREST Olympiads",
+    "url": "https://www.crestolympiads.com/exam-schedule",
+    "kind": "Міжнародна",
+    "description": "Міжнародні онлайн-олімпіади з різних предметів.",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "woa",
+    "name": "World Olympiads Association",
+    "url": "https://www.worldolympiads.org/international-registration",
+    "kind": "Міжнародна",
+    "description": "Пряма реєстрація на міжнародні онлайн-олімпіади.",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "gyso",
+    "name": "Global Youth Science Olympiad",
+    "url": "https://gysolympiad.com/",
+    "kind": "Міжнародна",
+    "description": "Міжнародні предметні змагання для учнів і студентів.",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "bowseat",
+    "name": "Bow Seat",
+    "url": "https://bowseat.org/programs/blue-planet-awareness-contest/contest-overview/",
+    "kind": "Міжнародна",
+    "description": "Творчий конкурс для підлітків з різних країн.",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "w8b",
+    "name": "Population Education",
+    "url": "https://www.worldof8billion.org/video-contest/faqs/",
+    "kind": "Міжнародна",
+    "description": "Міжнародний учнівський відеоконкурс.",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "blue-ocean",
+    "name": "Blue Ocean Student Entrepreneurs",
+    "url": "https://blueoceancompetition.org/compete/",
+    "description": "Глобальний конкурс шкільних підприємницьких відеопітчів.",
+    "kind": "Міжнародна",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "diamond",
+    "name": "University of Delaware · Horn Entrepreneurship",
+    "url": "https://horn.udel.edu/participant-toolkit-2627",
+    "description": "Міжнародний конкурс бізнес- та соціальних проєктів.",
+    "kind": "Міжнародна",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "fykos",
+    "name": "FYKOS · Карлів університет",
+    "url": "https://fykos.org/events/fykos",
+    "description": "Заочна фізична олімпіада для школярів.",
+    "kind": "Міжнародна",
+    "reviewed": "2026-12-02",
+    "monitor": true,
+    "scope": "global"
+  },
+  {
+    "id": "fyziklani",
+    "name": "Fyziklani · Карлів університет",
+    "url": "https://fyziklani.org/",
+    "description": "Міжнародні командні фізичні змагання.",
+    "kind": "Міжнародна",
+    "reviewed": "2026-12-02",
+    "monitor": true,
+    "scope": "global"
+  },
+  {
+    "id": "earth-prize",
+    "name": "The Earth Foundation",
+    "url": "https://www.theearthprize.org/competition",
+    "description": "Міжнародний учнівський конкурс екологічних ідей.",
+    "kind": "Міжнародна",
+    "reviewed": "2026-12-02",
+    "monitor": true,
+    "scope": "global"
+  },
+  {
+    "id": "man-kyiv-oblast",
+    "name": "Київська обласна МАН",
+    "url": "https://kyivobl-man.in.ua/reyestratsiya-uchasnykiv-i-etapu-vseukrayinskyh-uchnivskyh-olimpiad/",
+    "reviewed": "2026-12-02",
+    "description": "Офіційні оголошення, правила й розклади змагань.",
+    "kind": "Освітнє джерело",
+    "monitor": true,
+    "scope": "regional",
+    "regions": [
+      "Київська"
+    ]
+  },
+  {
+    "id": "man-rivne",
+    "name": "Рівненська обласна МАН",
+    "url": "https://man.rv.ua/olympics_news",
+    "reviewed": "2026-12-02",
+    "description": "Офіційні оголошення, правила й розклади змагань.",
+    "kind": "Освітнє джерело",
+    "monitor": true,
+    "scope": "regional",
+    "regions": [
+      "Рівненська"
+    ]
+  },
+  {
+    "id": "man-poltava",
+    "name": "Полтавське територіальне відділення МАН",
+    "url": "https://poltava.man.gov.ua/",
+    "reviewed": "2026-12-02",
+    "description": "Офіційні оголошення, правила й розклади змагань.",
+    "kind": "Освітнє джерело",
+    "monitor": true,
+    "scope": "regional",
+    "regions": [
+      "Полтавська"
+    ]
+  },
+  {
+    "id": "volyn-olympics",
+    "name": "Волинський ІППО",
+    "url": "https://vippo.org.ua/index.php?pagename=olimpiada",
+    "reviewed": "2026-12-02",
+    "description": "Офіційні оголошення, правила й розклади змагань.",
+    "kind": "Освітнє джерело",
+    "monitor": true,
+    "scope": "regional",
+    "regions": [
+      "Волинська"
+    ]
+  },
+  {
+    "id": "man-kharkiv",
+    "name": "Харківська обласна МАН",
+    "url": "https://khom.org.ua/%D0%BE%D0%BB%D1%96%D0%BC%D0%BF%D1%96%D0%B0%D0%B4%D0%B8/",
+    "reviewed": "2026-12-02",
+    "description": "Офіційні оголошення, правила й розклади змагань.",
+    "kind": "Освітнє джерело",
+    "monitor": true,
+    "scope": "regional",
+    "regions": [
+      "Харківська"
+    ]
+  },
+  {
+    "id": "man-chernihiv",
+    "name": "Чернігівська МАН",
+    "url": "https://chernihiv-man.com/",
+    "reviewed": "2026-12-02",
+    "description": "Офіційні оголошення, правила й розклади змагань.",
+    "kind": "Освітнє джерело",
+    "monitor": true,
+    "scope": "regional",
+    "regions": [
+      "Чернігівська"
+    ]
+  },
+  {
+    "id": "odesa-don",
+    "name": "Департамент освіти Одеси",
+    "url": "https://osvita-omr.gov.ua/",
+    "reviewed": "2026-12-02",
+    "description": "Офіційні оголошення, правила й розклади змагань.",
+    "kind": "Освітнє джерело",
+    "monitor": true,
+    "scope": "regional",
+    "regions": [
+      "Одеська"
+    ],
+    "indices": [
+      "https://osvita-omr.gov.ua/diialnist/napriamky-roboty/olimpiady-ta-konkursy/"
+    ]
+  },
+  {
+    "id": "khmelnytskyi-don",
+    "name": "Департамент освіти Хмельницького",
+    "url": "https://osvita.khm.gov.ua/16-veresnya-rozpochynayetsya-reyestracziya-na-i-etap-vseukrayinskyh-uchnivskyh-olimpiad/",
+    "reviewed": "2026-12-02",
+    "description": "Офіційні оголошення, правила й розклади змагань.",
+    "kind": "Освітнє джерело",
+    "monitor": true,
+    "scope": "regional",
+    "regions": [
+      "Хмельницька"
+    ]
+  },
+  {
+    "id": "cherkasy-ippo",
+    "name": "Черкаський обласний ІПОПП",
+    "url": "https://oipopp.ed-sp.net/",
+    "reviewed": "2026-12-02",
+    "description": "Офіційні оголошення, правила й розклади змагань.",
+    "kind": "Освітнє джерело",
+    "monitor": true,
+    "scope": "regional",
+    "regions": [
+      "Черкаська"
+    ]
+  },
+  {
+    "id": "kyiv-math",
+    "name": "Математичні олімпіади в Києві",
+    "url": "https://matholymp.com.ua/",
+    "reviewed": "2026-12-02",
+    "description": "Офіційні оголошення, правила й розклади змагань.",
+    "kind": "Освітнє джерело",
+    "monitor": true,
+    "scope": "regional",
+    "regions": [
+      "м. Київ"
+    ]
+  },
+  {
+    "id": "math-workshop",
+    "name": "Математична майстерня",
+    "url": "https://olimp.free-lib.com/",
+    "reviewed": "2026-12-02",
+    "description": "Офіційні оголошення, правила й розклади змагань.",
+    "kind": "Освітнє джерело",
+    "monitor": true
+  },
+  {
+    "id": "karazin-admissions",
+    "name": "Каразінський університет · вступ",
+    "url": "https://start.karazin.ua/",
+    "reviewed": "2026-12-02",
+    "description": "Оголошення, календар і правила участі.",
+    "kind": "Університет",
+    "monitor": true
+  },
+  {
+    "id": "oa-admissions",
+    "name": "Острозька академія · календар вступника",
+    "url": "https://vstup.oa.edu.ua/kalendar",
+    "reviewed": "2026-12-02",
+    "description": "Оголошення, календар і правила участі.",
+    "kind": "Університет",
+    "monitor": true
+  },
+  {
+    "id": "ua-genius",
+    "name": "GENIUS Olympiad Ukraine",
+    "url": "https://ukraine.geniusolympiad.org/",
+    "reviewed": "2026-12-02",
+    "description": "Оголошення, календар і правила участі.",
+    "kind": "Національна",
+    "monitor": true
+  },
+  {
+    "id": "isef-ua",
+    "name": "ISEF Ukraine",
+    "url": "https://isef-ukraine.com/",
+    "reviewed": "2026-12-02",
+    "description": "Оголошення, календар і правила участі.",
+    "kind": "Національна",
+    "monitor": true
+  },
+  {
+    "id": "imo",
+    "name": "International Mathematical Olympiad",
+    "url": "https://www.imo-official.org/",
+    "reviewed": "2026-12-02",
+    "description": "Оголошення, календар і правила участі.",
+    "kind": "Міжнародна",
+    "monitor": true,
+    "scope": "global"
+  },
+  {
+    "id": "ioi",
+    "name": "International Olympiad in Informatics",
+    "url": "https://ioinformatics.org/",
+    "reviewed": "2026-12-02",
+    "description": "Оголошення, календар і правила участі.",
+    "kind": "Міжнародна",
+    "monitor": true,
+    "scope": "global"
+  },
+  {
+    "id": "ioai",
+    "name": "International Olympiad in AI",
+    "url": "https://ioai-official.org/",
+    "reviewed": "2026-12-02",
+    "description": "Оголошення, календар і правила участі.",
+    "kind": "Міжнародна",
+    "monitor": true,
+    "scope": "global"
+  },
+  {
+    "id": "purple-comet",
+    "name": "Purple Comet! Math Meet",
+    "url": "https://www.purplecomet.org/",
+    "reviewed": "2026-12-02",
+    "description": "Оголошення, календар і правила участі.",
+    "kind": "Міжнародна",
+    "monitor": true,
+    "scope": "global"
+  },
+  {
+    "id": "regeneron-isef",
+    "name": "Regeneron ISEF",
+    "url": "https://www.societyforscience.org/isef/",
+    "reviewed": "2026-12-02",
+    "description": "Оголошення, календар і правила участі.",
+    "kind": "Міжнародна",
+    "monitor": true,
+    "scope": "global"
+  },
+  {
+    "id": "youtube-vsho",
+    "name": "Всеукраїнська школа онлайн · YouTube",
+    "url": "https://www.youtube.com/channel/UCqSeppXKUO6x8FSCWiMD1zA",
+    "reviewed": "2026-12-02",
+    "kind": "YouTube",
+    "youtube": "UCqSeppXKUO6x8FSCWiMD1zA",
+    "description": "Офіційний канал. Перевіряється через публічну ленту або YouTube Data API."
+  },
+  {
+    "id": "youtube-prometheus",
+    "name": "Prometheus · YouTube",
+    "url": "https://www.youtube.com/channel/UCp_ZjjvKE_lScv09caE6z3A",
+    "reviewed": "2026-12-02",
+    "kind": "YouTube",
+    "youtube": "UCp_ZjjvKE_lScv09caE6z3A",
+    "description": "Офіційний канал. Перевіряється через публічну ленту або YouTube Data API."
+  },
+  {
+    "id": "youtube-kpi",
+    "name": "КПІ ім. Ігоря Сікорського · YouTube",
+    "url": "https://www.youtube.com/channel/UCv_nvsITutJMu4F3V7WJZng",
+    "reviewed": "2026-12-02",
+    "kind": "YouTube",
+    "youtube": "UCv_nvsITutJMu4F3V7WJZng",
+    "description": "Офіційний канал. Перевіряється через публічну ленту або YouTube Data API."
+  },
+  {
+    "id": "youtube-search",
+    "name": "Пошук YouTube Data API",
+    "url": "https://developers.google.com/youtube/v3/docs/search/list",
+    "kind": "YouTube",
+    "youtubeSearch": true,
+    "description": "Пошук оголошень із посиланнями на перевірені сайти. Потребує ключа API."
+  },
+  {
+    "id": "waterloo",
+    "name": "University of Waterloo · CEMC",
+    "url": "https://cemc.uwaterloo.ca/contests",
+    "reviewed": "2026-12-02",
+    "description": "Офіційний календар міжнародних шкільних змагань з математики та програмування.",
+    "kind": "Університет",
+    "adapter": "waterloo",
+    "scope": "global"
+  },
+  {
+    "id": "happy-paw",
+    "name": "Happy Paw · Біоетика",
+    "url": "https://happypaw.ua/ua/bioethics/contests",
+    "kind": "Громадська організація",
+    "description": "Шкільні конкурси й творчі завдання з біоетики.",
+    "adapter": "happy_paw",
+    "monitor": true,
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "kotsiubynske",
+    "name": "Відділ освіти Коцюбинської громади",
+    "url": "https://osvitakotsiubynske.gov.ua/?page_id=445",
+    "kind": "Регіональна",
+    "description": "Оголошення шкільних олімпіад і регіональних етапів.",
+    "monitor": true,
+    "scope": "regional",
+    "regions": [
+      "Київська"
+    ],
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "kryvyi-rih",
+    "name": "Департамент освіти і науки Криворізької міськради",
+    "url": "https://don.kr.ua/olimpiady/",
+    "kind": "Регіональна",
+    "description": "Терміни та умови шкільних олімпіад міста.",
+    "monitor": true,
+    "scope": "regional",
+    "regions": [
+      "Дніпропетровська"
+    ],
+    "reviewed": "2026-12-02"
+  }
+]

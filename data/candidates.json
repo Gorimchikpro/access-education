@@ -1,0 +1,944 @@
+[
+  {
+    "url": "https://rbecs.karazin.ua/wp-content/uploads/2024/01/announceRadioolimpiad.pdf",
+    "title": "Об’ява щодо олімпіади",
+    "source": "karazin",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://rbecs.karazin.ua/wp-content/uploads/2024/01/announceRadioolimpiad.jpg",
+    "title": "Об’ява щодо олімпіади в форматі jpg",
+    "source": "karazin",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://rbecs.karazin.ua/wp-content/uploads/2024/03/Results_younger.pdf",
+    "title": "Результати олімпіади (молодша група).",
+    "source": "karazin",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://rbecs.karazin.ua/wp-content/uploads/2024/03/Results_older.pdf",
+    "title": "Результати олімпіади (старша група).",
+    "source": "karazin",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://rbecs.karazin.ua/?page_id=7071",
+    "title": "Радіоолімпіада 2026",
+    "source": "karazin",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://rbecs.karazin.ua/?p=7547",
+    "title": "Радіофак на конкурсі «Альма Матер»",
+    "source": "karazin",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://csc.knu.ua/uk/olympiads",
+    "title": "Олімпіади",
+    "source": "knu",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://man.gov.ua/all-ukrainian-olympiads",
+    "title": "Всеукраїнські учнівські олімпіади та турніри",
+    "source": "man",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://man.gov.ua/contests/olympiad/konkurs-zahist-naukovo-doslidnicskih-robit-uchniv-chleniv-man",
+    "title": "Конкурс-захист науково-дослідницьких робіт",
+    "source": "man",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://man.gov.ua/contests/vseukrayinsskij-konkurs-molodizhnih-naukovo-tehnichnih-proyektiv-inventorua",
+    "title": "Конкурс науково-технічних проєктів «InventorUA»",
+    "source": "man",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://man.gov.ua/all-ukrainian-olympiads?category=teachers",
+    "title": "Всеукраїнські учнівські олімпіади та турніри",
+    "source": "man",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://nenc.gov.ua/wp-content/uploads/2026/09/2026-09-289.pdf",
+    "title": "Проведення Всеукраїнської інтернет-олімпіади «Крок до знань» у 2026/2027 навчальному році",
+    "source": "nenc",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://nenc.gov.ua/wp-content/uploads/2026/03/2026-03-95.pdf",
+    "title": "ІІ етап Всеукраїнського конкурсу проєктів озеленення «Культура домівки» у 2026 році",
+    "source": "nenc",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://nenc.gov.ua/wp-content/uploads/2026/09/Krok_do_znan2027.pdf",
+    "title": "Положення про організацію і проведення Всеукраїнської інтернет-олімпіади “Крок до знань” у 2026/2027 навчальному році",
+    "source": "nenc",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://nenc.gov.ua/?page_id=48340",
+    "title": "Олімпіада Київського національного університету імені Тараса Шевченка з хімії для вступників у 2024 році",
+    "source": "nenc",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://olimp.oa.edu.ua/course/index.php?categoryid=2",
+    "title": "Олімпіади",
+    "source": "oa",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://olimp.oa.edu.ua/course/view.php?id=41",
+    "title": "Всеукраїнська інтернет-олімпіада з Правознавства - 2025 Олімпіади",
+    "source": "oa",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://olimp.oa.edu.ua/course/view.php?id=39",
+    "title": "Всеукраїнська учнівська інтернет-олімпіада з математики-2025 Олімпіади",
+    "source": "oa",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://olimp.oa.edu.ua/course/view.php?id=34",
+    "title": "Всеукраїнська учнівська олімпіада з інформатики Олімпіади",
+    "source": "oa",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://olimp.oa.edu.ua/course/view.php?id=31",
+    "title": "Студентська олімпіада з академічної доброчесності",
+    "source": "oa",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://olimp.oa.edu.ua/course/view.php?id=9",
+    "title": "Всеукраїнська Інтернет-олімпіада з англійської мови для учнів закладів загальної середньої освіти Олімпіади",
+    "source": "oa",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://olimp.oa.edu.ua/course/view.php?id=6",
+    "title": "Всеукраїнська інтернет-олімпіада з історії Острозької академії",
+    "source": "oa",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://olimp.oa.edu.ua/course/view.php?id=5",
+    "title": "Всеукраїнська Інтернет-олімпіада з історії України",
+    "source": "oa",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://olimp.oa.edu.ua/course/view.php?id=4",
+    "title": "Всеукраїнська Інтернет-олімпіада з міжнародних відносин для школярів Олімпіади",
+    "source": "oa",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://olimp.oa.edu.ua/course/view.php?id=15",
+    "title": "Всеукраїнський конкурс-есе з історії української культури_Тест",
+    "source": "oa",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://olimp.oa.edu.ua/course/view.php?id=7",
+    "title": "Всеукраїнська студентська олімпіада зі спеціальності \"Англійська мова та література\"",
+    "source": "oa",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://olimp.oa.edu.ua/course/view.php?id=2",
+    "title": "Всеукраїнська учнівська інтернет-олімпіада з української мови і літератури-2026 Олімпіади",
+    "source": "oa",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://olimp.oa.edu.ua/course/view.php?id=11",
+    "title": "Всеукраїнська учнівська олімпіада з інформатики та економіки Олімпіади",
+    "source": "oa",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://olimp.oa.edu.ua/course/view.php?id=8",
+    "title": "Історія України (довузівська підготовка) Олімпіади",
+    "source": "oa",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://olimp.oa.edu.ua/course/view.php?id=13",
+    "title": "Онлайн-тест з курсу відеолекцій «Культурологія» Олімпіади",
+    "source": "oa",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://olimp.oa.edu.ua/course/view.php?id=3",
+    "title": "Пробне тестування з англійської мови для випускників шкіл Олімпіади",
+    "source": "oa",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://olimp.oa.edu.ua/course/view.php?id=12",
+    "title": "Основи економіки та математики Олімпіади",
+    "source": "oa",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://olimp.oa.edu.ua/course/view.php?id=10",
+    "title": "Творчий залік для спеціальності журналістика Олімпіади",
+    "source": "oa",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://olimp.oa.edu.ua/course/view.php?id=16",
+    "title": "Юні знавці Біблії Олімпіади",
+    "source": "oa",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://olimp.oa.edu.ua/course/view.php?id=14",
+    "title": "XIV Фестиваль конкурс вчителів духовно-морального виховання",
+    "source": "oa",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://www.ophs-intolymp.org/uk/materials/",
+    "title": "Матеріали останньої олімпіади",
+    "source": "ophs",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://www.ophs-intolymp.org/uk/world-olymps/",
+    "title": "Завдання інших олімпіад",
+    "source": "ophs",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://uoi.ua/olympiads",
+    "title": "Олімпіади",
+    "source": "uoi-news",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://uoi.ua/olympiads/uoi",
+    "title": "Всеукраїнська олімпіада з інформатики",
+    "source": "uoi-news",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://uoi.ua/news/jboi2026",
+    "title": "Балканська юніорська олімпіада 2026",
+    "source": "uoi-news",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://uoi.ua/news/balkoi2026",
+    "title": "Балканська олімпіада 2026",
+    "source": "uoi-news",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://uoi.ua/news/ioi2026",
+    "title": "Міжнародна олімпіада 2026",
+    "source": "uoi-news",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://uoi.ua/news/ejoi2026",
+    "title": "Юніорська олімпіада 2026",
+    "source": "uoi-news",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://uoi.ua/news/ceoi2026",
+    "title": "Центральноєвропейська олімпіада 2026",
+    "source": "uoi-news",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://uoi.ua/news/ioi-sel-2026",
+    "title": "Відбори на Міжнародні олімпіади 2026",
+    "source": "uoi-news",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://uoi.ua/news/egoi2026",
+    "title": "Дівоча олімпіада 2026",
+    "source": "uoi-news",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://uoi.ua/news/baltoi2026",
+    "title": "Балтійська олімпіада 2026",
+    "source": "uoi-news",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://uoi.ua/news/ejgoi-sel-2026",
+    "title": "Відбори на Європейські олімпіади 2026",
+    "source": "uoi-news",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://uoi.ua/news/balkoi2025",
+    "title": "Балканська олімпіада 2025",
+    "source": "uoi-news",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://uoi.ua/news/uoi2025-1-registration",
+    "title": "Початок олімпіад 2026",
+    "source": "uoi-news",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://uoi.ua/news/ejoi2025",
+    "title": "Юніорська олімпіада 2025",
+    "source": "uoi-news",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://uoi.ua/news/ioi2025",
+    "title": "Міжнародна олімпіада 2025",
+    "source": "uoi-news",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://uoi.ua/news/egoi2025",
+    "title": "Дівоча олімпіада 2025",
+    "source": "uoi-news",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://uoi.ua/news/ceoi2025",
+    "title": "Центральноєвропейська олімпіада 2025",
+    "source": "uoi-news",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://uoi.ua/news/uoai2025-results",
+    "title": "Збірна на олімпіаду з ШІ 2025",
+    "source": "uoi-news",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://uoi.ua/news/ejgoi-sel-2025",
+    "title": "Відбори на Європейські олімпіади 2025",
+    "source": "uoi-news",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://uoi.ua/news/ioi-sel-2025",
+    "title": "Відбори на Міжнародні олімпіади 2025",
+    "source": "uoi-news",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://uoi.ua/news/baltoi2025",
+    "title": "Балтійська олімпіада 2025",
+    "source": "uoi-news",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://uoi.ua/news/new-regulations-2025",
+    "title": "Нове Положення про олімпіади",
+    "source": "uoi-news",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kman.kyiv.ua/ua/podiyi/Vebinar-pro-etapi-konkursu-Vidatni-matematiki-v-kubi_2026",
+    "title": "05 Грудня 2026 12:00 - Вебінар про етапи конкурсу Видатні математики в кубі",
+    "source": "kman",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kman.kyiv.ua/ua/konkurs-zahyst-naukovo-doslidnyczkyh-robit-uchniv-chleniv-man-ukrayiny",
+    "title": "Конкурс-захист",
+    "source": "kman",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kman.kyiv.ua/ua/mizhnarodni-konkursy",
+    "title": "Міжнародні конкурси",
+    "source": "kman",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kman.kyiv.ua/ua/Pro-konkurs",
+    "title": "Про конкурс",
+    "source": "kman",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kman.kyiv.ua/ua/I-etap-Konkursu-zakhistu",
+    "title": "І етап Конкурсу-захисту (районний)",
+    "source": "kman",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kman.kyiv.ua/ua/II-etap-Konkursu-zakhistu",
+    "title": "ІІ етап Конкурсу-захисту (міський)",
+    "source": "kman",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kman.kyiv.ua/ua/III-etap-Konkursu-zakhistu",
+    "title": "ІІІ етап Конкурсу-захисту (всеукраїнський)",
+    "source": "kman",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kman.kyiv.ua/ua/Vseukrainski-uchnivski-olimpiadi-z-navchalnikh-predmetiv",
+    "title": "Всеукраїнські учнівські олімпіади",
+    "source": "kman",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kman.kyiv.ua/ua/Konkursi-konferencii-vistavki",
+    "title": "Конкурси, конференції, виставки",
+    "source": "kman",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kman.kyiv.ua/ua/vseukrayinski-zahody",
+    "title": "Всеукраїнські конкурси",
+    "source": "kman",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kman.kyiv.ua/ua/KRUTE-ZNO",
+    "title": "Всеукраїнський конкурс «КрутеЗНО»",
+    "source": "kman",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kman.kyiv.ua/ua/Konkursi-KMAN",
+    "title": "Конкурси Київської МАН та партнерів",
+    "source": "kman",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kman.kyiv.ua/ua/INFOMATRIX-UKRAINE_",
+    "title": "Національний конкурс комп’ютерних проєктів \"INFOMATRIX UKRAINE\"",
+    "source": "kman",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kman.kyiv.ua/ua/Vseukrainskii-konkurs-ese-ta-malunkiv-Ukrainska-formula-yadernoi-bezpeki",
+    "title": "Всеукраїнський конкурс есе та малюнків «Українська «формула ядерної безпеки»»",
+    "source": "kman",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kman.kyiv.ua/ua/Konkurs-ese-Kiiv-u-tvorakh-zarubizhnikh-pismennikiv-ta-v-inozemnikh-ZMI",
+    "title": "Конкурс есе «Київ у творах зарубіжних письменників та в іноземних ЗМІ»",
+    "source": "kman",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kman.kyiv.ua/ua/Vseukrainskii-tvorchii-konkurs-uchnivskikh-robit-MediaMAN-2021",
+    "title": "Всеукраїнський творчий конкурс учнівських робіт «МедіаМАН-2021»",
+    "source": "kman",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kman.kyiv.ua/ua/Konkurs-Osvitni-ambasadorki",
+    "title": "Конкурс \"Освітні амбасадорки\"",
+    "source": "kman",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://oman.lviv.ua/konkurs_zahust_2026/",
+    "title": "Конкурс-захист 2026",
+    "source": "man-lviv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://oman.lviv.ua/turniry-2026/",
+    "title": "Турніри – 2026",
+    "source": "man-lviv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://oman.lviv.ua/turnir-ynuh-himikiv-2026/",
+    "title": "Турнір юних хіміків – 2026",
+    "source": "man-lviv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://oman.lviv.ua/turnyr-ynuh-istorykiv-2026/",
+    "title": "Турнір юних істориків імені Богдана Сольчаника – 2026",
+    "source": "man-lviv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://oman.lviv.ua/turnir-ynuh-fisukiv-2026/",
+    "title": "Турнір юних фізиків ім. А. В. Бородчука – 2026",
+    "source": "man-lviv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://oman.lviv.ua/turnir-ynuh-heografiv-2026/",
+    "title": "Турнір юних географів – 2026",
+    "source": "man-lviv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://oman.lviv.ua/turnir-yunih-biologyv-2026/",
+    "title": "Турнір юних біологів – 2026",
+    "source": "man-lviv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://oman.lviv.ua/turnir-ynuh-ekonomistyv-2026/",
+    "title": "Турнір юних економістів – 2026",
+    "source": "man-lviv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://oman.lviv.ua/olimpiady-2025/",
+    "title": "Всеукраїнські учнівські олімпіади 2025/2026 н. р.",
+    "source": "man-lviv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://oman.lviv.ua/startuye-konkurs-vesnyanyy-legit-2026-2027/",
+    "title": "Стартує обласний конкурс юних літераторів «Весняний легіт» ім. Зоряни Гладкої",
+    "source": "man-lviv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://oman.lviv.ua/vidbuvsya-oblasnyy-turnir-ynuh-biologiv/",
+    "title": "Відбувся обласний турнір юних біологів",
+    "source": "man-lviv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://oman.lviv.ua/vidbuvsya-oblasnyy-turnir-ynuh-ekonomistiv/",
+    "title": "Відбувся обласний турнір юних економістів",
+    "source": "man-lviv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://oman.lviv.ua/xxxii-oblasnyy-turnir-ynuh-fisukiv/",
+    "title": "XXXII обласний турнір юних фізиків імені Анатолія Васильовича Бородчука",
+    "source": "man-lviv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://oman.lviv.ua/vidbuvsa-turnir-yunuh-heografiv/",
+    "title": "Обласний турнір юних географів – простір для наукового зростання та командної взаємодії",
+    "source": "man-lviv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://mechmat.knu.ua/golovna/studentu/granti-ta-konkursi-podvijni-diplomi/",
+    "title": "Гранти та конкурси, стажування, подвійні дипломи",
+    "source": "knu-mechmat",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://mechmat.knu.ua/golovna/studentu/olimpiady/",
+    "title": "Олімпіади",
+    "source": "knu-mechmat",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://mechmat.knu.ua/wp-content/uploads/2026/01/vidbir_tour_2026_math.pdf",
+    "title": "Завдання дистанційного туру Олімпіади",
+    "source": "knu-mechmat",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://mechmat.knu.ua/2026/11/12/31-a-vseukrainska-zaochna-matematychna-olimpiada-5-12/",
+    "title": "31-а Всеукраїнська заочна математична олімпіада “5-12”",
+    "source": "knu-mechmat",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://www.lpml.com.ua/новини/остаточні-результати-олімпіади-для-5-7-класів-22112026/",
+    "title": "Остаточні результати олімпіади для 5-7 класів 22.11.2026",
+    "source": "lpml",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://www.lpml.com.ua/новини/розвязки-та-попередні-результати-олімпіади-для-5-7-класів-22112026/",
+    "title": "22 листопада 2026 Розв'язки та попередні результати олімпіади для 5-7 класів 22.11.2026 Попередні результати 5 клас Попередні результати 6 клас Попередні результати 7 клас Розв'язки завдань Критерії перевірки завдань Читати →",
+    "source": "lpml",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kyivobl-man.in.ua/butanski-drakony-vyboroly-bronzu-xxxii-vseukrayinskogo-uchnivskogo-turniru-z-himiyi-2/",
+    "title": "«Бутанські дракони» вибороли бронзу XXXII Всеукраїнського учнівського турніру з хімії!",
+    "source": "man-kyiv-oblast",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://man.rv.ua/olympics/reiestritsiia-dlia-uchasti-u-i-etapi-vseukrainskykh-uchnivskykh-olimpiadakh",
+    "title": "Реєстрація на І етап Всеукраїнських учнівських олімпіад з навчальних предметів",
+    "source": "man-rivne",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://man.rv.ua/olympics_news/14-15-lystopada-2026-roku-na-rivnenshchyni-vidbuvsia-oblasnyy-etap-vseukrainskoho-uchnivskoho-turniru-z-pravoznavstva.html",
+    "title": "14 –15 листопада 2026 року на Рівненщині відбувся обласний етап Всеукраїнського учнівського турніру з правознавства",
+    "source": "man-rivne",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://man.rv.ua/news/31-zhovtnia-2026-roku-vidbuvsia-oblasnyy-etap-vseukrainskoho-uchnivskoho-turniru-iunykh-khimikiv.html",
+    "title": "31 жовтня 2026 року відбувся обласний етап Всеукраїнського учнівського турніру юних хіміків",
+    "source": "man-rivne",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://man.rv.ua/event/analitychna-dovidka-za-rezultatamy-provedennia-oblasnoho-etapu-vseukrainskykh-uchnivskykh-olimpiad-iz-navchalnykh-predmetiv-u-2025-2026-navchalnomu-rotsi.html",
+    "title": "Аналітична довідка за результатами проведення обласного етапу Всеукраїнських учнівських олімпіад із навчальних предметів у 2025/2026 навчальному році",
+    "source": "man-rivne",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://man.rv.ua/olympics_news/u-rivnenskiy-man-vruchyly-dyplomy-uchasnykam-iii-etapu-vseukrainskoi-uchnivskoi-olimpiady-z-astronomii.html",
+    "title": "У Рівненській МАН вручили дипломи учасникам ІІІ етапу Всеукраїнської учнівської олімпіади з астрономії",
+    "source": "man-rivne",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://man.rv.ua/olympics_news/zavershyvsia-iii-etap-vseukrainskykh-uchnivskykh-olimpiad-iz-navchalnykh-predmetiv.html",
+    "title": "Завершився ІІІ етап Всеукраїнських учнівських олімпіад із навчальних предметів",
+    "source": "man-rivne",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://man.rv.ua/./shchodennyk-konkursu-zakhystu/shchodennyk-konkursu-zakhystu-2026",
+    "title": "ЩОДЕННИК конкурсу-захисту 2026",
+    "source": "man-rivne",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://man.rv.ua/./shchodennyk-konkursu-zakhystu/shchodennyk-konkursu-zakhystu-2025",
+    "title": "ЩОДЕННИК конкурсу-захисту 2025",
+    "source": "man-rivne",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://man.rv.ua/./shchodennyk-konkursu-zakhystu/shchodennyk-konkursu-zakhystu-2024",
+    "title": "ЩОДЕННИК конкурсу-захисту 2024",
+    "source": "man-rivne",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://man.rv.ua/./shchodennyk-konkursu-zakhystu/shchodennyk-konkursu-zakhystu-2023",
+    "title": "ЩОДЕННИК конкурсу-захисту 2023",
+    "source": "man-rivne",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://man.rv.ua/./shchodennyk-konkursu-zakhystu/shchodennyk-konkursu-zakhystu-2022",
+    "title": "ЩОДЕННИК конкурсу-захисту 2022",
+    "source": "man-rivne",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://vippo.org.ua/view_news.php?id=4538",
+    "title": "Про реєстрацію учасників ІІІ (обласного) етапу ХХVІІ Міжнародного конкурсу з української мови імені Петра Яцика",
+    "source": "volyn-olympics",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://vippo.org.ua/files/olimpiada/-2025-176029079210647-1765822530140495.pdf",
+    "title": "Наказ №194-од від 09 жовтня 2025 року Про проведення обласної математичної олімпіади імені академіка Михайла Кравчука у 2025 році",
+    "source": "volyn-olympics",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://khom.org.ua/wp-content/uploads/2026/09/Метод_рекомендації_І_етап_Олімпіад_2026.docx",
+    "title": "Методичні рекомендації з питань організації та проведення І етапу Всеукраїнських учнівських олімпіад з навчальних предметів у 2026/2027 навчальному році",
+    "source": "man-kharkiv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://chernihiv-man.com/%d1%80%d0%b5%d1%94%d1%81%d1%82%d1%80%d0%b0%d1%86%d1%96%d1%8f-%d0%bd%d0%b0-%d0%be%d0%bb%d1%96%d0%bc%d0%bf%d1%96%d0%b0%d0%b4%d0%b8/",
+    "title": "Реєстрація на олімпіади 2026/2027",
+    "source": "man-chernihiv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://chernihiv-man.com/%d0%b7%d0%b0%d0%b2%d0%b5%d1%80%d1%88%d0%b8%d0%b2%d1%81%d1%8f-%d1%96-%d0%b5%d1%82%d0%b0%d0%bf-%d0%b2%d1%81%d0%b5%d1%83%d0%ba%d1%80%d0%b0%d1%97%d0%bd%d1%81%d1%8c%d0%ba%d0%b8%d1%85-%d1%83%d1%87%d0%bd/",
+    "title": "ЗАВЕРШИВСЯ І ЕТАП ВСЕУКРАЇНСЬКИХ УЧНІВСЬКИХ ОЛІМПІАД НА ЧЕРНІГІВЩИНІ",
+    "source": "man-chernihiv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://chernihiv-man.com/%d0%be%d0%bb%d1%96%d0%bc%d0%bf%d1%96%d0%b0%d0%b4%d0%bd%d0%b8%d0%b9-%d1%80%d1%83%d1%85-%d0%bd%d0%b0-%d1%87%d0%b5%d1%80%d0%bd%d1%96%d0%b3%d1%96%d0%b2%d1%89%d0%b8%d0%bd%d1%96-%d0%b2%d1%96%d0%b4-%d1%96/",
+    "title": "ОЛІМПІАДНИЙ РУХ НА ЧЕРНІГІВЩИНІ: ВІД ІСТОРИЧНИХ ДЖЕРЕЛ ДО ЦИФРОВИХ ТЕХНОЛОГІЙ!",
+    "source": "man-chernihiv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://chernihiv-man.com/%d0%be%d0%bb%d1%96%d0%bc%d0%bf%d1%96%d0%b0%d0%b4%d0%bd%d0%b8%d0%b9-%d1%80%d1%83%d1%85-%d0%bd%d0%b0-%d1%87%d0%b5%d1%80%d0%bd%d1%96%d0%b3%d1%96%d0%b2%d1%89%d0%b8%d0%bd%d1%96-%d0%b7%d0%bc%d0%b0%d0%b3/",
+    "title": "ОЛІМПІАДНИЙ РУХ НА ЧЕРНІГІВЩИНІ: ЗМАГАННЯ З БІОЛОГІЇ!",
+    "source": "man-chernihiv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://chernihiv-man.com/%d0%be%d0%bb%d1%96%d0%bc%d0%bf%d1%96%d0%b0%d0%b4%d0%bd%d0%b8%d0%b9-%d1%80%d1%83%d1%85-%d0%bd%d0%b0-%d1%87%d0%b5%d1%80%d0%bd%d1%96%d0%b3%d1%96%d0%b2%d1%89%d0%b8%d0%bd%d1%96-%d1%82%d1%80%d0%b5%d1%82/",
+    "title": "ОЛІМПІАДНИЙ РУХ НА ЧЕРНІГІВЩИНІ: ТРЕТІЙ ТИЖДЕНЬ ЗМАГАНЬ ЮНИХ ТАЛАНТІВ",
+    "source": "man-chernihiv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://chernihiv-man.com/%d0%be%d0%bb%d1%96%d0%bc%d0%bf%d1%96%d0%b0%d0%b4%d0%bd%d0%b8%d0%b9-%d1%80%d1%83%d1%85-%d0%bd%d0%b0-%d1%87%d0%b5%d1%80%d0%bd%d1%96%d0%b3%d1%96%d0%b2%d1%89%d0%b8%d0%bd%d1%96-%d0%b7%d0%b0%d0%b2%d0%b5/",
+    "title": "ОЛІМПІАДНИЙ РУХ НА ЧЕРНІГІВЩИНІ: ЗАВЕРШИВСЯ ДРУГИЙ ТИЖДЕНЬ ЗМАГАНЬ ЮНИХ ТАЛАНТІВ!",
+    "source": "man-chernihiv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://chernihiv-man.com/%d0%be%d0%bb%d1%96%d0%bc%d0%bf%d1%96%d0%b0%d0%b4%d0%bd%d0%b8%d0%b9-%d1%80%d1%83%d1%85-%d1%87%d0%b5%d1%80%d0%bd%d1%96%d0%b3%d1%96%d0%b2%d1%89%d0%b8%d0%bd%d0%b8-%d0%b7%d0%bd%d0%b0%d0%bd%d0%bd%d1%8f/",
+    "title": "ОЛІМПІАДНИЙ РУХ ЧЕРНІГІВЩИНИ: ЗНАННЯ, ЩО ВІДКРИВАЮТЬ МАЙБУТНЄ",
+    "source": "man-chernihiv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://chernihiv-man.com/%d0%bc%d0%b5%d1%82%d0%be%d0%b4%d0%b8%d1%87%d0%bd%d1%96-%d1%80%d0%b5%d0%ba%d0%be%d0%bc%d0%b5%d0%bd%d0%b4%d0%b0%d1%86%d1%96%d1%97-%d0%b4%d0%bb%d1%8f-%d0%bf%d1%96%d0%b4%d0%b3%d0%be%d1%82%d0%be%d0%b2/",
+    "title": "МЕТОДИЧНІ РЕКОМЕНДАЦІЇ ДЛЯ ПІДГОТОВКИ ДО ОЛІМПІАД В 2026/2027 Н.Р.",
+    "source": "man-chernihiv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://matholymp.com.ua/kiyivskii-cikl/naperedodni-drugogo-turu-xv-kiyivskoyi-miskoyi-olimpiadi-dlya-ucniv-4-7-klasiv-mq5y8m",
+    "title": "Напередодні другого туру ХV Київської міської олімпіади для учнів 4–7 класів Київський цикл",
+    "source": "kyiv-math",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://matholymp.com.ua/kiyivskii-cikl/drugii-tur-xv-kiyivskoyi-miskoyi-olimpiadi-dlya-ucniv-4-6-klasiv-lokaciyi-ucasnikiv-28k0dm",
+    "title": "Другий тур ХV Київської міської олімпіади для учнів 4–6 класів, локації учасників Київський цикл",
+    "source": "kyiv-math",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://matholymp.com.ua/kiyivskii-cikl/drugii-tur-xiv-kiyivskoyi-miskoyi-olimpiadi-dlya-ucniv-4-7-klasiv-utocnennya-lokacii-m0k052",
+    "title": "Другий тур ХІV Київської міської олімпіади для учнів 4–7 класів, уточнення локацій Київський цикл",
+    "source": "kyiv-math",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://olimp.free-lib.com/news_main/vi-simejna-olimpiada-ripka/",
+    "title": "VI сімейна олімпіада “Ріпка”",
+    "source": "math-workshop",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://olimp.free-lib.com/news_main/komanda-na-vseukrayinsku-olimpiadu-i-trenuvalni-zbory/",
+    "title": "Команда на Всеукраїнську олімпіаду і тренувальні збори",
+    "source": "math-workshop",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://olimp.free-lib.com/news_main/ix-olimpiada-z-matematyky-minimudryk/",
+    "title": "IX олімпіада з математики “МініМудрик”",
+    "source": "math-workshop",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://olimp.free-lib.com/news_main/v-simejna-olimpiada-z-matematyky-ripka/",
+    "title": "V сімейна олімпіада з математики «Ріпка»",
+    "source": "math-workshop",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://www.imo-official.org/news/former-imo-contestants-among-2026-fields-medalists/",
+    "title": "July 24, 2026 Former IMO Contestants Among the 2026 Fields Medalists",
+    "source": "imo",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://ioai-official.org/the-3rd-international-olympiad-in-artificial-intelligence-opens-in-astana-kazakhstan/",
+    "title": "The 3rd International Olympiad in Artificial Intelligence Opens in Astana, Kazakhstan",
+    "source": "ioai",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://ioai-official.org/wp-content/uploads/2026/06/IOAI2026-Contest-Rules-and-Tehnical-Appendix.pdf",
+    "title": "IOAI2026 Contest Rules and Tehnical Appendix",
+    "source": "ioai",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://www.purplecomet.org/changes",
+    "title": "Read about Changes To The 2026 Contest",
+    "source": "purple-comet",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://www.societyforscience.org/alumni/middle-school-competition-alumni/",
+    "title": "Middle School Competition Alumni",
+    "source": "regeneron-isef",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/norma",
+    "title": "Конкурси НДЧ",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/teacher-researcher",
+    "title": "Конкурс «Викладач-дослідник»",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/best-textbooks-competition",
+    "title": "Конкурс на кращі підручники",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/vors",
+    "title": "Гуртки. Олімпіади. Проєкти",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/2026-au",
+    "title": "Українські школярі — на Міжнародній олімпіаді з кібербезпеки та ШІ в Сіднеї",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/2020-olimp",
+    "title": "Всеукраїнські олімпіади з хімії, математики, фізики та біології для вступників скасовано",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/2019-04-06",
+    "title": "Всеукраїнська олімпіада з математики для абітурієнтів 2019",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/2018-olimp-chemistry",
+    "title": "Всеукраїнська олімпіада з хімії для абітурієнтів",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/2018-03-10",
+    "title": "Олімпіада з біології для школярів 2018",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/2018-olimp-math",
+    "title": "Відбувся другий тур Всеукраїнської олімпіади з математики 2018 КПІ ім. Ігоря Сікорського",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/2017-03-11",
+    "title": "Всеукраїнська олімпіада з математики для абітурієнтів: результати заочного туру",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/taxonomy/term/2656/feed",
+    "title": "Підписка на Олімпіади для школярів",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://happypaw.ua/ua/bioethics/contests/one/36639",
+    "title": "Завершено Всеукраїнський конкурс \"Пухнасті мрії на папері\" (2026 р.) І. Організатори конкурсу: Благодійна організація «Благодійний фонд «Щаслива... 2026-02-06",
+    "source": "happy-paw",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://happypaw.ua/ua/bioethics/contests/one/34906",
+    "title": "Завершено ІХ Всеукраїнський конкурс «Гуманне ставлення до тварин» І. Організатори конкурсу: Національний еколого-натуралістичний центр учнівської молоді... 2025-09-17",
+    "source": "happy-paw",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://happypaw.ua/ua/bioethics/contests/one/33440",
+    "title": "Завершено Всеукраїнський конкурс \"Пухнасті мрії на папері\" І. Організатори конкурсу: Благодійна організація «Благодійний фонд «Щаслива... 2025-03-31",
+    "source": "happy-paw",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://happypaw.ua/ua/bioethics/contests/one/31930",
+    "title": "Завершено VІІІ Всеукраїнський конкурс «Гуманне ставлення до тварин» І. Організатори конкурсу: Національний еколого-натуралістичний центр учнівської молоді... 2024-09-16",
+    "source": "happy-paw",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://happypaw.ua/ua/bioethics/contests/one/29328",
+    "title": "Завершено Всеукраїнський конкурс \"Життя тварин: виправляємо помилки \" Якщо ваші діти або вихованці люблять тварин та... 2023-10-03",
+    "source": "happy-paw",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://happypaw.ua/ua/bioethics/contests/one/29252",
+    "title": "Завершено VІІ Всеукраїнський конкурс «Гуманне ставлення до тварин» І. Організатори конкурсу: Національний еколого-натуралістичний центр учнівської молоді... 2023-09-19",
+    "source": "happy-paw",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://happypaw.ua/ua/bioethics/contests/one/28089",
+    "title": "Завершено VІ Всеукраїнський конкурс «Гуманне ставлення до тварин» Спільно з Національним еколого-натуралістичним центром учнівської молоді в... 2022-08-29",
+    "source": "happy-paw",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://happypaw.ua/ua/bioethics/contests/one/28088",
+    "title": "Завершено Міський конкурс \"БлагоДІЙники в дії\" (для шкіл м. Києва та Київської області) Наш Фонд спільно з Фокстрот оголошує масштабний благодійний... 2021-09-16",
+    "source": "happy-paw",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://don.kr.ua/news/shevchenko-poza-chasom-uchnivska-molod-mista-doluchylasya-do-mizhnarodnogo-konkursu/",
+    "title": "Шевченко поза часом: учнівська молодь міста долучилася до Міжнародного конкурсу",
+    "source": "kryvyi-rih",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://osvita-omr.gov.ua/wp-content/uploads/2025/09/pro_zatverdzhennia_polozhennia_pro_uchnivskyj_olimpiadnyj_ta_t-_nakaz-1.pdf",
+    "title": "Положення про учнівський олімпіадний та турнірний рух",
+    "source": "odesa-don",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://osvita-omr.gov.ua/wp-content/uploads/2022/11/hrafik.pdf",
+    "title": "Графік проведення відбіркового туру ІІ етапу Всеукраїнських учнівських олімпіад у інформаційно-комунікаційній формі",
+    "source": "odesa-don",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://osvita-omr.gov.ua/wp-content/uploads/2020/11/hrafyk-olympyad.pdf",
+    "title": "Графік проведення відбіркового туру ІІ етапу Всеукраїнських учнівських олімпіад у інформаційно-комунікаційній формі",
+    "source": "odesa-don",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://osvita-omr.gov.ua/wp-content/uploads/2019/10/hrafik-olimpiad.pdf",
+    "title": "Графік проведення відбіркового туру ІІ етапу Всеукраїнських учнівських олімпіад у інформаційно-комунікаційній формі",
+    "source": "odesa-don",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://osvita-omr.gov.ua/wp-content/uploads/2018/11/Графік-олімпіад.-11.2018-1.pdf",
+    "title": "Графік проведення відбіркового туру ІІ етапу Всеукраїнських учнівських олімпіад у інформаційно-комунікаційній формі",
+    "source": "odesa-don",
+    "status": "pending_review"
+  }
+]

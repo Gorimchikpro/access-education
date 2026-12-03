@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.pnpm-store/
+.work/
+__pycache__/
+.venv/
+ACCESS-GitHub.zip

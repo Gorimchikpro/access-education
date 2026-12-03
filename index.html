@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#faf9ff">
+  <meta name="description" content="ACCESS — перевірені олімпіади, конкурси, програми та стипендії для українських школярів.">
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <title>ACCESS — Освітні можливості для школярів</title>
+</head>
+<body>
+  <main id="local-launch" hidden style="max-width: 38rem; margin: 12vh auto; padding: 1.5rem; font: 1rem/1.6 system-ui, sans-serif; color: #211936">
+    <h1>Відкрийте ACCESS через локальний сервер</h1>
+    <p><a href="http://127.0.0.1:5173/">Перейти до ACCESS</a></p>
+    <p>Якщо сторінка недоступна, виконайте <code>pnpm dev</code> у папці проєкту й відкрийте адресу, яку виведе Vite.</p>
+  </main>
+  <script>
+    if (location.protocol === 'file:') document.querySelector('#local-launch').hidden = false
+  </script>
+  <div id="root"></div><script type="module" src="/src/main.tsx"></script>
+</body>
+</html>

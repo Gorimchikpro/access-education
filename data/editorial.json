@@ -1,0 +1,2437 @@
+[
+  {
+    "id": "krok-do-znan-2027",
+    "title": "Інтернет-олімпіада «Крок до знань»",
+    "organizer": "НЕНЦ МОН України",
+    "source": "nenc",
+    "category": "olympiad",
+    "description": "Всеукраїнська дистанційна олімпіада з природничих дисциплін для учнів 3–11 класів.",
+    "url": "https://nenc.gov.ua/?page_id=52674",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "tags": [
+      "Біологія",
+      "Хімія",
+      "Екологія"
+    ],
+    "goals": [
+      "Позмагатися"
+    ],
+    "age": [
+      8,
+      17
+    ],
+    "grades": [
+      3,
+      11
+    ],
+    "scope": "national",
+    "format": "online",
+    "cost": "paid",
+    "price": "Організаційний внесок. Суму перевірте в положенні.",
+    "deadline": "2026-12-31",
+    "registration": "https://forms.gle/w3zMhHU3Je4Lw7UK7",
+    "eligibility": "Участь індивідуальна. Під час реєстрації потрібно додати квитанцію про внесок.",
+    "stages": [
+      "Реєстрація",
+      "І заочний етап",
+      "Наступний етап за правилами організатора"
+    ],
+    "applicationMode": "either",
+    "applicationSteps": [
+      "Перевір положення та розмір внеску.",
+      "Заповни форму. Податися можна самостійно або за допомогою вчителя чи батьків."
+    ]
+  },
+  {
+    "id": "nss-space-settlement-2027",
+    "title": "O’Neill Space Settlement Contest",
+    "organizer": "National Space Society",
+    "source": "nss",
+    "category": "science",
+    "description": "Розробіть концепцію постійного поселення на орбіті й представте її на міжнародному конкурсі.",
+    "url": "https://isdc.nss.org/nss-space-settlement-contest/",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "tags": [
+      "Інженерія",
+      "Астрономія",
+      "Фізика"
+    ],
+    "skills": [
+      "Дослідження",
+      "Дизайн"
+    ],
+    "goals": [
+      "Створити проєкт",
+      "Позмагатися"
+    ],
+    "scope": "global",
+    "grades": [
+      1,
+      12
+    ],
+    "format": "online",
+    "deadline": "2027-02-15",
+    "eligibility": "Організатор приймає роботи учнів до 12 класу включно. Правила оформлення та участі перевіряйте у регламенті.",
+    "stages": [
+      "Подання проєкту до конкурсу",
+      "Оцінювання робіт"
+    ],
+    "state": "open"
+  },
+  {
+    "id": "cs50",
+    "title": "Основи програмування CS50",
+    "organizer": "Prometheus",
+    "source": "prometheus",
+    "category": "tech",
+    "description": "Відкритий курс з комп’ютерних наук і програмування в українському перекладі.",
+    "url": "https://prometheus.org.ua/prometheus-free/osnovy-programuvannya-cs50-2019/",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "tags": [
+      "Програмування",
+      "Інформатика"
+    ],
+    "goals": [
+      "Вивчати нове"
+    ],
+    "state": "ongoing",
+    "language": "Українська",
+    "level": "Початковий",
+    "scope": "national",
+    "format": "online",
+    "cost": "free",
+    "registration": "https://prometheus.org.ua/prometheus-free/osnovy-programuvannya-cs50-2019/",
+    "kind": "course"
+  },
+  {
+    "id": "ekopohliad-2027",
+    "title": "Всеукраїнський конкурс «Екопогляд»",
+    "organizer": "Мала академія наук України",
+    "source": "man",
+    "category": "science",
+    "description": "Дослідіть екологічну проблему за допомогою супутникових знімків і захистіть свій проєкт.",
+    "url": "https://man.gov.ua/contests/vseukrayinsskij-konkurs-ekopoglyad",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "tags": [
+      "Екологія",
+      "Географія"
+    ],
+    "skills": [
+      "Дослідження",
+      "Аналіз даних"
+    ],
+    "goals": [
+      "Створити проєкт",
+      "Позмагатися"
+    ],
+    "scope": "national",
+    "grades": [
+      1,
+      11
+    ],
+    "start": "2026-10-01",
+    "end": "2027-03-28",
+    "eligibility": "Проєкт має використовувати дані дистанційного зондування Землі.",
+    "stages": [
+      "Заочний відбір",
+      "Фінальний захист проєктів"
+    ]
+  },
+  {
+    "id": "olimpis-ukrainian-2027",
+    "title": "«Олімпіс» — конкурс з української мови",
+    "organizer": "Олімпіс",
+    "source": "olimpis",
+    "category": "olympiad",
+    "description": "Весняна сесія дистанційного конкурсу з української мови та літератури.",
+    "url": "https://www.olimpis.com.ua/ua/konkurs-z-ukrainskoi-movi/dati-konkursu",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "tags": [
+      "Українська мова",
+      "Література"
+    ],
+    "goals": [
+      "Позмагатися"
+    ],
+    "scope": "global",
+    "format": "online",
+    "grades": [
+      1,
+      11
+    ],
+    "start": "2027-03-01",
+    "end": "2027-03-31",
+    "deadline": "2027-03-31",
+    "state": "upcoming",
+    "eligibility": "Також приймають дошкільнят. Дату початку реєстрації перевірте на сайті."
+  },
+  {
+    "id": "hour-of-ai",
+    "title": "Година штучного інтелекту",
+    "organizer": "CodeAI",
+    "source": "code",
+    "category": "program",
+    "description": "Безкоштовні інтерактивні завдання, з якими можна дослідити принципи роботи ШІ та створити перший проєкт.",
+    "url": "https://code.org/en-US/hour-of-ai",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "tags": [
+      "Штучний інтелект",
+      "Інформатика"
+    ],
+    "goals": [
+      "Вивчати нове",
+      "Створити проєкт"
+    ],
+    "scope": "global",
+    "format": "online",
+    "cost": "free",
+    "state": "ongoing",
+    "level": "Початковий",
+    "registration": "https://code.org/en-US/hour-of-ai",
+    "eligibility": "Вікові й мовні параметри залежать від обраного завдання.",
+    "kind": "course"
+  },
+  {
+    "id": "cs50-ai",
+    "title": "CS50: вступ до ШІ з Python",
+    "organizer": "Prometheus",
+    "source": "prometheus",
+    "category": "tech",
+    "description": "Курс з основ штучного інтелекту, машинного навчання й роботи з мовними моделями в українському перекладі.",
+    "url": "https://prometheus.org.ua/prometheus-free/cs50-introduction-to-ai-with-python/",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "tags": [
+      "Штучний інтелект",
+      "Програмування"
+    ],
+    "skills": [
+      "Python"
+    ],
+    "goals": [
+      "Вивчати нове",
+      "Створити проєкт"
+    ],
+    "scope": "national",
+    "format": "online",
+    "cost": "free",
+    "state": "ongoing",
+    "language": "Українська",
+    "eligibility": "Перевірте на сторінці курсу вимоги до попереднього досвіду з Python.",
+    "kind": "course"
+  },
+  {
+    "id": "uoai-2027",
+    "title": "Всеукраїнська олімпіада зі штучного інтелекту",
+    "organizer": "Ukrainian Olympiad in Informatics",
+    "source": "uoi",
+    "category": "tech",
+    "description": "Учнівське змагання зі штучного інтелекту. Реєстрацію на перший етап сезону 2027 завершено.",
+    "url": "https://ai.uoi.ua/",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "tags": [
+      "Штучний інтелект",
+      "Програмування"
+    ],
+    "goals": [
+      "Позмагатися"
+    ],
+    "scope": "national",
+    "deadline": "2026-11-11",
+    "state": "closed",
+    "eligibility": "Школярі України без обмеження на клас навчання."
+  },
+  {
+    "id": "bober-2026",
+    "title": "Міжнародний конкурс «Бобер»",
+    "organizer": "Бобер",
+    "source": "bober",
+    "category": "olympiad",
+    "description": "Завдання на алгоритмічне мислення та інформатику. Заявку на український конкурс подає школа.",
+    "url": "https://bober.in.ua/bober-2026/",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "tags": [
+      "Інформатика",
+      "Математика"
+    ],
+    "goals": [
+      "Позмагатися"
+    ],
+    "scope": "global",
+    "start": "2026-11-09",
+    "end": "2026-11-20",
+    "state": "closed",
+    "eligibility": "Зверніться до вчителя інформатики, щоб дізнатися про наступний набір."
+  },
+  {
+    "id": "teens-in-ai",
+    "title": "Global AI Techathon",
+    "organizer": "Teens in AI",
+    "source": "teens",
+    "category": "tech",
+    "description": "Міжнародний командний хакатон, на якому підлітки проєктують рішення з використанням ШІ.",
+    "url": "https://www.teensinai.com/global-ai-techathon/",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "tags": [
+      "Штучний інтелект",
+      "Програмування"
+    ],
+    "skills": [
+      "Робота в команді"
+    ],
+    "goals": [
+      "Створити проєкт",
+      "Знайти команду"
+    ],
+    "scope": "global",
+    "age": [
+      13,
+      18
+    ],
+    "cost": "free",
+    "eligibility": "Дати та умови нового набору перевіряйте на сайті організатора."
+  },
+  {
+    "id": "upshift-ukraine",
+    "title": "UPSHIFT Україна",
+    "organizer": "UPSHIFT Україна",
+    "source": "upshift",
+    "category": "initiative",
+    "description": "Команди молоді досліджують проблему громади й розробляють та втілюють власне рішення.",
+    "url": "https://upshiftukraine.org/",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "tags": [
+      "Волонтерство",
+      "Підприємництво"
+    ],
+    "skills": [
+      "Робота в команді"
+    ],
+    "goals": [
+      "Створити проєкт",
+      "Знайти команду"
+    ],
+    "scope": "regional",
+    "eligibility": "Набори відбуваються окремо в регіонах. Команди подають заявку та проходять відбір.",
+    "stages": [
+      "Заявка команди",
+      "Співбесіда",
+      "Навчання й реалізація проєкту"
+    ],
+    "kind": "other"
+  },
+  {
+    "id": "technovation-2027",
+    "title": "Technovation Girls",
+    "organizer": "Technovation",
+    "source": "tech",
+    "category": "tech",
+    "description": "Командна програма для дівчат, які створюють технологічний проєкт для своєї спільноти.",
+    "url": "https://my.technovation.org/register",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "tags": [
+      "Штучний інтелект",
+      "Програмування",
+      "Підприємництво"
+    ],
+    "skills": [
+      "Робота в команді"
+    ],
+    "goals": [
+      "Створити проєкт",
+      "Позмагатися"
+    ],
+    "age": [
+      8,
+      18
+    ],
+    "scope": "global",
+    "eligibility": "Під час створення облікового запису учасницям до 18 років потрібна участь одного з батьків або опікуна. Стан набору перевірте на сайті."
+  },
+  {
+    "id": "ugs",
+    "title": "Ukraine Global Scholars",
+    "source": "ugs",
+    "category": "finance",
+    "organizer": "Ukraine Global Scholars",
+    "description": "Програма підтримує українських старшокласників із родин з невисокими доходами на шляху до вступу й отримання стипендій.",
+    "url": "https://ugs.foundation/applying-to-ugs/",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "tags": [
+      "Міжнародний обмін",
+      "Англійська мова"
+    ],
+    "goals": [
+      "Отримати стипендію",
+      "Навчатися за кордоном"
+    ],
+    "scope": "global",
+    "eligibility": "Для учнів 8–11 класів або випускників до 19 років, які ще не вступили до університету. Організатор перевіряє фінансову потребу та інші критерії.",
+    "stages": [
+      "Заявка",
+      "Відбір за правилами організатора",
+      "Супровід під час вступу"
+    ],
+    "kind": "other"
+  },
+  {
+    "id": "flex-2027",
+    "title": "FLEX Global: навчальний рік у США",
+    "source": "flex",
+    "category": "international",
+    "organizer": "FLEX Global",
+    "description": "Програма шкільного обміну 2027–2028 для підлітків. Україна є в переліку країн-учасниць.",
+    "url": "https://www.discoverflexglobal.org/apply-to-flex",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "tags": [
+      "Міжнародний обмін",
+      "Англійська мова"
+    ],
+    "goals": [
+      "Навчатися за кордоном"
+    ],
+    "scope": "global",
+    "format": "offline",
+    "eligibility": "Вік, клас, вимоги та стан подання для України перевіряйте в офіційній брошурі або в місцевому офісі.",
+    "kind": "other"
+  },
+  {
+    "id": "ukrainian-souvenir-2027",
+    "title": "Виставка-конкурс «Український сувенір»",
+    "source": "nenc",
+    "category": "creative",
+    "organizer": "НЕНЦ МОН України",
+    "description": "Всеукраїнський конкурс традиційних ремесел і декоративно-ужиткового мистецтва.",
+    "url": "https://nenc.gov.ua/wp-content/uploads/2026/11/2026-11-361.pdf",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "tags": [
+      "Мистецтво"
+    ],
+    "goals": [
+      "Створити проєкт",
+      "Позмагатися"
+    ],
+    "scope": "national",
+    "start": "2026-12-26",
+    "end": "2027-01-22",
+    "deadline": "2027-01-22",
+    "eligibility": "Це строк подання робіт на всеукраїнський етап. Якщо область проводить відбір, зверніться до обласного оргкомітету. Доставка за рахунок відправника.",
+    "stages": [
+      "Обласний відбір, де він проводиться",
+      "Всеукраїнський етап"
+    ]
+  },
+  {
+    "id": "new-year-composition-2026",
+    "title": "Конкурс «Новорічна композиція»",
+    "source": "nenc",
+    "category": "creative",
+    "organizer": "НЕНЦ МОН України",
+    "description": "Всеукраїнський конкурс учнівських робіт з новорічно-різдвяної флористики.",
+    "url": "https://nenc.gov.ua/wp-content/uploads/2026/11/2026-11-345.pdf",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "tags": [
+      "Мистецтво",
+      "Екологія"
+    ],
+    "goals": [
+      "Створити проєкт",
+      "Позмагатися"
+    ],
+    "scope": "national",
+    "start": "2026-12-20",
+    "end": "2027-01-25",
+    "deadline": "2026-12-20",
+    "eligibility": "Дата подання стосується фінального етапу. Перевірте місцеві умови відбору та способи подання в листі організатора."
+  },
+  {
+    "id": "genius-ukraine-2027",
+    "title": "GENIUS Olympiad Ukraine",
+    "source": "man",
+    "category": "science",
+    "organizer": "Мала академія наук України",
+    "description": "Національний відбір екологічних наукових і творчих проєктів для міжнародного фіналу.",
+    "url": "https://man.gov.ua/about/news/rozpochinayetssya-novij-sezon-genius-olympiad-ukraine",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "tags": [
+      "Екологія",
+      "Інженерія",
+      "Мистецтво"
+    ],
+    "goals": [
+      "Позмагатися",
+      "Створити проєкт"
+    ],
+    "scope": "national",
+    "grades": [
+      8,
+      11
+    ],
+    "eligibility": "Терміни для самостійних заявок й афілійованих закладів відрізняються. Перевірте регламент сезону.",
+    "stages": [
+      "Національний відбір",
+      "Міжнародний фінал для відібраних проєктів"
+    ]
+  },
+  {
+    "id": "kangaroo-national-2026",
+    "title": "Математичний конкурс «Кенгуру»",
+    "organizer": "Фізико-математичний науковий ліцей Львівської міської ради",
+    "description": "Всеукраїнський етап міжнародного конкурсу для учнів 2–6 класів із задачами на логіку й математику.",
+    "category": "olympiad",
+    "tags": [
+      "Математика"
+    ],
+    "goals": [
+      "Позмагатися"
+    ],
+    "grades": [
+      2,
+      6
+    ],
+    "scope": "national",
+    "format": "online",
+    "cost": "free",
+    "price": "Завдання безкоштовні. Для результату та сертифіката організатор передбачив пожертву.",
+    "start": "2026-12-11",
+    "end": "2026-12-13",
+    "state": "ongoing",
+    "eligibility": "Попередня реєстрація для проходження завдань не потрібна. Завдання доступні в дні проведення.",
+    "registration": "https://online.kangaroo.com.ua/",
+    "url": "https://www.kangaroo.com.ua/index.php?alias=rules&r=pages%2Fview",
+    "source": "kangaroo",
+    "checked": "2026-12-02",
+    "added": "2026-12-02"
+  },
+  {
+    "id": "ingenium-2026",
+    "title": "Командна інженерна олімпіада inGENium",
+    "organizer": "КАІ, Освітній холдинг А+ та АІК А+",
+    "description": "Учнівські команди аналізують технічне завдання, створюють прототип і захищають його перед журі.",
+    "category": "science",
+    "tags": [
+      "Інженерія",
+      "Фізика"
+    ],
+    "skills": [
+      "Робота в команді",
+      "Дизайн"
+    ],
+    "goals": [
+      "Позмагатися",
+      "Створити проєкт"
+    ],
+    "grades": [
+      7,
+      11
+    ],
+    "scope": "regional",
+    "format": "offline",
+    "start": "2026-11-21",
+    "end": "2026-11-28",
+    "state": "closed",
+    "eligibility": "Відкрита Київська обласна олімпіада для учнів 7–11 класів, рекомендовані команди по 4–6 учасників.",
+    "url": "https://ingenium.org.ua/",
+    "source": "ingenium",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "stages": [
+      "Захист концепції в КАІ",
+      "Доопрацювання прототипу",
+      "Фінальний захист"
+    ]
+  },
+  {
+    "id": "prom-programming-basics",
+    "source": "prometheus",
+    "organizer": "Prometheus · викладач КПІ ім. Ігоря Сікорського",
+    "title": "Основи програмування на Python",
+    "description": "Початковий курс з алгоритмів і Python, зокрема для школярів.",
+    "url": "https://prometheus.org.ua/prometheus-free/programming-basics/",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "course",
+    "category": "tech",
+    "tags": [
+      "Програмування"
+    ],
+    "scope": "global",
+    "format": "online",
+    "state": "ongoing",
+    "language": "Українська",
+    "cost": "free"
+  },
+  {
+    "id": "prom-python-fundamentals-for-everyone",
+    "source": "prometheus",
+    "organizer": "Prometheus",
+    "title": "Програмування для всіх: основи Python",
+    "description": "Україномовна версія вступного курсу Університету Мічигану.",
+    "url": "https://prometheus.org.ua/prometheus-free/python-fundamentals-for-everyone/",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "course",
+    "category": "tech",
+    "tags": [
+      "Програмування"
+    ],
+    "scope": "global",
+    "format": "online",
+    "state": "ongoing",
+    "language": "Українська",
+    "cost": "free"
+  },
+  {
+    "id": "prom-english-for-beginners",
+    "source": "prometheus",
+    "organizer": "Prometheus",
+    "title": "Англійська для початківців (A1–A2)",
+    "description": "Базова англійська з вправами на лексику й повсякденне спілкування.",
+    "url": "https://prometheus.org.ua/prometheus-free/english-for-beginners/",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "course",
+    "category": "program",
+    "tags": [
+      "Англійська мова"
+    ],
+    "scope": "global",
+    "format": "online",
+    "state": "ongoing",
+    "language": "Українська",
+    "cost": "free"
+  },
+  {
+    "id": "prom-math-zno-prep",
+    "source": "prometheus",
+    "organizer": "Prometheus",
+    "title": "Математика: підготовка до ЗНО",
+    "description": "Повторення шкільної математики за програмою ЗНО. Звіряй актуальні вимоги НМТ окремо.",
+    "url": "https://prometheus.org.ua/prometheus-free/math-zno-prep/",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "course",
+    "category": "program",
+    "tags": [
+      "Математика"
+    ],
+    "scope": "global",
+    "format": "online",
+    "state": "ongoing",
+    "language": "Українська",
+    "cost": "free"
+  },
+  {
+    "id": "prom-ukrainian-language-literature-zno",
+    "source": "prometheus",
+    "organizer": "Prometheus",
+    "title": "Українська мова та література: підготовка до ЗНО",
+    "description": "Лекції й завдання для повторення шкільної мови та літератури.",
+    "url": "https://prometheus.org.ua/prometheus-free/ukrainian-language-literature-zno/",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "course",
+    "category": "program",
+    "tags": [
+      "Українська мова"
+    ],
+    "scope": "global",
+    "format": "online",
+    "state": "ongoing",
+    "language": "Українська",
+    "cost": "free"
+  },
+  {
+    "id": "prom-history-ukraine-zno",
+    "source": "prometheus",
+    "organizer": "Prometheus",
+    "title": "Історія України: підготовка до ЗНО",
+    "description": "Огляд історії України з матеріалами для повторення.",
+    "url": "https://prometheus.org.ua/prometheus-free/history-ukraine-zno/",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "course",
+    "category": "program",
+    "tags": [
+      "Історія"
+    ],
+    "scope": "global",
+    "format": "online",
+    "state": "ongoing",
+    "language": "Українська",
+    "cost": "free"
+  },
+  {
+    "id": "prom-critical-thinking-science",
+    "source": "prometheus",
+    "organizer": "Prometheus",
+    "title": "Наука повсякденного мислення",
+    "description": "Курс про те, як оцінювати докази й перевіряти власні судження.",
+    "url": "https://prometheus.org.ua/prometheus-free/critical-thinking-science/",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "course",
+    "category": "program",
+    "tags": [
+      "Філософія"
+    ],
+    "scope": "global",
+    "format": "online",
+    "state": "ongoing",
+    "language": "Українська",
+    "cost": "free"
+  },
+  {
+    "id": "prom-how-to-learn",
+    "source": "prometheus",
+    "organizer": "Prometheus",
+    "title": "Навчаймось вчитись",
+    "description": "Прийоми, які допомагають опановувати складні предмети.",
+    "url": "https://prometheus.org.ua/prometheus-free/how-to-learn/",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "course",
+    "category": "program",
+    "tags": [
+      "Філософія"
+    ],
+    "scope": "global",
+    "format": "online",
+    "state": "ongoing",
+    "language": "Українська",
+    "cost": "free"
+  },
+  {
+    "id": "prom-prostogroshi-financecourse",
+    "source": "prometheus",
+    "organizer": "Prometheus",
+    "title": "Просто про гроші",
+    "description": "Вступ до фінансової грамотності й розуміння грошей.",
+    "url": "https://prometheus.org.ua/prometheus-free/prostogroshi-financecourse/",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "course",
+    "category": "program",
+    "tags": [
+      "Підприємництво"
+    ],
+    "scope": "global",
+    "format": "online",
+    "state": "ongoing",
+    "language": "Українська",
+    "cost": "free"
+  },
+  {
+    "id": "prom-personal-and-family-budget",
+    "source": "prometheus",
+    "organizer": "Prometheus",
+    "title": "Особистий та сімейний бюджет",
+    "description": "Основи планування доходів, витрат і заощаджень.",
+    "url": "https://prometheus.org.ua/prometheus-free/personal-and-family-budget/",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "course",
+    "category": "program",
+    "tags": [
+      "Підприємництво"
+    ],
+    "scope": "global",
+    "format": "online",
+    "state": "ongoing",
+    "language": "Українська",
+    "cost": "free"
+  },
+  {
+    "id": "prom-cs50-programming-for-business",
+    "source": "prometheus",
+    "organizer": "Prometheus",
+    "title": "CS50: основи програмування для бізнесу",
+    "description": "Вступ до комп’ютерних наук українською для слухачів без технічної підготовки.",
+    "url": "https://prometheus.org.ua/prometheus-free/cs50-programming-for-business/",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "course",
+    "category": "tech",
+    "tags": [
+      "Програмування"
+    ],
+    "scope": "global",
+    "format": "online",
+    "state": "ongoing",
+    "language": "Українська",
+    "cost": "free"
+  },
+  {
+    "id": "diia-artificial-intelligence-for-schoolchildren",
+    "source": "diia",
+    "organizer": "Дія.Освіта",
+    "title": "Штучний інтелект для школярів",
+    "description": "Освітній серіал про ШІ для школярів.",
+    "url": "https://osvita.diia.gov.ua/courses/artificial-intelligence-for-schoolchildren",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "course",
+    "category": "tech",
+    "tags": [
+      "Штучний інтелект"
+    ],
+    "scope": "global",
+    "format": "online",
+    "state": "ongoing",
+    "language": "Українська"
+  },
+  {
+    "id": "diia-digital-professions",
+    "source": "diia",
+    "organizer": "Дія.Освіта",
+    "title": "Нові цифрові професії",
+    "description": "Знайомство з професіями, які з’явилися завдяки цифровим технологіям.",
+    "url": "https://osvita.diia.gov.ua/courses/digital-professions",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "course",
+    "category": "tech",
+    "tags": [
+      "Інформатика"
+    ],
+    "scope": "global",
+    "format": "online",
+    "state": "ongoing",
+    "language": "Українська"
+  },
+  {
+    "id": "diia-artificial-intelligence-2",
+    "source": "diia",
+    "organizer": "Дія.Освіта",
+    "title": "Штучний інтелект",
+    "description": "Освітній серіал про застосування штучного інтелекту.",
+    "url": "https://osvita.diia.gov.ua/courses/artificial-intelligence-2",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "course",
+    "category": "tech",
+    "tags": [
+      "Штучний інтелект"
+    ],
+    "scope": "global",
+    "format": "online",
+    "state": "ongoing",
+    "language": "Українська"
+  },
+  {
+    "id": "diia-cyber-hygiene-for-youth",
+    "source": "diia",
+    "organizer": "Дія.Освіта",
+    "title": "Кібергігієна для молоді",
+    "description": "Як захищати свої дані та облікові записи онлайн.",
+    "url": "https://osvita.diia.gov.ua/courses/cyber-hygiene-for-youth",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "course",
+    "category": "tech",
+    "tags": [
+      "Інформатика"
+    ],
+    "scope": "global",
+    "format": "online",
+    "state": "ongoing",
+    "language": "Українська"
+  },
+  {
+    "id": "diia-future-ai-leaders",
+    "source": "diia",
+    "organizer": "Дія.Освіта",
+    "title": "Майбутні лідери ШІ",
+    "description": "Навчальний серіал, присвячений штучному інтелекту.",
+    "url": "https://osvita.diia.gov.ua/courses/future-ai-leaders",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "course",
+    "category": "tech",
+    "tags": [
+      "Штучний інтелект"
+    ],
+    "scope": "global",
+    "format": "online",
+    "state": "ongoing",
+    "language": "Українська"
+  },
+  {
+    "id": "diia-discover-career-paths-in-it",
+    "source": "diia",
+    "organizer": "Дія.Освіта",
+    "title": "Відкрий для себе кар’єрні шляхи в ІТ",
+    "description": "Огляд напрямів роботи в галузі IT.",
+    "url": "https://osvita.diia.gov.ua/courses/discover-career-paths-in-it",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "course",
+    "category": "tech",
+    "tags": [
+      "Інформатика"
+    ],
+    "scope": "global",
+    "format": "online",
+    "state": "ongoing",
+    "language": "Українська"
+  },
+  {
+    "id": "diia-digital-skills-and-online-safety",
+    "source": "diia",
+    "organizer": "Дія.Освіта",
+    "title": "Цифрові навички та онлайн-безпека",
+    "description": "Відеоуроки про захист даних і розпізнавання фейків.",
+    "url": "https://osvita.diia.gov.ua/courses/digital-skills-and-online-safety",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "course",
+    "category": "tech",
+    "tags": [
+      "Інформатика"
+    ],
+    "scope": "global",
+    "format": "online",
+    "state": "ongoing",
+    "language": "Українська"
+  },
+  {
+    "id": "diia-digital-finance",
+    "source": "diia",
+    "organizer": "Дія.Освіта",
+    "title": "Дружні цифрові фінанси",
+    "description": "Освітній серіал про користування цифровими фінансовими послугами.",
+    "url": "https://osvita.diia.gov.ua/courses/digital-finance",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "course",
+    "category": "program",
+    "tags": [
+      "Підприємництво"
+    ],
+    "scope": "global",
+    "format": "online",
+    "state": "ongoing",
+    "language": "Українська"
+  },
+  {
+    "id": "diia-childrens-rights-how-to-use-them",
+    "source": "diia",
+    "organizer": "Дія.Освіта",
+    "title": "Права дитини: як ними користуватися",
+    "description": "Приклади й пояснення прав дітей та підлітків.",
+    "url": "https://osvita.diia.gov.ua/courses/childrens-rights-how-to-use-them",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "course",
+    "category": "program",
+    "tags": [
+      "Правознавство"
+    ],
+    "scope": "global",
+    "format": "online",
+    "state": "ongoing",
+    "language": "Українська"
+  },
+  {
+    "id": "cs50p-harvard",
+    "source": "harvard",
+    "organizer": "Harvard CS50",
+    "title": "CS50: програмування на Python",
+    "description": "Десять тем з Python, лекції й практичні завдання англійською.",
+    "url": "https://cs50.harvard.edu/python/",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "course",
+    "category": "tech",
+    "tags": [
+      "Програмування",
+      "Python"
+    ],
+    "scope": "global",
+    "format": "online",
+    "state": "ongoing",
+    "language": "Англійська",
+    "cost": "free",
+    "video": "https://www.youtube.com/watch?v=OvKCESUCWII"
+  },
+  {
+    "id": "fcc-web",
+    "source": "fcc",
+    "organizer": "freeCodeCamp",
+    "title": "Адаптивна веброзробка",
+    "description": "Практичні завдання й проєкти з HTML та CSS.",
+    "url": "https://www.freecodecamp.org/learn/responsive-web-design",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "course",
+    "category": "tech",
+    "tags": [
+      "Програмування",
+      "Веброзробка"
+    ],
+    "scope": "global",
+    "format": "online",
+    "state": "ongoing",
+    "language": "Англійська",
+    "cost": "free"
+  },
+  {
+    "id": "fcc-full-stack",
+    "source": "fcc",
+    "organizer": "freeCodeCamp",
+    "title": "Full-Stack Developer",
+    "description": "Англомовна програма з клієнтської й серверної веброзробки.",
+    "url": "https://www.freecodecamp.org/learn/full-stack-developer-v9",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "course",
+    "category": "tech",
+    "tags": [
+      "Програмування",
+      "Веброзробка"
+    ],
+    "scope": "global",
+    "format": "online",
+    "state": "ongoing",
+    "language": "Англійська",
+    "cost": "free"
+  },
+  {
+    "id": "khan-js",
+    "source": "khan",
+    "organizer": "Khan Academy",
+    "title": "Програмування на JavaScript і веб",
+    "description": "Інтерактивні уроки Khan Academy з програмування та вебу.",
+    "url": "https://www.khanacademy.org/computing/computer-programming/computer-programming",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "course",
+    "category": "tech",
+    "tags": [
+      "Програмування",
+      "Веброзробка"
+    ],
+    "scope": "global",
+    "format": "online",
+    "state": "ongoing",
+    "language": "Англійська",
+    "cost": "free"
+  },
+  {
+    "id": "edera-very-verified",
+    "source": "edera",
+    "organizer": "EdEra",
+    "title": "Very Verified 2.0",
+    "description": "Курс із медіаграмотності й перевірки інформації.",
+    "url": "https://study.ed-era.com/uk/courses/course/6177",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "course",
+    "category": "program",
+    "tags": [
+      "Інформатика",
+      "Філософія"
+    ],
+    "scope": "global",
+    "format": "online",
+    "state": "ongoing",
+    "language": "Українська",
+    "cost": "free"
+  },
+  {
+    "id": "knu-math-2027",
+    "source": "knu",
+    "organizer": "КНУ імені Тараса Шевченка",
+    "title": "Олімпіада КНУ з математики",
+    "description": "Олімпіада для школярів і абітурієнтів факультету комп’ютерних наук та кібернетики.",
+    "url": "https://csc.knu.ua/media/filer_public/c7/e5/c7e5a8f0-87e2-4b05-a8ab-e9485698dcfd/plan_fknk_2026_2027_final.pdf",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "olympiad",
+    "category": "olympiad",
+    "tags": [
+      "Математика"
+    ],
+    "scope": "national",
+    "start": "2027-04-17",
+    "end": "2027-04-17",
+    "format": "offline",
+    "state": "upcoming",
+    "eligibility": "Дедлайн і класи у календарі факультету не вказані."
+  },
+  {
+    "id": "knu-it-2027",
+    "source": "knu",
+    "organizer": "КНУ імені Тараса Шевченка",
+    "title": "Олімпіада КНУ з інформаційних технологій",
+    "description": "Олімпіада для школярів і абітурієнтів факультету комп’ютерних наук та кібернетики.",
+    "url": "https://csc.knu.ua/media/filer_public/c7/e5/c7e5a8f0-87e2-4b05-a8ab-e9485698dcfd/plan_fknk_2026_2027_final.pdf",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "olympiad",
+    "category": "olympiad",
+    "tags": [
+      "Інформатика"
+    ],
+    "scope": "national",
+    "start": "2027-04-24",
+    "end": "2027-04-24",
+    "format": "online",
+    "state": "upcoming",
+    "eligibility": "Дедлайн і класи у календарі факультету не вказані."
+  },
+  {
+    "id": "knu-coding-2027",
+    "source": "knu",
+    "organizer": "КНУ імені Тараса Шевченка",
+    "title": "Олімпіада КНУ з програмування",
+    "description": "Олімпіада для школярів і абітурієнтів факультету комп’ютерних наук та кібернетики.",
+    "url": "https://csc.knu.ua/media/filer_public/c7/e5/c7e5a8f0-87e2-4b05-a8ab-e9485698dcfd/plan_fknk_2026_2027_final.pdf",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "olympiad",
+    "category": "olympiad",
+    "tags": [
+      "Програмування"
+    ],
+    "scope": "national",
+    "start": "2027-05-01",
+    "end": "2027-05-01",
+    "format": "online",
+    "state": "upcoming",
+    "eligibility": "Дедлайн і класи у календарі факультету не вказані."
+  },
+  {
+    "id": "oa-english-2027",
+    "source": "oa",
+    "organizer": "Острозька академія",
+    "title": "Інтернет-олімпіада з англійської мови",
+    "description": "Олімпіада Острозької академії з трьома етапами онлайн-тестування.",
+    "url": "https://olimp.oa.edu.ua/?lang=uk",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "olympiad",
+    "category": "olympiad",
+    "tags": [
+      "Англійська мова"
+    ],
+    "scope": "national",
+    "grades": [
+      9,
+      11
+    ],
+    "opens": "2026-12-02",
+    "deadline": "2027-01-04",
+    "start": "2027-01-07",
+    "end": "2027-01-08",
+    "format": "online",
+    "registration": "https://olimp.oa.edu.ua/enrol/index.php?id=9",
+    "applicationMode": "individual",
+    "applicationSteps": [
+      "Створи або підтвердь обліковий запис на порталі Острозької академії.",
+      "Відкрий курс олімпіади та обери самореєстрацію. Звір додаткові вимоги в оголошенні."
+    ]
+  },
+  {
+    "id": "oa-ukrainian-2026",
+    "source": "oa",
+    "organizer": "Острозька академія",
+    "title": "Інтернет-олімпіада з української мови й літератури",
+    "description": "Олімпіада Острозької академії для учнів 11 класу.",
+    "url": "https://www.oa.edu.ua/ua/info/news/2026/26-01-01",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "olympiad",
+    "category": "olympiad",
+    "tags": [
+      "Українська мова"
+    ],
+    "scope": "national",
+    "grades": [
+      11,
+      11
+    ],
+    "deadline": "2026-02-15",
+    "format": "online",
+    "state": "closed"
+  },
+  {
+    "id": "lpnu-school-2026",
+    "source": "lpnu",
+    "organizer": "Львівська політехніка",
+    "title": "Майбутнє з Політехнікою",
+    "description": "Предметні олімпіади Львівської політехніки для школярів, із заочним та очним турами.",
+    "url": "https://lpnu.ua/inntspko/olimpiada-dlia-shkoliariv-maibutnie-z-politekhnikoiu",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "olympiad",
+    "category": "olympiad",
+    "tags": [
+      "Математика"
+    ],
+    "scope": "national",
+    "format": "hybrid",
+    "state": "closed"
+  },
+  {
+    "id": "man-philosophy",
+    "source": "man",
+    "organizer": "Мала академія наук України",
+    "title": "Всеукраїнська олімпіада з філософії",
+    "description": "Змагання для 8–11 класів з написанням есе українською або англійською.",
+    "url": "https://man.gov.ua/contests/vseukrayinsska-olimpiada-z-filosofiyi",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "olympiad",
+    "category": "olympiad",
+    "tags": [
+      "Філософія"
+    ],
+    "scope": "national",
+    "grades": [
+      8,
+      11
+    ]
+  },
+  {
+    "id": "uoi-informatics-2027",
+    "source": "uoi-news",
+    "organizer": "Всеукраїнські олімпіади з інформатики",
+    "title": "Всеукраїнська олімпіада з інформатики",
+    "description": "Сезон 2027. Терміни першого етапу залежать від області й наведені на сайті організатора.",
+    "url": "https://uoi.ua/news/uoi2027-registration",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "olympiad",
+    "category": "olympiad",
+    "tags": [
+      "Інформатика"
+    ],
+    "scope": "national",
+    "eligibility": "Дати й умови залежать від регіону та етапу."
+  },
+  {
+    "id": "olimpis-math-2027",
+    "source": "olimpis",
+    "organizer": "Олімпіс",
+    "title": "«Олімпіс»: Математика",
+    "description": "Весняна сесія дистанційного конкурсу для учнів 1–11 класів.",
+    "url": "https://www.olimpis.com.ua/ua/konkurs-z-matematiki/dati-konkursu",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "olympiad",
+    "category": "olympiad",
+    "tags": [
+      "Математика"
+    ],
+    "scope": "global",
+    "grades": [
+      1,
+      11
+    ],
+    "format": "online",
+    "start": "2027-03-01",
+    "end": "2027-03-31",
+    "deadline": "2027-03-31",
+    "state": "upcoming"
+  },
+  {
+    "id": "olimpis-bio-2027",
+    "source": "olimpis",
+    "organizer": "Олімпіс",
+    "title": "«Олімпіс»: Біологія",
+    "description": "Весняна сесія дистанційного конкурсу для учнів 1–11 класів.",
+    "url": "https://www.olimpis.com.ua/ua/konkurs-z-biologii/dati-konkursu",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "olympiad",
+    "category": "olympiad",
+    "tags": [
+      "Біологія"
+    ],
+    "scope": "global",
+    "grades": [
+      1,
+      11
+    ],
+    "format": "online",
+    "start": "2027-03-01",
+    "end": "2027-03-31",
+    "deadline": "2027-03-31",
+    "state": "upcoming"
+  },
+  {
+    "id": "olimpis-it-2027",
+    "source": "olimpis",
+    "organizer": "Олімпіс",
+    "title": "«Олімпіс»: Інформатика",
+    "description": "Весняна сесія дистанційного конкурсу для учнів 1–11 класів.",
+    "url": "https://www.olimpis.com.ua/ua/konkurs-z-informatiki/dati-konkursu",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "kind": "olympiad",
+    "category": "olympiad",
+    "tags": [
+      "Інформатика"
+    ],
+    "scope": "global",
+    "grades": [
+      1,
+      11
+    ],
+    "format": "online",
+    "start": "2027-03-01",
+    "end": "2027-03-31",
+    "deadline": "2027-03-31",
+    "state": "upcoming"
+  },
+  {
+    "id": "ecosoft-2027",
+    "source": "nenc",
+    "organizer": "НЕНЦ МОН України",
+    "title": "Екософт та INFOMATRIX 2027",
+    "description": "Чемпіонат з інформаційних технологій і відбір комп’ютерних проєктів. Перший етап проходить дистанційно.",
+    "url": "https://nenc.gov.ua/wp-content/uploads/2026/11/2026-11-363.pdf",
+    "tags": [
+      "Інформатика",
+      "Програмування"
+    ],
+    "kind": "olympiad",
+    "category": "olympiad",
+    "scope": "national",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "opens": "2026-11-12",
+    "deadline": "2027-02-10",
+    "start": "2027-02-24",
+    "end": "2027-02-26",
+    "registration": "https://forms.gle/uhQnawDhGHJo6TBW7",
+    "eligibility": "Після реєстрації розробки потрібно окремо подати відеозахист. Остаточний формат фіналу повідомить НЕНЦ.",
+    "applicationSteps": [
+      "Подай матеріали авторської розробки через Google-форму в оголошенні.",
+      "Окремо завантаж відеозахист через другу форму з регламенту."
+    ]
+  },
+  {
+    "id": "man-puzzles-2026",
+    "source": "man",
+    "organizer": "Мала академія наук України",
+    "title": "Всеукраїнський конкурс командних математичних головоломок",
+    "description": "Команди з 2–4 учасників розв’язують математичні головоломки онлайн.",
+    "url": "https://man.gov.ua/about/news/zaproshuyemo-doluchitisya-do-matematichnih-zmagans-vid-nc-manu",
+    "tags": [
+      "Математика"
+    ],
+    "kind": "olympiad",
+    "category": "olympiad",
+    "scope": "national",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "grades": [
+      5,
+      11
+    ],
+    "deadline": "2026-11-22",
+    "start": "2026-11-24",
+    "end": "2026-11-26",
+    "format": "online",
+    "state": "closed"
+  },
+  {
+    "id": "man-geometry-yasinsky-2026",
+    "source": "man",
+    "organizer": "Мала академія наук України",
+    "title": "Міжнародна олімпіада з геометрії імені Ясінського",
+    "description": "Онлайн-змагання з п’ятьма задачами з геометрії.",
+    "url": "https://man.gov.ua/about/news/zaproshuyemo-doluchitisya-do-matematichnih-zmagans-vid-nc-manu",
+    "tags": [
+      "Математика"
+    ],
+    "kind": "olympiad",
+    "category": "olympiad",
+    "scope": "global",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "grades": [
+      8,
+      11
+    ],
+    "start": "2026-11-22",
+    "end": "2026-11-22",
+    "format": "online",
+    "state": "closed"
+  },
+  {
+    "id": "ophs-physics-olympiad",
+    "source": "ophs",
+    "organizer": "Open Physics High School",
+    "title": "Всеукраїнська інтернет-олімпіада з фізики",
+    "description": "Змагання з фізики з дистанційними турами. На сайті є завдання попередніх сезонів.",
+    "url": "https://www.ophs-intolymp.org/uk/",
+    "tags": [
+      "Фізика"
+    ],
+    "kind": "olympiad",
+    "category": "olympiad",
+    "scope": "national",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "eligibility": "Актуальні дати нового набору уточнюйте в організатора."
+  },
+  {
+    "id": "man-lviv-2026-2027",
+    "source": "man-lviv",
+    "organizer": "Львівська обласна МАН",
+    "title": "Учнівські олімпіади Львівщини 2026/2027",
+    "description": "Графіки та документи першого й другого етапів олімпіад у Львівській області.",
+    "url": "https://oman.lviv.ua/olimpiady-2026/",
+    "tags": [
+      "Математика",
+      "Фізика",
+      "Хімія",
+      "Інформатика",
+      "Історія",
+      "Українська мова"
+    ],
+    "kind": "olympiad",
+    "category": "olympiad",
+    "scope": "regional",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "regions": [
+      "Львівська"
+    ],
+    "eligibility": "Перший етап уже завершено. Для другого діють окремі графіки й умови допуску."
+  },
+  {
+    "id": "knu-mechmat-2026",
+    "source": "knu-mechmat",
+    "organizer": "Механіко-математичний факультет КНУ",
+    "title": "Олімпіада ММФ КНУ з математики",
+    "description": "Математична олімпіада для вступників 2026 року з дистанційним і фінальним турами.",
+    "url": "https://mechmat.knu.ua/golovna/abiturientu/olimpiada-dlya-abituriyentiv/",
+    "tags": [
+      "Математика"
+    ],
+    "kind": "olympiad",
+    "category": "olympiad",
+    "scope": "national",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "state": "closed"
+  },
+  {
+    "id": "genius-coding-2027",
+    "source": "man",
+    "organizer": "Мала академія наук України",
+    "title": "GENIUS Olympiad Ukraine: програмування",
+    "description": "Український відбір у категорії «Програмування» із власним проєктом.",
+    "url": "https://ukraine.geniusolympiad.org/",
+    "tags": [
+      "Програмування",
+      "Екологія"
+    ],
+    "kind": "olympiad",
+    "category": "tech",
+    "scope": "national",
+    "format": "online",
+    "state": "open",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "grades": [
+      8,
+      11
+    ],
+    "deadline": "2026-12-11",
+    "registration": "https://jasu-international.forms.app/genius-olympiad-ukraine-2027-project-registration-coding",
+    "eligibility": "Окремий термін для категорії «Програмування». Уточни вимоги до проєкту в правилах своєї категорії.",
+    "applicationSteps": [
+      "Обери категорію «Програмування» та звір вимоги до проєкту.",
+      "Подай проєкт через окрему форму цієї категорії."
+    ]
+  },
+  {
+    "id": "naurok-dignity-2026",
+    "source": "naurok",
+    "organizer": "На Урок",
+    "title": "Всеукраїнський конкурс «День Гідності та Свободи»",
+    "description": "Онлайн-завдання з історії та громадянської освіти.",
+    "url": "https://naurok.com.ua/konkurs/dignity_26",
+    "tags": [
+      "Історія",
+      "Правознавство"
+    ],
+    "kind": "olympiad",
+    "category": "olympiad",
+    "scope": "national",
+    "format": "online",
+    "state": "open",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "grades": [
+      1,
+      11
+    ],
+    "opens": "2026-11-16",
+    "start": "2026-11-16",
+    "end": "2026-12-14",
+    "deadline": "2026-12-14",
+    "cost": "free",
+    "registration": "https://naurok.com.ua/konkurs/dignity_26",
+    "applicationMode": "school",
+    "applicationSteps": [
+      "Вчитель натискає «Зареєструвати учнів» на сторінці конкурсу.",
+      "Учень отримує пароль і завдання від учителя."
+    ]
+  },
+  {
+    "id": "woa-math-2027",
+    "source": "woa",
+    "organizer": "World Olympiads Association",
+    "title": "Математика — World Olympiads Association",
+    "description": "Міжнародна онлайн-олімпіада сезону 2026/2027.",
+    "url": "https://www.worldolympiads.org/international-registration",
+    "tags": [
+      "Математика"
+    ],
+    "kind": "olympiad",
+    "category": "olympiad",
+    "scope": "global",
+    "format": "online",
+    "state": "open",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "registration": "https://www.worldolympiads.org/international-registration",
+    "language": "Англійська",
+    "applicationMode": "individual",
+    "series": "World Olympiads Association",
+    "eligibility": "Форма для учнів, які навчаються поза Індією. Організатор надсилає календар і правила після реєстрації. Перевір клас і внесок у формі.",
+    "applicationSteps": [
+      "Відкрий міжнародну форму, обери клас і відповідну дисципліну.",
+      "Дочекайся інструкцій організатора щодо дати й формату."
+    ]
+  },
+  {
+    "id": "woa-science-2027",
+    "source": "woa",
+    "organizer": "World Olympiads Association",
+    "title": "Природничі науки — World Olympiads Association",
+    "description": "Міжнародна онлайн-олімпіада сезону 2026/2027.",
+    "url": "https://www.worldolympiads.org/international-registration",
+    "tags": [
+      "Фізика",
+      "Біологія",
+      "Хімія"
+    ],
+    "kind": "olympiad",
+    "category": "olympiad",
+    "scope": "global",
+    "format": "online",
+    "state": "open",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "registration": "https://www.worldolympiads.org/international-registration",
+    "language": "Англійська",
+    "applicationMode": "individual",
+    "series": "World Olympiads Association",
+    "eligibility": "Форма для учнів, які навчаються поза Індією. Організатор надсилає календар і правила після реєстрації. Перевір клас і внесок у формі.",
+    "applicationSteps": [
+      "Відкрий міжнародну форму, обери клас і відповідну дисципліну.",
+      "Дочекайся інструкцій організатора щодо дати й формату."
+    ]
+  },
+  {
+    "id": "woa-english-2027",
+    "source": "woa",
+    "organizer": "World Olympiads Association",
+    "title": "Англійська мова — World Olympiads Association",
+    "description": "Міжнародна онлайн-олімпіада сезону 2026/2027.",
+    "url": "https://www.worldolympiads.org/international-registration",
+    "tags": [
+      "Англійська мова"
+    ],
+    "kind": "olympiad",
+    "category": "olympiad",
+    "scope": "global",
+    "format": "online",
+    "state": "open",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "registration": "https://www.worldolympiads.org/international-registration",
+    "language": "Англійська",
+    "applicationMode": "individual",
+    "series": "World Olympiads Association",
+    "eligibility": "Форма для учнів, які навчаються поза Індією. Організатор надсилає календар і правила після реєстрації. Перевір клас і внесок у формі.",
+    "applicationSteps": [
+      "Відкрий міжнародну форму, обери клас і відповідну дисципліну.",
+      "Дочекайся інструкцій організатора щодо дати й формату."
+    ]
+  },
+  {
+    "id": "woa-cyber-2027",
+    "source": "woa",
+    "organizer": "World Olympiads Association",
+    "title": "Кіберолімпіада — World Olympiads Association",
+    "description": "Міжнародна онлайн-олімпіада сезону 2026/2027.",
+    "url": "https://www.worldolympiads.org/international-registration",
+    "tags": [
+      "Інформатика"
+    ],
+    "kind": "olympiad",
+    "category": "olympiad",
+    "scope": "global",
+    "format": "online",
+    "state": "open",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "registration": "https://www.worldolympiads.org/international-registration",
+    "language": "Англійська",
+    "applicationMode": "individual",
+    "series": "World Olympiads Association",
+    "eligibility": "Форма для учнів, які навчаються поза Індією. Організатор надсилає календар і правила після реєстрації. Перевір клас і внесок у формі.",
+    "applicationSteps": [
+      "Відкрий міжнародну форму, обери клас і відповідну дисципліну.",
+      "Дочекайся інструкцій організатора щодо дати й формату."
+    ]
+  },
+  {
+    "id": "crest-english-2027",
+    "source": "crest",
+    "organizer": "CREST Olympiads",
+    "title": "Англійська мова — CREST Olympiads",
+    "description": "Міжнародна предметна олімпіада з індивідуальною реєстрацією.",
+    "url": "https://www.crestolympiads.com/exam-schedule",
+    "tags": [
+      "Англійська мова"
+    ],
+    "kind": "olympiad",
+    "category": "olympiad",
+    "scope": "global",
+    "format": "online",
+    "state": "open",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "grades": [
+      1,
+      10
+    ],
+    "start": "2027-01-30",
+    "registration": "https://www.crestolympiads.com/registration",
+    "language": "Англійська",
+    "applicationMode": "either",
+    "series": "CREST Olympiads",
+    "cost": "paid",
+    "eligibility": "Дата у картці — перший слот січневої або лютневої сесії. Перевір доступність слота, внесок і термін прийому заявок у формі.",
+    "applicationSteps": [
+      "Відкрий індивідуальну форму та обери свій клас.",
+      "Перевір, чи доступна потрібна олімпіада й дата, перш ніж сплачувати внесок."
+    ],
+    "end": "2027-02-01"
+  },
+  {
+    "id": "crest-math-2027",
+    "source": "crest",
+    "organizer": "CREST Olympiads",
+    "title": "Математика — CREST Olympiads",
+    "description": "Міжнародна предметна олімпіада з індивідуальною реєстрацією.",
+    "url": "https://www.crestolympiads.com/exam-schedule",
+    "tags": [
+      "Математика"
+    ],
+    "kind": "olympiad",
+    "category": "olympiad",
+    "scope": "global",
+    "format": "online",
+    "state": "open",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "grades": [
+      1,
+      10
+    ],
+    "start": "2027-02-09",
+    "registration": "https://www.crestolympiads.com/registration",
+    "language": "Англійська",
+    "applicationMode": "either",
+    "series": "CREST Olympiads",
+    "cost": "paid",
+    "eligibility": "Дата у картці — перший слот січневої або лютневої сесії. Перевір доступність слота, внесок і термін прийому заявок у формі.",
+    "applicationSteps": [
+      "Відкрий індивідуальну форму та обери свій клас.",
+      "Перевір, чи доступна потрібна олімпіада й дата, перш ніж сплачувати внесок."
+    ],
+    "end": "2027-02-10"
+  },
+  {
+    "id": "crest-science-2027",
+    "source": "crest",
+    "organizer": "CREST Olympiads",
+    "title": "Природничі науки — CREST Olympiads",
+    "description": "Міжнародна предметна олімпіада з індивідуальною реєстрацією.",
+    "url": "https://www.crestolympiads.com/exam-schedule",
+    "tags": [
+      "Біологія"
+    ],
+    "kind": "olympiad",
+    "category": "olympiad",
+    "scope": "global",
+    "format": "online",
+    "state": "open",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "grades": [
+      1,
+      10
+    ],
+    "start": "2027-02-04",
+    "registration": "https://www.crestolympiads.com/registration",
+    "language": "Англійська",
+    "applicationMode": "either",
+    "series": "CREST Olympiads",
+    "cost": "paid",
+    "eligibility": "Дата у картці — перший слот січневої або лютневої сесії. Перевір доступність слота, внесок і термін прийому заявок у формі.",
+    "applicationSteps": [
+      "Відкрий індивідуальну форму та обери свій клас.",
+      "Перевір, чи доступна потрібна олімпіада й дата, перш ніж сплачувати внесок."
+    ],
+    "end": "2027-02-06"
+  },
+  {
+    "id": "crest-reasoning-2027",
+    "source": "crest",
+    "organizer": "CREST Olympiads",
+    "title": "Логіка — CREST Olympiads",
+    "description": "Міжнародна предметна олімпіада з індивідуальною реєстрацією.",
+    "url": "https://www.crestolympiads.com/exam-schedule",
+    "tags": [
+      "Математика"
+    ],
+    "kind": "olympiad",
+    "category": "olympiad",
+    "scope": "global",
+    "format": "online",
+    "state": "open",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "grades": [
+      1,
+      10
+    ],
+    "start": "2027-01-09",
+    "registration": "https://www.crestolympiads.com/registration",
+    "language": "Англійська",
+    "applicationMode": "either",
+    "series": "CREST Olympiads",
+    "cost": "paid",
+    "eligibility": "Дата у картці — перший слот січневої або лютневої сесії. Перевір доступність слота, внесок і термін прийому заявок у формі.",
+    "applicationSteps": [
+      "Відкрий індивідуальну форму та обери свій клас.",
+      "Перевір, чи доступна потрібна олімпіада й дата, перш ніж сплачувати внесок."
+    ],
+    "end": "2027-01-19"
+  },
+  {
+    "id": "crest-cyber-2027",
+    "source": "crest",
+    "organizer": "CREST Olympiads",
+    "title": "Кіберолімпіада — CREST Olympiads",
+    "description": "Міжнародна предметна олімпіада з індивідуальною реєстрацією.",
+    "url": "https://www.crestolympiads.com/exam-schedule",
+    "tags": [
+      "Інформатика"
+    ],
+    "kind": "olympiad",
+    "category": "olympiad",
+    "scope": "global",
+    "format": "online",
+    "state": "open",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "grades": [
+      1,
+      10
+    ],
+    "start": "2027-01-12",
+    "registration": "https://www.crestolympiads.com/registration",
+    "language": "Англійська",
+    "applicationMode": "either",
+    "series": "CREST Olympiads",
+    "cost": "paid",
+    "eligibility": "Дата у картці — перший слот січневої або лютневої сесії. Перевір доступність слота, внесок і термін прийому заявок у формі.",
+    "applicationSteps": [
+      "Відкрий індивідуальну форму та обери свій клас.",
+      "Перевір, чи доступна потрібна олімпіада й дата, перш ніж сплачувати внесок."
+    ],
+    "end": "2027-01-27"
+  },
+  {
+    "id": "crest-green-2027",
+    "source": "crest",
+    "organizer": "CREST Olympiads",
+    "title": "Green Warrior — CREST Olympiads",
+    "description": "Міжнародна предметна олімпіада з індивідуальною реєстрацією.",
+    "url": "https://www.crestolympiads.com/exam-schedule",
+    "tags": [
+      "Екологія"
+    ],
+    "kind": "olympiad",
+    "category": "olympiad",
+    "scope": "global",
+    "format": "online",
+    "state": "open",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "grades": [
+      1,
+      10
+    ],
+    "start": "2027-01-14",
+    "registration": "https://www.crestolympiads.com/registration",
+    "language": "Англійська",
+    "applicationMode": "either",
+    "series": "CREST Olympiads",
+    "cost": "paid",
+    "eligibility": "Дата у картці — перший слот січневої або лютневої сесії. Перевір доступність слота, внесок і термін прийому заявок у формі.",
+    "applicationSteps": [
+      "Відкрий індивідуальну форму та обери свій клас.",
+      "Перевір, чи доступна потрібна олімпіада й дата, перш ніж сплачувати внесок."
+    ],
+    "end": "2027-01-23"
+  },
+  {
+    "id": "crest-spellbee-2027",
+    "source": "crest",
+    "organizer": "CREST Olympiads",
+    "title": "Зимовий Spell Bee — CREST Olympiads",
+    "description": "Міжнародна предметна олімпіада з індивідуальною реєстрацією.",
+    "url": "https://www.crestolympiads.com/exam-schedule",
+    "tags": [
+      "Англійська мова"
+    ],
+    "kind": "olympiad",
+    "category": "olympiad",
+    "scope": "global",
+    "format": "online",
+    "state": "open",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "grades": [
+      1,
+      8
+    ],
+    "start": "2027-01-07",
+    "registration": "https://www.crestolympiads.com/registration",
+    "language": "Англійська",
+    "applicationMode": "either",
+    "series": "CREST Olympiads",
+    "cost": "paid",
+    "price": "15 USD для учнів, що навчаються за межами Індії.",
+    "eligibility": "Дата у картці — перший слот січневої або лютневої сесії. Перевір доступність слота, внесок і термін прийому заявок у формі.",
+    "applicationSteps": [
+      "Відкрий індивідуальну форму та обери свій клас.",
+      "Перевір, чи доступна потрібна олімпіада й дата, перш ніж сплачувати внесок."
+    ],
+    "end": "2027-01-16"
+  },
+  {
+    "id": "gyso-2027",
+    "source": "gyso",
+    "organizer": "Global Youth Science Olympiad",
+    "title": "Global Youth Science Olympiad 2027",
+    "description": "Попередня реєстрація на міжнародне предметне змагання.",
+    "url": "https://gysolympiad.com/",
+    "tags": [
+      "Математика",
+      "Біологія",
+      "Хімія",
+      "Фізика",
+      "Інформатика"
+    ],
+    "kind": "olympiad",
+    "category": "olympiad",
+    "scope": "global",
+    "format": "hybrid",
+    "state": "open",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "opens": "2026-11-10",
+    "deadline": "2027-03-01",
+    "registration": "https://gysolympiad.com/register/",
+    "cost": "paid",
+    "eligibility": "Доступність дисциплін, онлайн-формату та класів визначається умовами категорії. Організатор просить підтвердити документи й оплату до 10 березня.",
+    "applicationSteps": [
+      "Звір навчальний рівень із програмою дисципліни.",
+      "Заповни попередню заявку і дочекайся підтвердження організатора."
+    ]
+  },
+  {
+    "id": "bowseat-2027",
+    "source": "bowseat",
+    "organizer": "Bow Seat",
+    "title": "Blue Planet Awareness Contest 2027",
+    "description": "Творчі роботи про довкілля й дезінформацію.",
+    "url": "https://bowseat.org/programs/blue-planet-awareness-contest/contest-overview/",
+    "tags": [
+      "Екологія",
+      "Мистецтво",
+      "Література"
+    ],
+    "kind": "olympiad",
+    "category": "creative",
+    "scope": "global",
+    "format": "online",
+    "state": "open",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "deadline": "2027-06-08",
+    "registration": "https://bowseat.secure-platform.com/a/page/home/submit-blue-planet-awareness",
+    "eligibility": "Для учнів 11–18 років, самостійно або групою. Потрібен контакт дорослого наставника. Дедлайн 7 червня о 23:59 EDT, 8 червня о 06:59 за Києвом.",
+    "applicationSteps": [
+      "Обери категорію, підготуй оригінальну роботу і дані дорослого наставника.",
+      "У розділі «Submit» створи обліковий запис і завантаж роботу."
+    ]
+  },
+  {
+    "id": "world-8-billion-2027",
+    "source": "w8b",
+    "organizer": "Population Education",
+    "title": "World of 8 Billion: міжнародний відеоконкурс",
+    "description": "Запропонуй розв’язання глобальної проблеми у відео тривалістю до хвилини.",
+    "url": "https://www.worldof8billion.org/video-contest/faqs/",
+    "tags": [
+      "Екологія",
+      "Біологія",
+      "Мистецтво"
+    ],
+    "kind": "olympiad",
+    "category": "creative",
+    "scope": "global",
+    "format": "online",
+    "state": "open",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "grades": [
+      6,
+      12
+    ],
+    "opens": "2026-09-02",
+    "deadline": "2027-03-04",
+    "cost": "free",
+    "registration": "https://www.worldof8billion.org/video-contest/submit-your-video/",
+    "eligibility": "Для учнів 6–12 класів або міжнародного еквівалента. Відео англійською або з англійськими субтитрами. Для учнів з України потрібна згода батьків або опікуна. Дедлайн 3 березня 23:59 EST, 4 березня о 06:59 за Києвом.",
+    "applicationSteps": [
+      "Підготуй відео і підписану згоду батьків або опікуна.",
+      "Відкрий форму завантаження, додай відео і згоду."
+    ]
+  },
+  {
+    "id": "blue-ocean-2027",
+    "source": "blue-ocean",
+    "title": "Blue Ocean Student Entrepreneur Competition",
+    "description": "Міжнародний конкурс підприємницьких ідей з п’ятихвилинним відеопітчем.",
+    "tags": [
+      "Підприємництво",
+      "Економіка"
+    ],
+    "url": "https://blueoceancompetition.org/compete/",
+    "organizer": "Blue Ocean Student Entrepreneurs",
+    "kind": "olympiad",
+    "category": "olympiad",
+    "state": "open",
+    "scope": "global",
+    "format": "online",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "deadline": "2027-02-21",
+    "registration": "https://blueoceancompetition.org/register/",
+    "cost": "free",
+    "eligibility": "Для учнів старшої школи або міжнародного еквівалента. Можна податися самостійно або командою до п’яти учнів. Кожен член команди реєструється окремо.",
+    "applicationSteps": [
+      "Зареєструйся на сайті конкурсу, самостійно або разом з командою.",
+      "Підготуй відеопітч і завантаж його до 21 лютого за місцевим часом."
+    ]
+  },
+  {
+    "id": "diamond-challenge-2027",
+    "source": "diamond",
+    "title": "Diamond Challenge 2027",
+    "description": "Командний конкурс бізнес- або соціальних проєктів для старшокласників.",
+    "tags": [
+      "Підприємництво",
+      "Економіка"
+    ],
+    "url": "https://horn.udel.edu/participant-toolkit-2627",
+    "organizer": "University of Delaware · Horn Entrepreneurship",
+    "kind": "olympiad",
+    "category": "olympiad",
+    "state": "open",
+    "scope": "global",
+    "format": "hybrid",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "opens": "2026-09-16",
+    "deadline": "2027-01-15",
+    "registration": "https://diamondchallenge.secure-platform.com/a",
+    "applicationMode": "team",
+    "eligibility": "Команда 2–4 учнів віком 14–18 років і наставник від 21 року. Є дистанційний відбір. Дедлайн 14 січня 17:00 EST, опівночі 15 січня за Києвом.",
+    "applicationSteps": [
+      "Обери бізнесовий або соціальний напрям.",
+      "Зареєструй команду в порталі й заповни заявку з описом і презентаційними матеріалами."
+    ]
+  },
+  {
+    "id": "fykos-correspondence",
+    "source": "fykos",
+    "title": "FYKOS: заочна олімпіада з фізики",
+    "description": "Індивідуальні серії фізичних задач з письмовими розв’язками.",
+    "tags": [
+      "Фізика",
+      "Математика"
+    ],
+    "url": "https://fykos.org/events/fykos",
+    "organizer": "FYKOS · Карлів університет",
+    "kind": "olympiad",
+    "category": "olympiad",
+    "state": "open",
+    "scope": "global",
+    "format": "online",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "registration": "https://db.fykos.cz/",
+    "applicationMode": "individual",
+    "eligibility": "Для старшокласників. Подати розв’язки можна з поточної серії. Перевір дедлайн конкретної серії в кабінеті.",
+    "applicationSteps": [
+      "Зареєструйся в системі FYKOS.",
+      "Обери поточну серію і надішли обґрунтовані розв’язки."
+    ]
+  },
+  {
+    "id": "fyziklani-prague-2027",
+    "source": "fyziklani",
+    "title": "Fyziklani 2027: командна фізична олімпіада",
+    "description": "Очне міжнародне змагання у Празі з фізичних задач.",
+    "tags": [
+      "Фізика"
+    ],
+    "url": "https://fyziklani.org/",
+    "organizer": "Fyziklani · Карлів університет",
+    "kind": "olympiad",
+    "category": "olympiad",
+    "state": "open",
+    "scope": "global",
+    "format": "offline",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "start": "2027-02-12",
+    "end": "2027-02-12",
+    "deadline": "2027-02-05",
+    "registration": "https://fyziklani.org/registration",
+    "applicationMode": "team",
+    "eligibility": "До п’яти учасників максимум із двох шкіл. Дедлайн 5 лютого о 23:59 CET. Уточни логістику та умови в регламенті.",
+    "applicationSteps": [
+      "Збери команду й звір правила щодо учасників і супроводу.",
+      "Подай спільну заявку у реєстраційному розділі."
+    ]
+  },
+  {
+    "id": "earth-prize-2027",
+    "source": "earth-prize",
+    "title": "The Earth Prize 2027",
+    "description": "Міжнародний конкурс екологічних рішень для учнів 13–19 років.",
+    "tags": [
+      "Екологія",
+      "Інженерія",
+      "Підприємництво"
+    ],
+    "url": "https://www.theearthprize.org/competition",
+    "organizer": "The Earth Foundation",
+    "kind": "olympiad",
+    "category": "olympiad",
+    "state": "open",
+    "scope": "global",
+    "format": "online",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "opens": "2026-01-11",
+    "deadline": "2027-01-10",
+    "registration": "https://www.theearthprize.org/onboarding",
+    "applicationMode": "individual",
+    "eligibility": "Учасники реєструються окремо. Дозволені індивідуальні проєкти й команди до п’яти осіб. Неповнолітнім потрібна згода батьків або опікуна.",
+    "applicationSteps": [
+      "Пройди індивідуальну реєстрацію до 10 січня.",
+      "Подай опис ідеї через портал до 31 січня. Для команди проєкт подає її керівник."
+    ]
+  },
+  {
+    "id": "waterloo-ccc-2027",
+    "title": "Canadian Computing Competition",
+    "organizer": "University of Waterloo · CEMC",
+    "description": "Олімпіада з алгоритмів і програмування. Учасники розв’язують задачі через онлайн-систему CEMC під наглядом школи.",
+    "url": "https://cemc.uwaterloo.ca/contests/ccc",
+    "source": "waterloo",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "scope": "global",
+    "category": "olympiad",
+    "kind": "olympiad",
+    "tags": [
+      "Інформатика",
+      "Програмування"
+    ],
+    "start": "2027-02-18",
+    "deadline": "2027-02-11",
+    "cost": "paid",
+    "price": "10 CAD за учасника + 5 CAD за замовлення",
+    "format": "online",
+    "language": "Англійська, французька",
+    "registration": "https://cemc2.math.uwaterloo.ca/contest/Sigma/school/supervisorPortalLogin.php",
+    "applicationMode": "school",
+    "eligibility": "Для офіційного міжнародного заліку учасник має народитися 1 липня 2007 року або пізніше.",
+    "applicationSteps": [
+      "Попроси вчителя або керівника школи перевірити умови участі на сторінці CEMC.",
+      "Якщо школа ще не має облікового запису CEMC, керівник подає заявку. Розгляд може тривати до трьох тижнів.",
+      "Учитель замовляє змагання через Contest Supervisor Portal і повідомляє час проведення."
+    ],
+    "grades": [
+      9,
+      12
+    ]
+  },
+  {
+    "id": "waterloo-pcf-2027",
+    "title": "Pascal, Cayley та Fermat",
+    "organizer": "University of Waterloo · CEMC",
+    "description": "Математичні тести з логіки та розв’язування задач. Школа вибирає один із двох днів проведення.",
+    "url": "https://cemc.uwaterloo.ca/contests/pcf",
+    "source": "waterloo",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "scope": "global",
+    "category": "olympiad",
+    "kind": "olympiad",
+    "tags": [
+      "Математика"
+    ],
+    "start": "2027-02-24",
+    "deadline": "2027-02-02",
+    "cost": "paid",
+    "price": "6 CAD за учасника + 5 CAD за замовлення",
+    "format": "hybrid",
+    "language": "Англійська, французька",
+    "registration": "https://cemc2.math.uwaterloo.ca/contest/Sigma/school/supervisorPortalLogin.php",
+    "applicationMode": "school",
+    "eligibility": "Pascal орієнтований на 9 клас, Cayley — на 10, Fermat — на 11. Молодші учні можуть обрати один із рівнів. Для паперових матеріалів додається доставка.",
+    "applicationSteps": [
+      "Попроси вчителя або керівника школи перевірити умови участі на сторінці CEMC.",
+      "Якщо школа ще не має облікового запису CEMC, керівник подає заявку. Розгляд може тривати до трьох тижнів.",
+      "Учитель замовляє змагання через Contest Supervisor Portal і повідомляє час проведення."
+    ],
+    "grades": [
+      1,
+      11
+    ],
+    "end": "2027-02-25"
+  },
+  {
+    "id": "waterloo-euclid-2027",
+    "title": "Euclid Contest",
+    "organizer": "University of Waterloo · CEMC",
+    "description": "Паперове математичне змагання з короткими відповідями та задачами на повне розв’язання.",
+    "url": "https://cemc.uwaterloo.ca/contests/euclid",
+    "source": "waterloo",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "scope": "global",
+    "category": "olympiad",
+    "kind": "olympiad",
+    "tags": [
+      "Математика"
+    ],
+    "start": "2027-04-07",
+    "deadline": "2027-03-11",
+    "cost": "paid",
+    "price": "18 CAD за учасника + 5 CAD за замовлення й доставка",
+    "format": "offline",
+    "language": "Англійська, французька",
+    "registration": "https://cemc2.math.uwaterloo.ca/contest/Sigma/school/supervisorPortalLogin.php",
+    "applicationMode": "school",
+    "eligibility": "Для випускних класів. Підготовлені молодші учні теж можуть брати участь. Для міжнародного офіційного заліку діє умова щодо дати народження — 1 січня 2008 року або пізніше.",
+    "applicationSteps": [
+      "Попроси вчителя або керівника школи перевірити умови участі на сторінці CEMC.",
+      "Якщо школа ще не має облікового запису CEMC, керівник подає заявку. Розгляд може тривати до трьох тижнів.",
+      "Учитель замовляє змагання через Contest Supervisor Portal і повідомляє час проведення."
+    ]
+  },
+  {
+    "id": "waterloo-fgh-2027",
+    "title": "Fryer, Galois та Hypatia",
+    "organizer": "University of Waterloo · CEMC",
+    "description": "Три рівні математичного змагання із завданнями на повне розв’язання.",
+    "url": "https://cemc.uwaterloo.ca/contests/fgh",
+    "source": "waterloo",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "scope": "global",
+    "category": "olympiad",
+    "kind": "olympiad",
+    "tags": [
+      "Математика"
+    ],
+    "start": "2027-04-08",
+    "deadline": "2027-03-11",
+    "cost": "paid",
+    "price": "12 CAD за учасника + 5 CAD за замовлення й доставка",
+    "format": "offline",
+    "language": "Англійська, французька",
+    "registration": "https://cemc2.math.uwaterloo.ca/contest/Sigma/school/supervisorPortalLogin.php",
+    "applicationMode": "school",
+    "eligibility": "Рівні орієнтовані на 9, 10 і 11 класи відповідно. Молодші учні можуть обрати один із рівнів.",
+    "applicationSteps": [
+      "Попроси вчителя або керівника школи перевірити умови участі на сторінці CEMC.",
+      "Якщо школа ще не має облікового запису CEMC, керівник подає заявку. Розгляд може тривати до трьох тижнів.",
+      "Учитель замовляє змагання через Contest Supervisor Portal і повідомляє час проведення."
+    ],
+    "grades": [
+      1,
+      11
+    ]
+  },
+  {
+    "id": "waterloo-ctmc-2027",
+    "title": "Canadian Team Mathematics Contest",
+    "organizer": "University of Waterloo · CEMC",
+    "description": "Командне змагання, яке українська школа може провести в себе. У програмі є індивідуальні, командні й естафетні завдання.",
+    "url": "https://cemc.uwaterloo.ca/contests/ctmc",
+    "source": "waterloo",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "scope": "global",
+    "category": "olympiad",
+    "kind": "olympiad",
+    "tags": [
+      "Математика"
+    ],
+    "start": "2027-04-14",
+    "deadline": "2027-04-12",
+    "cost": "paid",
+    "price": "Платне замовлення школи",
+    "format": "offline",
+    "language": "Англійська",
+    "registration": "https://cemc2.math.uwaterloo.ca/contest/Sigma/school/supervisorPortalLogin.php",
+    "applicationMode": "school",
+    "eligibility": "У команді шість учнів. Шкільний етап дозволено провести 14 квітня або пізніше.",
+    "applicationSteps": [
+      "Попроси вчителя або керівника школи перевірити умови участі на сторінці CEMC.",
+      "Якщо школа ще не має облікового запису CEMC, керівник подає заявку. Розгляд може тривати до трьох тижнів.",
+      "Учитель замовляє змагання через Contest Supervisor Portal і повідомляє час проведення."
+    ],
+    "grades": [
+      9,
+      12
+    ]
+  },
+  {
+    "id": "waterloo-gauss-2027",
+    "title": "Gauss Contests",
+    "organizer": "University of Waterloo · CEMC",
+    "description": "Математичне змагання з 25 тестовими задачами. Школа обирає день у межах опублікованого періоду.",
+    "url": "https://cemc.uwaterloo.ca/contests/gauss",
+    "source": "waterloo",
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "scope": "global",
+    "category": "olympiad",
+    "kind": "olympiad",
+    "tags": [
+      "Математика"
+    ],
+    "start": "2027-05-10",
+    "deadline": "2027-04-22",
+    "cost": "paid",
+    "price": "5 CAD за учасника + 5 CAD за замовлення, мінімум 10 учасників",
+    "format": "hybrid",
+    "language": "Англійська, французька",
+    "registration": "https://cemc2.math.uwaterloo.ca/contest/Sigma/school/supervisorPortalLogin.php",
+    "applicationMode": "school",
+    "eligibility": "Основна аудиторія — 7 і 8 класи. Молодші учні також можуть брати участь. Для паперового варіанту додається окрема оплата доставки.",
+    "applicationSteps": [
+      "Попроси вчителя або керівника школи перевірити умови участі на сторінці CEMC.",
+      "Якщо школа ще не має облікового запису CEMC, керівник подає заявку. Розгляд може тривати до трьох тижнів.",
+      "Учитель замовляє змагання через Contest Supervisor Portal і повідомляє час проведення."
+    ],
+    "grades": [
+      1,
+      8
+    ],
+    "end": "2027-05-21"
+  },
+  {
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "scope": "national",
+    "category": "program",
+    "kind": "course",
+    "format": "online",
+    "language": "Українська",
+    "id": "kpi-winter-nmt-2027",
+    "title": "Відкритий шлях до вищої освіти · підготовка до НМТ",
+    "organizer": "КПІ ім. Ігоря Сікорського",
+    "description": "П’ятимісячна онлайн-підготовка до НМТ-2027 у вечірній час. Обов’язкові предмети — українська мова, математика й історія України. Додатково можна обрати фізику, англійську мову або хімію.",
+    "url": "https://kpi.ua/enter",
+    "source": "kpi",
+    "tags": [
+      "Математика",
+      "Українська мова",
+      "Історія",
+      "Фізика",
+      "Англійська мова",
+      "Хімія"
+    ],
+    "state": "open",
+    "eligibility": "КПІ зазначає випускників шкіл 2027 року та людей із повною середньою освітою, які раніше не навчалися у ЗВО. Навчання триває із січня по травень 2027 року. Строк подання й вартість уточнюй у КПІ.",
+    "video": "https://www.youtube.com/watch?v=lQfGSwcc0bQ"
+  },
+  {
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "scope": "national",
+    "category": "program",
+    "kind": "course",
+    "format": "online",
+    "language": "Українська",
+    "id": "prom-kpi-algorithms-1",
+    "title": "Розробка та аналіз алгоритмів. Частина 1",
+    "organizer": "Prometheus · викладач КПІ ім. Ігоря Сікорського",
+    "description": "Курс із базових методів аналізу алгоритмів, структур даних і алгоритмів на графах. Підходить тим, хто вже знайомий з основами програмування.",
+    "url": "https://prometheus.org.ua/prometheus-free/algorithms-design-analysis-part1/",
+    "source": "prometheus",
+    "tags": [
+      "Програмування",
+      "Інформатика",
+      "Математика"
+    ],
+    "state": "ongoing",
+    "cost": "free"
+  },
+  {
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "scope": "national",
+    "kind": "olympiad",
+    "state": "open",
+    "format": "online",
+    "id": "happy-paw-2027",
+    "source": "happy-paw",
+    "title": "Гуманне ставлення до тварин",
+    "organizer": "Happy Paw та НЕНЦ",
+    "url": "https://happypaw.ua/ua/bioethics/contests/one/38248",
+    "registration": "https://forms.gle/27L87h3Lp7TKnNF58",
+    "deadline": "2027-04-16",
+    "applicationMode": "individual",
+    "grades": [
+      5,
+      12
+    ],
+    "language": "Українська",
+    "category": "creative",
+    "tags": [
+      "Мистецтво",
+      "Література",
+      "Штучний інтелект"
+    ],
+    "description": "Створи українською ілюстровану історію про порятунок собак і котів.",
+    "eligibility": "Учні 5–12 класів та вихованці позашкільних закладів відповідного віку. Діють умови щодо обробки персональних даних і передачі прав на роботу.",
+    "applicationSteps": [
+      "Напиши авторську історію обсягом від двох сторінок А4 і створи за допомогою ШІ від семи ілюстрацій або відео.",
+      "Заповни офіційну форму та надішли роботу на адресу bioetika@happypaw.ua з тієї самої електронної пошти до 16 квітня.",
+      "Перед подачею переглянь на сайті умови передачі прав і вказівки про те, що додати до листа."
+    ]
+  },
+  {
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "scope": "national",
+    "kind": "olympiad",
+    "state": "open",
+    "format": "online",
+    "source": "nenc",
+    "organizer": "НЕНЦ",
+    "id": "nenc-young-geneticist-2027",
+    "title": "Юний селекціонер і генетик",
+    "url": "https://nenc.gov.ua/wp-content/uploads/2026/09/2026-09-290.pdf",
+    "deadline": "2026-12-15",
+    "category": "science",
+    "tags": [
+      "Біологія",
+      "Дослідження"
+    ],
+    "description": "Науково-дослідницький конкурс із двома секціями — генетика й селекція. Оголошений строк стосується заочного туру другого етапу.",
+    "eligibility": "На всеукраїнський етап допускають переможців обласного відбору.",
+    "applicationSteps": [
+      "Візьми форму заявки з додатка до офіційного листа.",
+      "До 15 грудня надішли заявку й наукову роботу на biology@nenc.gov.ua."
+    ]
+  },
+  {
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "scope": "national",
+    "kind": "olympiad",
+    "state": "open",
+    "format": "online",
+    "source": "nenc",
+    "organizer": "НЕНЦ",
+    "id": "nenc-parostok-2027",
+    "title": "Паросток · екологічне бінго",
+    "url": "https://nenc.gov.ua/wp-content/uploads/2026/09/2026-09-296.pdf",
+    "start": "2026-10-01",
+    "end": "2026-12-20",
+    "category": "science",
+    "tags": [
+      "Екологія"
+    ],
+    "description": "Команди виконують завдання екологічного бінго й публікують звіт. Переможців першого етапу відбирають до обласного.",
+    "eligibility": "Беруть участь заклади загальної середньої й позашкільної освіти. Форму подає команда в регіоні.",
+    "applicationSteps": [
+      "Відкрий завдання на parostokgra.com та виконай їх разом із командою.",
+      "Уточни в учителя посилання на регіональну форму та звір вимоги до публікації звіту з листом НЕНЦ."
+    ]
+  },
+  {
+    "checked": "2026-12-02",
+    "added": "2026-12-02",
+    "scope": "national",
+    "kind": "olympiad",
+    "state": "open",
+    "format": "online",
+    "source": "nenc",
+    "organizer": "НЕНЦ",
+    "id": "nenc-gallery-2026",
+    "title": "Галерея кімнатних рослин",
+    "url": "https://nenc.gov.ua/wp-content/uploads/2026/11/2026-11-344.pdf",
+    "deadline": "2026-12-15",
+    "category": "science",
+    "tags": [
+      "Екологія",
+      "Біологія"
+    ],
+    "description": "Змагання проєктів внутрішнього озеленення закладів освіти. Оголошений строк стосується фінального етапу.",
+    "eligibility": "Роботи переможців обласного етапу подають його організатори разом із протоколом. Умови першого етапу уточнюй у школі."
+  }
+]
