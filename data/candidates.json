@@ -24,6 +24,12 @@
     "status": "pending_review"
   },
   {
+    "url": "https://man.gov.ua/about/news/vid-inzhenernoyi-ideyi-do-polsotu-vidbuvsya-vseukrayinsskij-inzhenerno-tehnologichnij-hakaton-engineering-hackfest-2026",
+    "title": "25.11.2026 Від інженерної ідеї до польоту: відбувся Всеукраїнський інженерно-технологічний хакатон Engineering HackFest — 2026",
+    "source": "man",
+    "status": "pending_review"
+  },
+  {
     "url": "https://nenc.gov.ua/wp-content/uploads/2026/09/2026-09-289.pdf",
     "title": "Проведення Всеукраїнської інтернет-олімпіади «Крок до знань» у 2026/2027 навчальному році",
     "source": "nenc",
@@ -48,25 +54,25 @@
     "status": "pending_review"
   },
   {
-    "url": "https://kpi.ua/norma",
+    "url": "https://kpi.ua/index%2Ephp/norma",
     "title": "Конкурси НДЧ",
     "source": "kpi",
     "status": "pending_review"
   },
   {
-    "url": "https://kpi.ua/teacher-researcher",
+    "url": "https://kpi.ua/index%2Ephp/teacher-researcher",
     "title": "Конкурс «Викладач-дослідник»",
     "source": "kpi",
     "status": "pending_review"
   },
   {
-    "url": "https://kpi.ua/best-textbooks-competition",
+    "url": "https://kpi.ua/index%2Ephp/best-textbooks-competition",
     "title": "Конкурс на кращі підручники",
     "source": "kpi",
     "status": "pending_review"
   },
   {
-    "url": "https://kpi.ua/vors",
+    "url": "https://kpi.ua/index%2Ephp/vors",
     "title": "Гуртки. Олімпіади. Проєкти",
     "source": "kpi",
     "status": "pending_review"
@@ -582,6 +588,12 @@
     "status": "pending_review"
   },
   {
+    "url": "https://oman.lviv.ua/vidbuvsya-injunerno-tehnychnyy-hakaton-engineering-hackfest-2026/",
+    "title": "Відбувся Всеукраїнський інженерно-технологічний хакатон Engineering HackFest – 2026",
+    "source": "man-lviv",
+    "status": "pending_review"
+  },
+  {
     "url": "https://oman.lviv.ua/startuye-konkurs-vesnyanyy-legit-2026-2027/",
     "title": "Стартує обласний конкурс юних літераторів «Весняний легіт» ім. Зоряни Гладкої",
     "source": "man-lviv",
@@ -656,6 +668,12 @@
   {
     "url": "https://man.rv.ua/olympics/reiestritsiia-dlia-uchasti-u-i-etapi-vseukrainskykh-uchnivskykh-olimpiadakh",
     "title": "Реєстрація на І етап Всеукраїнських учнівських олімпіад з навчальних предметів",
+    "source": "man-rivne",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://man.rv.ua/news/yunesko-provede-vebinar-z-nahody-mizhnarodnoho-dnia-zaluchennia-do-nauky-zarady-staloho-rozvytku.html",
+    "title": "ЮНЕСКО проведе вебінар з нагоди Міжнародного дня залучення до науки заради сталого розвитку",
     "source": "man-rivne",
     "status": "pending_review"
   },
@@ -933,6 +951,12 @@
     "url": "https://happypaw.ua/ua/bioethics/contests/one/28088",
     "title": "Завершено Міський конкурс \"БлагоДІЙники в дії\" (для шкіл м. Києва та Київської області) Наш Фонд спільно з Фокстрот оголошує масштабний благодійний... 2021-09-16",
     "source": "happy-paw",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://don.kr.ua/news/rozbudova-dostupnogo-osvitnogo-seredovyshha-ponad-800-osvityan-doluchylysya-do-vebinaru-z-bezbaryernoyi-komunikacziyi/",
+    "title": "Розбудова доступного освітнього середовища: понад 800 освітян долучилися до вебінару з безбар’єрної комунікації",
+    "source": "kryvyi-rih",
     "status": "pending_review"
   },
   {
