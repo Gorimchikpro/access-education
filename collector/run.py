@@ -255,11 +255,15 @@ def main():
             original = read(editorial)
             write(editorial, validate(original + [o for o in incoming if o["id"] in chosen], sources))
         snapshot = {"opportunities": records, "sources": sources}
-        if not args.offline and not args.source:
+        complete_refresh = not args.offline and not args.source and any(
+            source.get("state") in {"ok", "partial"} for source in sources)
+        if complete_refresh:
             completed = datetime.now(timezone.utc)
             snapshot["refreshed"] = completed.astimezone(ZoneInfo("Europe/Kyiv")).date().isoformat()
             snapshot["updatedAt"] = completed.isoformat(timespec="seconds")
         elif not args.offline:
+            if not args.source:
+                logging.warning("No source could be refreshed; preserving the previous update timestamp")
             for key in ("refreshed", "updatedAt"):
                 if key in previous:
                     snapshot[key] = previous[key]
