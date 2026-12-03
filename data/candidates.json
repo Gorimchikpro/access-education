@@ -1,47 +1,5 @@
 [
   {
-    "url": "https://rbecs.karazin.ua/wp-content/uploads/2024/01/announceRadioolimpiad.pdf",
-    "title": "Об’ява щодо олімпіади",
-    "source": "karazin",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://rbecs.karazin.ua/wp-content/uploads/2024/01/announceRadioolimpiad.jpg",
-    "title": "Об’ява щодо олімпіади в форматі jpg",
-    "source": "karazin",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://rbecs.karazin.ua/wp-content/uploads/2024/03/Results_younger.pdf",
-    "title": "Результати олімпіади (молодша група).",
-    "source": "karazin",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://rbecs.karazin.ua/wp-content/uploads/2024/03/Results_older.pdf",
-    "title": "Результати олімпіади (старша група).",
-    "source": "karazin",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://rbecs.karazin.ua/?page_id=7071",
-    "title": "Радіоолімпіада 2026",
-    "source": "karazin",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://rbecs.karazin.ua/?p=7547",
-    "title": "Радіофак на конкурсі «Альма Матер»",
-    "source": "karazin",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://csc.knu.ua/uk/olympiads",
-    "title": "Олімпіади",
-    "source": "knu",
-    "status": "pending_review"
-  },
-  {
     "url": "https://man.gov.ua/all-ukrainian-olympiads",
     "title": "Всеукраїнські учнівські олімпіади та турніри",
     "source": "man",
@@ -87,6 +45,84 @@
     "url": "https://nenc.gov.ua/?page_id=48340",
     "title": "Олімпіада Київського національного університету імені Тараса Шевченка з хімії для вступників у 2024 році",
     "source": "nenc",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/norma",
+    "title": "Конкурси НДЧ",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/teacher-researcher",
+    "title": "Конкурс «Викладач-дослідник»",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/best-textbooks-competition",
+    "title": "Конкурс на кращі підручники",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/vors",
+    "title": "Гуртки. Олімпіади. Проєкти",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/2026-au",
+    "title": "Українські школярі — на Міжнародній олімпіаді з кібербезпеки та ШІ в Сіднеї",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/2020-olimp",
+    "title": "Всеукраїнські олімпіади з хімії, математики, фізики та біології для вступників скасовано",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/2019-04-06",
+    "title": "Всеукраїнська олімпіада з математики для абітурієнтів 2019",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/2018-olimp-chemistry",
+    "title": "Всеукраїнська олімпіада з хімії для абітурієнтів",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/2018-03-10",
+    "title": "Олімпіада з біології для школярів 2018",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/2018-olimp-math",
+    "title": "Відбувся другий тур Всеукраїнської олімпіади з математики 2018 КПІ ім. Ігоря Сікорського",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/2017-03-11",
+    "title": "Всеукраїнська олімпіада з математики для абітурієнтів: результати заочного туру",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/taxonomy/term/2656/feed",
+    "title": "Підписка на Олімпіади для школярів",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://csc.knu.ua/uk/olympiads",
+    "title": "Олімпіади",
+    "source": "knu",
     "status": "pending_review"
   },
   {
@@ -207,6 +243,42 @@
     "url": "https://olimp.oa.edu.ua/course/view.php?id=14",
     "title": "XIV Фестиваль конкурс вчителів духовно-морального виховання",
     "source": "oa",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://rbecs.karazin.ua/wp-content/uploads/2024/01/announceRadioolimpiad.pdf",
+    "title": "Об’ява щодо олімпіади",
+    "source": "karazin",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://rbecs.karazin.ua/wp-content/uploads/2024/01/announceRadioolimpiad.jpg",
+    "title": "Об’ява щодо олімпіади в форматі jpg",
+    "source": "karazin",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://rbecs.karazin.ua/wp-content/uploads/2024/03/Results_younger.pdf",
+    "title": "Результати олімпіади (молодша група).",
+    "source": "karazin",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://rbecs.karazin.ua/wp-content/uploads/2024/03/Results_older.pdf",
+    "title": "Результати олімпіади (старша група).",
+    "source": "karazin",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://rbecs.karazin.ua/?page_id=7071",
+    "title": "Радіоолімпіада 2026",
+    "source": "karazin",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://rbecs.karazin.ua/?p=7547",
+    "title": "Радіофак на конкурсі «Альма Матер»",
+    "source": "karazin",
     "status": "pending_review"
   },
   {
@@ -714,6 +786,36 @@
     "status": "pending_review"
   },
   {
+    "url": "https://osvita-omr.gov.ua/wp-content/uploads/2025/09/pro_zatverdzhennia_polozhennia_pro_uchnivskyj_olimpiadnyj_ta_t-_nakaz-1.pdf",
+    "title": "Положення про учнівський олімпіадний та турнірний рух",
+    "source": "odesa-don",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://osvita-omr.gov.ua/wp-content/uploads/2022/11/hrafik.pdf",
+    "title": "Графік проведення відбіркового туру ІІ етапу Всеукраїнських учнівських олімпіад у інформаційно-комунікаційній формі",
+    "source": "odesa-don",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://osvita-omr.gov.ua/wp-content/uploads/2020/11/hrafyk-olympyad.pdf",
+    "title": "Графік проведення відбіркового туру ІІ етапу Всеукраїнських учнівських олімпіад у інформаційно-комунікаційній формі",
+    "source": "odesa-don",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://osvita-omr.gov.ua/wp-content/uploads/2019/10/hrafik-olimpiad.pdf",
+    "title": "Графік проведення відбіркового туру ІІ етапу Всеукраїнських учнівських олімпіад у інформаційно-комунікаційній формі",
+    "source": "odesa-don",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://osvita-omr.gov.ua/wp-content/uploads/2018/11/Графік-олімпіад.-11.2018-1.pdf",
+    "title": "Графік проведення відбіркового туру ІІ етапу Всеукраїнських учнівських олімпіад у інформаційно-комунікаційній формі",
+    "source": "odesa-don",
+    "status": "pending_review"
+  },
+  {
     "url": "https://matholymp.com.ua/kiyivskii-cikl/naperedodni-drugogo-turu-xv-kiyivskoyi-miskoyi-olimpiadi-dlya-ucniv-4-7-klasiv-mq5y8m",
     "title": "Напередодні другого туру ХV Київської міської олімпіади для учнів 4–7 класів Київський цикл",
     "source": "kyiv-math",
@@ -786,78 +888,6 @@
     "status": "pending_review"
   },
   {
-    "url": "https://kpi.ua/norma",
-    "title": "Конкурси НДЧ",
-    "source": "kpi",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://kpi.ua/teacher-researcher",
-    "title": "Конкурс «Викладач-дослідник»",
-    "source": "kpi",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://kpi.ua/best-textbooks-competition",
-    "title": "Конкурс на кращі підручники",
-    "source": "kpi",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://kpi.ua/vors",
-    "title": "Гуртки. Олімпіади. Проєкти",
-    "source": "kpi",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://kpi.ua/2026-au",
-    "title": "Українські школярі — на Міжнародній олімпіаді з кібербезпеки та ШІ в Сіднеї",
-    "source": "kpi",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://kpi.ua/2020-olimp",
-    "title": "Всеукраїнські олімпіади з хімії, математики, фізики та біології для вступників скасовано",
-    "source": "kpi",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://kpi.ua/2019-04-06",
-    "title": "Всеукраїнська олімпіада з математики для абітурієнтів 2019",
-    "source": "kpi",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://kpi.ua/2018-olimp-chemistry",
-    "title": "Всеукраїнська олімпіада з хімії для абітурієнтів",
-    "source": "kpi",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://kpi.ua/2018-03-10",
-    "title": "Олімпіада з біології для школярів 2018",
-    "source": "kpi",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://kpi.ua/2018-olimp-math",
-    "title": "Відбувся другий тур Всеукраїнської олімпіади з математики 2018 КПІ ім. Ігоря Сікорського",
-    "source": "kpi",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://kpi.ua/2017-03-11",
-    "title": "Всеукраїнська олімпіада з математики для абітурієнтів: результати заочного туру",
-    "source": "kpi",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://kpi.ua/taxonomy/term/2656/feed",
-    "title": "Підписка на Олімпіади для школярів",
-    "source": "kpi",
-    "status": "pending_review"
-  },
-  {
     "url": "https://happypaw.ua/ua/bioethics/contests/one/36639",
     "title": "Завершено Всеукраїнський конкурс \"Пухнасті мрії на папері\" (2026 р.) І. Організатори конкурсу: Благодійна організація «Благодійний фонд «Щаслива... 2026-02-06",
     "source": "happy-paw",
@@ -909,36 +939,6 @@
     "url": "https://don.kr.ua/news/shevchenko-poza-chasom-uchnivska-molod-mista-doluchylasya-do-mizhnarodnogo-konkursu/",
     "title": "Шевченко поза часом: учнівська молодь міста долучилася до Міжнародного конкурсу",
     "source": "kryvyi-rih",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://osvita-omr.gov.ua/wp-content/uploads/2025/09/pro_zatverdzhennia_polozhennia_pro_uchnivskyj_olimpiadnyj_ta_t-_nakaz-1.pdf",
-    "title": "Положення про учнівський олімпіадний та турнірний рух",
-    "source": "odesa-don",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://osvita-omr.gov.ua/wp-content/uploads/2022/11/hrafik.pdf",
-    "title": "Графік проведення відбіркового туру ІІ етапу Всеукраїнських учнівських олімпіад у інформаційно-комунікаційній формі",
-    "source": "odesa-don",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://osvita-omr.gov.ua/wp-content/uploads/2020/11/hrafyk-olympyad.pdf",
-    "title": "Графік проведення відбіркового туру ІІ етапу Всеукраїнських учнівських олімпіад у інформаційно-комунікаційній формі",
-    "source": "odesa-don",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://osvita-omr.gov.ua/wp-content/uploads/2019/10/hrafik-olimpiad.pdf",
-    "title": "Графік проведення відбіркового туру ІІ етапу Всеукраїнських учнівських олімпіад у інформаційно-комунікаційній формі",
-    "source": "odesa-don",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://osvita-omr.gov.ua/wp-content/uploads/2018/11/Графік-олімпіад.-11.2018-1.pdf",
-    "title": "Графік проведення відбіркового туру ІІ етапу Всеукраїнських учнівських олімпіад у інформаційно-комунікаційній формі",
-    "source": "odesa-don",
     "status": "pending_review"
   }
 ]
