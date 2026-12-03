@@ -51,7 +51,14 @@ export function AppProvider({children}:{children:ReactNode}){
         if(!response.ok)throw Error(String(response.status))
         const data=await response.json()
         if(!Array.isArray(data.opportunities)||!Array.isArray(data.sources))throw Error('Invalid catalog')
-        if(!request.signal.aborted){setCatalog(data);setError(false)}
+        if(!request.signal.aborted){
+          const opportunities:Opp[]=data.opportunities.filter((item:Opp)=>item.cost==='free')
+          const counts=new Map<string,number>()
+          for(const item of opportunities)counts.set(item.source,(counts.get(item.source)??0)+1)
+          const sources:Source[]=data.sources.map((source:Source)=>({...source,count:counts.get(source.id)??0}))
+          setCatalog({...data,opportunities,sources})
+          setError(false)
+        }
       }catch{
         if(!request.signal.aborted&&initial)setError(true)
       }finally{inFlight=false;if(!request.signal.aborted&&initial)setLoading(false)}

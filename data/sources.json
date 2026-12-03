@@ -322,7 +322,8 @@
     "description": "Освітні серіали, цифрові навички й профорієнтація.",
     "reviewed": "2026-12-02",
     "discovery": "diia",
-    "check_courses": true
+    "check_courses": true,
+    "freeCoursePolicy": "https://carpathia.gov.ua/ua/news/news-758"
   },
   {
     "id": "harvard",
@@ -453,7 +454,8 @@
     "kind": "Державна",
     "description": "Курси та відеоуроки, згруповані за шкільними класами.",
     "reviewed": "2026-12-02",
-    "discovery": "school"
+    "discovery": "school",
+    "freeCoursePolicy": "https://mon.gov.ua/osvita-2/tsifrova-transformatsiya-osviti-i-nauki/vseukrainska-shkola-onlayn-2"
   },
   {
     "id": "atcoder",
@@ -858,5 +860,125 @@
       "Дніпропетровська"
     ],
     "reviewed": "2026-12-02"
+  },
+  {
+    "id": "hack-club",
+    "name": "Hack Club",
+    "url": "https://hackclub.com/programs",
+    "description": "Безкоштовні проєкти для підлітків. Офіційний Events API.",
+    "reviewed": "2026-12-03",
+    "kind": "Освітня ініціатива",
+    "scope": "global",
+    "discovery": "hackclub"
+  },
+  {
+    "id": "devpost-student",
+    "name": "Devpost · учнівські хакатони",
+    "url": "https://devpost.com/hackathons",
+    "description": "Офіційні сторінки учнівських хакатонів, опубліковані організаторами.",
+    "reviewed": "2026-12-03",
+    "kind": "Освітня ініціатива",
+    "scope": "global"
+  },
+  {
+    "id": "hack-united",
+    "name": "Hack United",
+    "url": "https://unitedhacks.hackunited.org/",
+    "description": "Міжнародні учнівські хакатони та майстер-класи.",
+    "reviewed": "2026-12-03",
+    "kind": "Освітня ініціатива",
+    "scope": "global",
+    "monitor": true
+  },
+  {
+    "id": "hack-the-cure",
+    "name": "Hack The Cure",
+    "url": "https://www.hackthecure.world/",
+    "description": "Учнівський хакатон про доступні рішення для охорони здоров’я.",
+    "reviewed": "2026-12-03",
+    "kind": "Освітня ініціатива",
+    "scope": "global",
+    "monitor": true
+  },
+  {
+    "id": "special-maths",
+    "name": "Special Maths Academy",
+    "url": "https://www.specialmathscontest.com/",
+    "description": "Міжнародне шкільне математичне змагання.",
+    "reviewed": "2026-12-03",
+    "kind": "Освітня ініціатива",
+    "scope": "global",
+    "adapter": "special_maths",
+    "monitor": true
+  },
+  {
+    "id": "meridian-math",
+    "name": "Meridian Mathematics Competition",
+    "url": "https://meridianmath.org/",
+    "description": "Відкрите міжнародне змагання з олімпіадної математики.",
+    "reviewed": "2026-12-03",
+    "kind": "Освітня ініціатива",
+    "scope": "global",
+    "monitor": true
+  },
+  {
+    "id": "raspberry-pi",
+    "name": "Raspberry Pi Foundation",
+    "url": "https://www.raspberrypi.org/learn/",
+    "description": "Відкриті матеріали для навчання програмування дітей і підлітків.",
+    "reviewed": "2026-12-03",
+    "kind": "Освітня ініціатива",
+    "scope": "global",
+    "check_courses": true
+  },
+  {
+    "id": "man-events",
+    "name": "Мала академія наук · події",
+    "url": "https://man.gov.ua/events",
+    "description": "Анонси вебінарів і майстер-класів МАН для учнів.",
+    "reviewed": "2026-12-03",
+    "kind": "Освітня ініціатива",
+    "scope": "global",
+    "monitor": true
+  },
+  {
+    "id": "man-lectures",
+    "name": "МАН · Лекції майбутнього",
+    "url": "https://man.gov.ua/online-projects/lekciyi-majbutnsogo",
+    "description": "Відкриті записи онлайн-лекцій науковців.",
+    "reviewed": "2026-12-03",
+    "kind": "Освітня ініціатива",
+    "scope": "global",
+    "check_courses": true
+  },
+  {
+    "id": "codejoy",
+    "name": "CodeJoy",
+    "url": "https://codejoy.org/upcoming-events/",
+    "description": "Відкриті учнівські заняття з програмування та робототехніки.",
+    "reviewed": "2026-12-03",
+    "kind": "Освітня ініціатива",
+    "scope": "global",
+    "monitor": true
+  },
+  {
+    "id": "hack-club-calendar",
+    "name": "Hack Club · календар хакатонів",
+    "url": "https://hackathons.hackclub.com/",
+    "description": "Пошук нових шкільних онлайн-хакатонів для перевірки умов.",
+    "reviewed": "2026-12-03",
+    "kind": "Освітня ініціатива",
+    "scope": "global",
+    "discovery": "hackclub-calendar"
+  },
+  {
+    "id": "ilearn",
+    "name": "iLearn · Освіторія",
+    "url": "https://ilearn.org.ua/",
+    "description": "Безплатна підготовка до НМТ. Найближчі вебінари з офіційного розкладу.",
+    "reviewed": "2026-12-03",
+    "kind": "Освітня ініціатива",
+    "scope": "global",
+    "discovery": "ilearn"
   }
 ]

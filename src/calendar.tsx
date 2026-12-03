@@ -35,7 +35,7 @@ export function Calendar(){
   const rows=eventsFor(opportunities.filter(o=>!onlySaved||saved[o.id])).filter(e=>e.day.startsWith(month))
   const entries=view==='month'&&day?rows.filter(e=>e.day===day):rows
   function move(delta:number){setMonth(new Date(Date.UTC(year,number-1+delta,1)).toISOString().slice(0,7));setDay('')}
-  return <><div className="page-title"><div><h1>Календар</h1><p>Дати змагань і дедлайни реєстрації.</p></div></div>
+  return <><div className="page-title"><div><h1>Календар</h1><p>Дати змагань, навчальних подій і дедлайни реєстрації.</p></div></div>
     <div className="calendar-controls"><div className="month"><button className="icon-button" aria-label="Попередній місяць" onClick={()=>move(-1)} type="button"><ChevronLeft size={19}/></button><h2>{new Intl.DateTimeFormat('uk-UA',{month:'long',year:'numeric',timeZone:'UTC'}).format(first)}</h2><button className="icon-button" aria-label="Наступний місяць" onClick={()=>move(1)} type="button"><ChevronRight size={19}/></button></div>
     <div className="calendar-view"><button type="button" className="outline" onClick={()=>{setMonth(today().slice(0,7));setDay('')}}>Сьогодні</button><button type="button" className="outline" onClick={()=>setView(view==='month'?'list':'month')}>{view==='month'?'Список':'Місяць'}</button></div></div>
     <label className="archive calendar-saved"><input type="checkbox" checked={onlySaved} onChange={e=>setOnlySaved(e.target.checked)}/> Лише обране</label>

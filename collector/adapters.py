@@ -134,7 +134,22 @@ def happy_paw(page, item):
     return {"deadline": convert(*deadline.groups()), "grades": list(map(int, grades.groups())), "registration": form}
 
 
-ADAPTERS = {fn.__name__: fn for fn in (man, nenc, nss, prometheus, olimpis, code, uoi, bober, waterloo, happy_paw)}
+def special_maths(page, item):
+    text = page.text
+    month = r"(January|February|March|April|May|June|July|August|September|October|November|December)"
+    en_date = rf"{month} (\d{{1,2}}),? (20\d{{2}})"
+    deadline = required(re.search(rf"Free registration closes {en_date}", text, re.I), "free registration deadline")
+    qualifier = required(re.search(rf"first round will take place online on {en_date}", text, re.I), "qualifying round")
+    season = item["id"].rsplit("-", 1)[-1]
+    if deadline[3] != season or qualifier[3] != season:
+        raise Review("source switched seasons")
+    registration = required(next((url for url, label in page.links
+                                  if urlsplit(url).hostname == "exam.specialmathscontest.com" and "register" in label.lower()), None), "official portal")
+    dates = [datetime.strptime(" ".join(match.groups()), "%B %d %Y").date().isoformat() for match in (deadline, qualifier)]
+    return {"deadline": dates[0], "start": dates[1], "registration": registration}
+
+
+ADAPTERS = {fn.__name__: fn for fn in (man, nenc, nss, prometheus, olimpis, code, uoi, bober, waterloo, happy_paw, special_maths)}
 
 
 def discover_man(page):

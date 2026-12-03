@@ -147,8 +147,8 @@ class Fetcher:
             self.robots[origin] = robot
         return self.robots[origin]
 
-    def get(self, url, pdf=False, xml=False):
-        key = (url, pdf, xml)
+    def get(self, url, pdf=False, xml=False, json_api=False):
+        key = (url, pdf, xml, json_api)
         if key in self.cache:
             return self.cache[key]
         target = url
@@ -166,7 +166,7 @@ class Fetcher:
                 with self.request(target, max(1, robot.crawl_delay(AGENT) or 1)) as response:
                     expected = ("application/pdf",) if pdf else (
                         ("application/xml", "text/xml", "application/rss+xml", "application/atom+xml")
-                        if xml else ("text/html", "application/xhtml+xml"))
+                        if xml else ("application/json",) if json_api else ("text/html", "application/xhtml+xml"))
                     if response.headers.get_content_type() not in expected:
                         raise ValueError("unexpected source content type")
                     raw = response.read(LIMIT + 1)
@@ -177,7 +177,7 @@ class Fetcher:
                         if reader.is_encrypted or len(reader.pages) > 40:
                             raise ValueError("unsupported regulation PDF")
                         page = Page(target, space(" ".join(p.extract_text() or "" for p in reader.pages)))
-                    elif xml:
+                    elif xml or json_api:
                         page = Page(target, raw.decode(response.headers.get_content_charset() or "utf-8-sig", errors="replace"))
                     else:
                         parser = Html()

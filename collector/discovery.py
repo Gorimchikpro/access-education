@@ -333,6 +333,96 @@ def school_courses(fetch, source, as_of):
     return records
 
 
+def hack_club_programs(fetch, source, as_of):
+    import json
+
+    api = "https://hackclub.com/api/v1/events?status=upcoming,ongoing&limit=50"
+    payload = json.loads(fetch.get(api, json_api=True).text)
+    if not isinstance(payload, dict) or not isinstance(payload.get("data"), list):
+        raise Review("unexpected Hack Club Events API response")
+    results = []
+    for event in payload["data"]:
+        if not isinstance(event, dict) or event.get("format") != "online" or event.get("status") not in {"ongoing", "upcoming"}:
+            continue
+        url, name, external_id = (event.get(key) for key in ("url", "name", "id"))
+        if not all(isinstance(value, str) and value for value in (url, name, external_id)):
+            continue
+        host = urlsplit(url).hostname or ""
+        if urlsplit(url).scheme != "https" or not host.endswith(".hackclub.com") or not re.fullmatch(r"rec[A-Za-z0-9]+", external_id) or len(name) > 130:
+            continue
+        try:
+            start = date.fromisoformat(event.get("startDate") or "").isoformat()
+            end = date.fromisoformat(event.get("endDate") or "").isoformat()
+        except (ValueError, TypeError):
+            continue
+        if end < as_of or end < start:
+            continue
+        info = event.get("description") or ""
+        is_hackathon = bool(re.search(r"\b(?:online|virtual) hackathon\b|\bgame jam\b", f"{name} {info}", re.I))
+        row = {**source_record(source, url, as_of), "id":"hack-club-"+external_id.lower(),
+               "title": name + " · Hack Club", "description": "Практичний проєкт для підлітків із міжнародної програми Hack Club.",
+               "kind": "olympiad" if is_hackathon else "course", "category": "tech", "tags": ["Програмування"],
+               "scope": "global", "format": "online", "cost": "free", "language":"Англійська", "age":[13,18],
+               "start": start, "end": end, "state": "upcoming" if start > as_of else "ongoing",
+               "eligibility":"Підлітки з різних країн. Умови подання проєкту та участі в спільноті вказані в програмі."}
+        if is_hackathon:
+            row["activity"] = "hackathon"
+        results.append(row)
+    return results
+
+
+def hack_club_calendar(fetch, source, best_known, as_of):
+    index = fetch.get(source["url"])
+    if "OnlineEventAttendanceMode" not in index.text:
+        raise Review("Hack Club calendar markup changed")
+    candidates = {}
+    for url, label in index.links:
+        marker = "https://schema.org/OnlineEventAttendanceMode"
+        if not label.startswith("Online ") or marker not in label or urlsplit(url).scheme != "https":
+            continue
+        title, dates = label.removeprefix("Online ").split(marker, 1)
+        window = re.findall(r"\b(20\d{2}-\d{2}-\d{2})T", dates)
+        clean = clean_url(url).rstrip("/")
+        if len(window) < 2 or window[-1] < as_of or clean in best_known:
+            continue
+        candidates[clean] = {"url": clean, "title": space(title)[:180], "source": source["id"],
+                             "status": "pending_review"}
+    return list(candidates.values())
+
+
+def ilearn_webinars(fetch, source, as_of):
+    about = fetch.get("https://ilearn.org.ua/page/about")
+    if not re.search(r"без(?:платна|коштовна|оплатна) освітня онлайн.платформа", about.text, re.I):
+        raise Review("iLearn free access policy not found")
+    page = fetch.get(source["url"])
+    today = date.fromisoformat(as_of)
+    rows = []
+    for url, label in page.links:
+        if urlsplit(url).hostname != "ilearn.org.ua":
+            continue
+        match = re.fullmatch(r"(.+?) Пн Вт Ср Чт Пт Сб Нд Найближчий (\d{2})\.(\d{2}) о (\d{2}:\d{2})", label)
+        if not match:
+            continue
+        subject, day, month, time = match.groups()
+        try:
+            start = date(today.year, int(month), int(day))
+            if today.month == 12 and start.month == 1:
+                start = start.replace(year=today.year + 1)
+        except ValueError:
+            continue
+        if not 0 <= (start - today).days <= 14:
+            continue
+        identifier = sha256(f"{subject}-{start}".encode()).hexdigest()[:12]
+        rows.append({**source_record(source, url, as_of), "id":f"ilearn-{identifier}",
+                     "title":f"{subject} · вебінар iLearn", "description":f"Підготовка до НМТ наживо. Початок о {time} за розкладом iLearn.",
+                     "kind":"course", "activity":"webinar", "category":"program", "tags":tags_for(subject),
+                     "scope":"national", "language":"Українська", "format":"online", "cost":"free",
+                     "state":"ongoing", "start":start.isoformat(), "end":start.isoformat()})
+    if not rows:
+        raise Review("no upcoming iLearn webinars in the public schedule")
+    return rows
+
+
 def discover(fetch, source, best_known, as_of):
     mode = source["discovery"]
     if mode in COURSE_PROVIDERS:
@@ -347,6 +437,12 @@ def discover(fetch, source, best_known, as_of):
         return atcoder(fetch, source, as_of), []
     if mode == "school":
         return school_courses(fetch, source, as_of), []
+    if mode == "hackclub":
+        return hack_club_programs(fetch, source, as_of), []
+    if mode == "hackclub-calendar":
+        return [], hack_club_calendar(fetch, source, best_known, as_of)
+    if mode == "ilearn":
+        return ilearn_webinars(fetch, source, as_of), []
     raise ValueError("unknown discovery type")
 
 

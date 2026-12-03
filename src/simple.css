@@ -52,3 +52,4 @@ footer{border-width:1px 0 0}.footer{display:flex;justify-content:space-between;g
   .row-links .external{gap:7px}
   .details .page-title{display:grid;grid-template-columns:minmax(0,1fr) auto}
 }
+.directions.activity-filters{margin:12px 0 0}

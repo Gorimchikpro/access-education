@@ -90,6 +90,8 @@ def validate(records, sources):
             canonical(o["registration"])
         if "kind" in o and o["kind"] not in {"course", "olympiad", "other"}:
             raise ValueError("invalid resource kind")
+        if o.get("activity") not in {None, "hackathon", "webinar"}:
+            raise ValueError("invalid activity type")
         if "gradeOptions" in o and (not isinstance(o["gradeOptions"], list) or not o["gradeOptions"] or any(type(n) is not int or not 1 <= n <= 12 for n in o["gradeOptions"])):
             raise ValueError("invalid grade options")
         if o.get("video") and not youtube_link(o["video"]):
@@ -249,6 +251,10 @@ def main():
         records, candidates = refresh(sources, records, previous, Fetcher(), as_of, args.source)
     for source in sources:
         source["count"] = sum(o["source"] == source["id"] for o in records)
+    free_course_sources = {source["id"] for source in sources if source.get("freeCoursePolicy")}
+    for row in records:
+        if row.get("kind") == "course" and row["source"] in free_course_sources:
+            row.setdefault("cost", "free")
     if not args.no_write:
         if args.import_reviewed:
             chosen = {o["id"] for o in incoming}

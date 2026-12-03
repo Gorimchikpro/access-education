@@ -800,7 +800,8 @@
       "scope": "global",
       "format": "online",
       "state": "ongoing",
-      "language": "Українська"
+      "language": "Українська",
+      "cost": "free"
     },
     {
       "id": "diia-digital-professions",
@@ -819,7 +820,8 @@
       "scope": "global",
       "format": "online",
       "state": "ongoing",
-      "language": "Українська"
+      "language": "Українська",
+      "cost": "free"
     },
     {
       "id": "diia-artificial-intelligence-2",
@@ -838,7 +840,8 @@
       "scope": "global",
       "format": "online",
       "state": "ongoing",
-      "language": "Українська"
+      "language": "Українська",
+      "cost": "free"
     },
     {
       "id": "diia-cyber-hygiene-for-youth",
@@ -857,7 +860,8 @@
       "scope": "global",
       "format": "online",
       "state": "ongoing",
-      "language": "Українська"
+      "language": "Українська",
+      "cost": "free"
     },
     {
       "id": "diia-future-ai-leaders",
@@ -876,7 +880,8 @@
       "scope": "global",
       "format": "online",
       "state": "ongoing",
-      "language": "Українська"
+      "language": "Українська",
+      "cost": "free"
     },
     {
       "id": "diia-discover-career-paths-in-it",
@@ -895,7 +900,8 @@
       "scope": "global",
       "format": "online",
       "state": "ongoing",
-      "language": "Українська"
+      "language": "Українська",
+      "cost": "free"
     },
     {
       "id": "diia-digital-skills-and-online-safety",
@@ -914,7 +920,8 @@
       "scope": "global",
       "format": "online",
       "state": "ongoing",
-      "language": "Українська"
+      "language": "Українська",
+      "cost": "free"
     },
     {
       "id": "diia-digital-finance",
@@ -933,7 +940,8 @@
       "scope": "global",
       "format": "online",
       "state": "ongoing",
-      "language": "Українська"
+      "language": "Українська",
+      "cost": "free"
     },
     {
       "id": "diia-childrens-rights-how-to-use-them",
@@ -952,7 +960,8 @@
       "scope": "global",
       "format": "online",
       "state": "ongoing",
-      "language": "Українська"
+      "language": "Українська",
+      "cost": "free"
     },
     {
       "id": "cs50p-harvard",
@@ -2441,6 +2450,530 @@
       "eligibility": "Роботи переможців обласного етапу подають його організатори разом із протоколом. Умови першого етапу уточнюй у школі."
     },
     {
+      "id": "united-hacks-v8",
+      "source": "hack-united",
+      "organizer": "Hack United",
+      "title": "United Hacks V8",
+      "description": "Міжнародний онлайн-хакатон із майстер-класами й менторами. Можна долучитися лише до занять.",
+      "url": "https://unitedhacks.hackunited.org/",
+      "tags": [
+        "Програмування",
+        "Інформатика"
+      ],
+      "scope": "global",
+      "cost": "free",
+      "format": "online",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "language": "Англійська",
+      "kind": "olympiad",
+      "category": "tech",
+      "activity": "hackathon",
+      "state": "open",
+      "start": "2027-01-08",
+      "end": "2027-01-10",
+      "registration": "https://unitedhacksv8.devpost.com/",
+      "eligibility": "Від 13 років, з будь-якої країни. Підійде початківцям."
+    },
+    {
+      "id": "hack-the-cure-2027",
+      "source": "hack-the-cure",
+      "organizer": "Hack The Cure",
+      "title": "Hack The Cure",
+      "description": "За тиждень створи застосунок, сайт або прототип для розв’язання проблеми у сфері здоров’я.",
+      "url": "https://www.hackthecure.world/",
+      "tags": [
+        "Програмування",
+        "Інформатика"
+      ],
+      "scope": "global",
+      "cost": "free",
+      "format": "online",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "language": "Англійська",
+      "kind": "olympiad",
+      "category": "tech",
+      "activity": "hackathon",
+      "state": "open",
+      "start": "2026-12-27",
+      "end": "2027-01-03",
+      "registration": "https://www.hackthecure.world/",
+      "eligibility": "Учні 13–18 років з будь-якої країни. До чотирьох людей у команді, можна прийти без команди.",
+      "age": [
+        13,
+        18
+      ]
+    },
+    {
+      "id": "cosmo-hacks-2026",
+      "source": "devpost-student",
+      "organizer": "Devpost · учнівські хакатони",
+      "title": "Cosmo Hacks 2026",
+      "description": "Місяць на створення технологічного рішення для школярів або громади. Є майстер-класи й ментори.",
+      "url": "https://cosmohacks.devpost.com/",
+      "tags": [
+        "Програмування",
+        "Інформатика"
+      ],
+      "scope": "global",
+      "cost": "free",
+      "format": "online",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "language": "Англійська",
+      "kind": "olympiad",
+      "category": "tech",
+      "activity": "hackathon",
+      "state": "open",
+      "start": "2026-12-19",
+      "end": "2027-01-18",
+      "registration": "https://cosmohacks.devpost.com/",
+      "eligibility": "Учні від 13 років, соло або команда до чотирьох учасників. Дедлайн подачі 18 січня о 16:00 CST, це 00:00 19 січня за Києвом.",
+      "deadline": "2027-01-18"
+    },
+    {
+      "id": "syntax-hacks-2026",
+      "source": "devpost-student",
+      "organizer": "Devpost · учнівські хакатони",
+      "title": "Syntax Hacks 2026",
+      "description": "Створи сайт, застосунок, гру або інший робочий програмний проєкт.",
+      "url": "https://syntax-hacks-2026.devpost.com/",
+      "tags": [
+        "Програмування",
+        "Інформатика"
+      ],
+      "scope": "global",
+      "cost": "free",
+      "format": "online",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "language": "Англійська",
+      "kind": "olympiad",
+      "category": "tech",
+      "activity": "hackathon",
+      "state": "open",
+      "start": "2026-12-14",
+      "end": "2027-01-17",
+      "registration": "https://syntax-hacks-2026.devpost.com/",
+      "eligibility": "Учні від 13 років, самостійно або в команді. Проєкт починають під час хакатону."
+    },
+    {
+      "id": "hackout-2027",
+      "source": "devpost-student",
+      "organizer": "Devpost · учнівські хакатони",
+      "title": "HackOut! 2027",
+      "description": "Командна розробка технологічного рішення для громади, освіти або довкілля.",
+      "url": "https://hackout-branchout.devpost.com/",
+      "tags": [
+        "Програмування",
+        "Інформатика"
+      ],
+      "scope": "global",
+      "cost": "free",
+      "format": "online",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "language": "Англійська",
+      "kind": "olympiad",
+      "category": "tech",
+      "activity": "hackathon",
+      "state": "open",
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "registration": "https://hackout-branchout.devpost.com/",
+      "eligibility": "Старшокласники з будь-якої країни, команди з 2–4 учасників.",
+      "deadline": "2027-01-01"
+    },
+    {
+      "id": "checkpoint-games-for-good",
+      "source": "devpost-student",
+      "organizer": "Devpost · учнівські хакатони",
+      "title": "Checkpoint 01 · Games for Good",
+      "description": "За 48 годин створи гру, яка вчить, пояснює важливу тему або робить ігри доступнішими. Є майстер-клас для початківців.",
+      "url": "https://checkpoint-1.devpost.com/",
+      "tags": [
+        "Програмування",
+        "Інформатика"
+      ],
+      "scope": "global",
+      "cost": "free",
+      "format": "online",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "language": "Англійська",
+      "kind": "olympiad",
+      "category": "tech",
+      "activity": "hackathon",
+      "state": "open",
+      "start": "2027-01-08",
+      "end": "2027-01-10",
+      "registration": "https://checkpoint-1.devpost.com/",
+      "eligibility": "Від 13 до 18 років, з будь-якої країни. Досвід не потрібен."
+    },
+    {
+      "id": "sunnyhacks-2027",
+      "source": "devpost-student",
+      "organizer": "Devpost · учнівські хакатони",
+      "title": "SunnyHacks · січень 2027",
+      "description": "Студентський онлайн-хакатон на тему нового старту. Збери прототип у команді або самостійно.",
+      "url": "https://sunnyhacks-jan-2027.devpost.com/",
+      "tags": [
+        "Програмування",
+        "Інформатика"
+      ],
+      "scope": "global",
+      "cost": "free",
+      "format": "online",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "language": "Англійська",
+      "kind": "olympiad",
+      "category": "tech",
+      "activity": "hackathon",
+      "state": "open",
+      "start": "2027-01-25",
+      "end": "2027-01-31",
+      "registration": "https://sunnyhacks-jan-2027.devpost.com/",
+      "eligibility": "Учні та студенти від 13 років, команди з 1–4 людей. До 18 років потрібна згода батьків або опікуна."
+    },
+    {
+      "id": "ryze-hacks-2026",
+      "source": "devpost-student",
+      "organizer": "Devpost · учнівські хакатони",
+      "title": "Ryze Hacks 2026",
+      "description": "Створи інструмент для навчання, доступності освіти або повсякденного життя учнів.",
+      "url": "https://ryzehacks.devpost.com/",
+      "tags": [
+        "Програмування",
+        "Інформатика"
+      ],
+      "scope": "global",
+      "cost": "free",
+      "format": "online",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "language": "Англійська",
+      "kind": "olympiad",
+      "category": "tech",
+      "activity": "hackathon",
+      "state": "open",
+      "start": "2026-12-10",
+      "end": "2026-12-17",
+      "registration": "https://ryzehacks.devpost.com/",
+      "eligibility": "Учні та студенти 13–22 років з будь-якої країни. Є підтримка менторів. Умови реєстрації звіряй з правилами."
+    },
+    {
+      "id": "special-maths-2027",
+      "source": "special-maths",
+      "organizer": "Special Maths Academy",
+      "title": "Special Maths Contest 2027",
+      "description": "Безкоштовна олімпіада з алгебри, геометрії, теорії чисел і комбінаторики. Для міжнародних учасників фінал теж доступний онлайн.",
+      "url": "https://www.specialmathscontest.com/",
+      "tags": [
+        "Математика"
+      ],
+      "scope": "global",
+      "cost": "free",
+      "format": "online",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "language": "Англійська",
+      "kind": "olympiad",
+      "category": "olympiad",
+      "state": "open",
+      "grades": [
+        5,
+        12
+      ],
+      "deadline": "2027-01-03",
+      "start": "2027-01-09",
+      "registration": "https://exam.specialmathscontest.com/sign-up",
+      "applicationMode": "individual",
+      "eligibility": "Молодша категорія — 5–9 класи, старша — 10–12 класи. Організатор також допускає окремих випускників."
+    },
+    {
+      "id": "meridian-math-2027",
+      "source": "meridian-math",
+      "organizer": "Meridian Mathematics Competition",
+      "title": "Meridian · математична олімпіада",
+      "description": "Чотири олімпіадні задачі за чотири години. Участь відкрита для школярів з різних країн.",
+      "url": "https://meridianmath.org/",
+      "tags": [
+        "Математика"
+      ],
+      "scope": "global",
+      "cost": "free",
+      "format": "online",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "language": "Англійська",
+      "kind": "olympiad",
+      "category": "olympiad",
+      "state": "open",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "registration": "https://meridianmath.org/",
+      "applicationMode": "individual",
+      "eligibility": "Без вікових обмежень. Завдання доступні з 09:00 до 13:00 за Парижем, 10:00–14:00 за Києвом."
+    },
+    {
+      "id": "raspberry-pi-projects",
+      "source": "raspberry-pi",
+      "organizer": "Raspberry Pi Foundation",
+      "title": "Безкоштовні проєкти з програмування · Raspberry Pi",
+      "description": "Практичні навчальні проєкти для дітей і підлітків. Є вправи з блочного програмування й створення цифрових проєктів.",
+      "url": "https://www.raspberrypi.org/learn/",
+      "tags": [
+        "Програмування",
+        "Інформатика"
+      ],
+      "scope": "global",
+      "cost": "free",
+      "format": "online",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "language": "Англійська",
+      "kind": "course",
+      "category": "tech",
+      "state": "ongoing"
+    },
+    {
+      "id": "rpi-python-intro",
+      "source": "raspberry-pi",
+      "organizer": "Raspberry Pi Foundation",
+      "title": "Основи Python · Raspberry Pi",
+      "description": "Змінні, цикли й функції через створення малюнків, симуляцій та ігор.",
+      "url": "https://projects.raspberrypi.org/en/pathways/python-intro",
+      "tags": [
+        "Програмування",
+        "Інформатика"
+      ],
+      "scope": "global",
+      "cost": "free",
+      "format": "online",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "language": "Англійська",
+      "kind": "course",
+      "category": "tech",
+      "state": "ongoing"
+    },
+    {
+      "id": "rpi-scratch-intro",
+      "source": "raspberry-pi",
+      "organizer": "Raspberry Pi Foundation",
+      "title": "Scratch для початківців · Raspberry Pi",
+      "description": "Створюй анімації та ігри у Scratch, додавай персонажів, звуки й власні сценарії.",
+      "url": "https://projects.raspberrypi.org/en/pathways/scratch-intro",
+      "tags": [
+        "Програмування",
+        "Інформатика"
+      ],
+      "scope": "global",
+      "cost": "free",
+      "format": "online",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "language": "Англійська",
+      "kind": "course",
+      "category": "tech",
+      "state": "ongoing"
+    },
+    {
+      "id": "rpi-web-intro",
+      "source": "raspberry-pi",
+      "organizer": "Raspberry Pi Foundation",
+      "title": "Основи веброзробки · Raspberry Pi",
+      "description": "Проєкти з HTML і CSS для першого знайомства зі створенням сайтів.",
+      "url": "https://projects.raspberrypi.org/en/technology/web_development",
+      "tags": [
+        "Програмування",
+        "Інформатика"
+      ],
+      "scope": "global",
+      "cost": "free",
+      "format": "online",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "language": "Англійська",
+      "kind": "course",
+      "category": "tech",
+      "state": "ongoing"
+    },
+    {
+      "id": "codejoy-robot-memories-2026",
+      "source": "codejoy",
+      "organizer": "CodeJoy",
+      "title": "Robot Memories · онлайн-заняття з робототехніки",
+      "description": "Живий інтерактив із програмуванням картонних роботів на екрані. Досвід і власний робот не потрібні.",
+      "url": "https://codejoy.org/2026/11/11/celebrating-csedweek-2026-come-on-in-cs-belongs-in-every-classroom/",
+      "tags": [
+        "Програмування",
+        "Робототехніка"
+      ],
+      "scope": "global",
+      "cost": "free",
+      "format": "online",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "language": "Англійська",
+      "kind": "course",
+      "category": "tech",
+      "activity": "webinar",
+      "state": "open",
+      "start": "2026-12-10",
+      "end": "2026-12-11",
+      "registration": "https://hub.codejoy.org/campaigns/public/show",
+      "eligibility": "Обери один із доступних сеансів. Для бронювання потрібен обліковий запис CodeJoy.",
+      "applicationMode": "school"
+    },
+    {
+      "id": "united-hacks-workshops-2027",
+      "source": "hack-united",
+      "organizer": "Hack United",
+      "title": "United Hacks V8 · майстер-класи для початківців",
+      "description": "Практичні заняття з розробки в межах онлайн-хакатону. Організатор запрошує слухачів, які хочуть відвідати лише майстер-класи.",
+      "url": "https://unitedhacks.hackunited.org/",
+      "tags": [
+        "Програмування",
+        "Інформатика"
+      ],
+      "scope": "global",
+      "cost": "free",
+      "format": "online",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "language": "Англійська",
+      "kind": "course",
+      "category": "tech",
+      "activity": "webinar",
+      "state": "open",
+      "start": "2027-01-08",
+      "end": "2027-01-10",
+      "registration": "https://unitedhacksv8.devpost.com/",
+      "eligibility": "Від 13 років. Розклад окремих занять публікує організатор."
+    },
+    {
+      "id": "man-lectures-future",
+      "source": "man-lectures",
+      "organizer": "МАН · Лекції майбутнього",
+      "title": "Лекції майбутнього · записи МАН",
+      "description": "Відкриті записи онлайн-зустрічей із науковцями. Теми включають фізику, хімію, космос і технології.",
+      "url": "https://man.gov.ua/online-projects/lekciyi-majbutnsogo",
+      "tags": [
+        "Фізика",
+        "Хімія",
+        "Астрономія"
+      ],
+      "scope": "national",
+      "cost": "free",
+      "format": "online",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "language": "Українська та інші мови",
+      "kind": "course",
+      "category": "science",
+      "state": "ongoing",
+      "activity": "webinar",
+      "age": [
+        12,
+        99
+      ]
+    },
+    {
+      "id": "man-nobel-webinars",
+      "source": "man-lectures",
+      "organizer": "МАН · Лекції майбутнього",
+      "title": "Лекції нобелівських лауреатів · записи МАН",
+      "description": "Добірка записів і конспектів про світлодіоди, атомні годинники, каталізатори та інші наукові відкриття.",
+      "url": "https://platform.man.gov.ua/media/0579079d-bc35-477e-8a04-fc2dd351b4ac",
+      "tags": [
+        "Фізика",
+        "Хімія",
+        "Біологія"
+      ],
+      "scope": "national",
+      "cost": "free",
+      "format": "online",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "language": "Українська та інші мови",
+      "kind": "course",
+      "category": "science",
+      "state": "ongoing",
+      "activity": "webinar"
+    },
+    {
+      "id": "purple-comet-2027",
+      "source": "purple-comet",
+      "organizer": "Purple Comet! Math Meet",
+      "title": "Purple Comet! Math Meet 2027",
+      "description": "Безкоштовне математичне змагання для учнівських команд до шести учасників. Команда сама обирає час у межах конкурсного періоду.",
+      "url": "https://purplecomet.org/rules",
+      "tags": [
+        "Математика"
+      ],
+      "scope": "global",
+      "cost": "free",
+      "format": "online",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "language": "Англійська",
+      "kind": "olympiad",
+      "category": "olympiad",
+      "state": "upcoming",
+      "opens": "2027-02-01",
+      "start": "2027-04-06",
+      "end": "2027-04-16",
+      "registration": "https://purplecomet.org/",
+      "applicationMode": "team",
+      "eligibility": "Команду реєструє дорослий керівник від 21 року. Окремі рівні для середньої та старшої школи. Змагання завершується 16 квітня о 04:00 UTC."
+    },
+    {
+      "id": "ilearn-webinar-archive",
+      "source": "ilearn",
+      "organizer": "iLearn · Освіторія",
+      "title": "Вебінари iLearn · записи для підготовки до НМТ",
+      "description": "Записи вебінарів із математики, української мови, історії та інших предметів. Для архіву потрібен безплатний акаунт iLearn.",
+      "url": "https://ilearn.org.ua/webinars/archive",
+      "tags": [
+        "Математика",
+        "Історія",
+        "Українська мова"
+      ],
+      "scope": "national",
+      "cost": "free",
+      "format": "online",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "language": "Українська",
+      "kind": "course",
+      "category": "program",
+      "state": "ongoing",
+      "activity": "webinar"
+    },
+    {
+      "id": "edera-history-in-stories",
+      "source": "edera",
+      "organizer": "EdEra",
+      "title": "Історія України в історіях · EdEra",
+      "description": "Безкоштовний курс історії України з відео, подкастами, картами та тестами для самоперевірки.",
+      "url": "https://ed-era.com/projects/znohistory/",
+      "tags": [
+        "Історія"
+      ],
+      "scope": "national",
+      "cost": "free",
+      "format": "online",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "language": "Українська",
+      "kind": "course",
+      "category": "program",
+      "state": "ongoing"
+    },
+    {
       "id": "naurok-2026-xxix-de6c70a0e3",
       "organizer": "На Урок",
       "url": "https://naurok.com.ua/olimpiada",
@@ -3373,7 +3906,8 @@
       "gradeOptions": [
         2
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-de8c097680092f",
@@ -3397,7 +3931,8 @@
       "gradeOptions": [
         2
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-63f051c58e41ba",
@@ -3421,7 +3956,8 @@
       "gradeOptions": [
         2
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-44bf1b123f4e1d",
@@ -3445,7 +3981,8 @@
       "gradeOptions": [
         3
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-0afc8f06212c59",
@@ -3469,7 +4006,8 @@
       "gradeOptions": [
         3
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-663060b5f1823c",
@@ -3493,7 +4031,8 @@
       "gradeOptions": [
         3
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-1c84e09656e0bc",
@@ -3517,7 +4056,8 @@
       "gradeOptions": [
         4
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-771b91da758968",
@@ -3541,7 +4081,8 @@
       "gradeOptions": [
         4
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-024378afdb17d1",
@@ -3565,7 +4106,8 @@
       "gradeOptions": [
         4
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-468fa54d866eb2",
@@ -3589,7 +4131,8 @@
       "gradeOptions": [
         5
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-7fdf811c0193d9",
@@ -3611,7 +4154,8 @@
       "gradeOptions": [
         5
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-aaae863d7cf997",
@@ -3636,7 +4180,8 @@
         5,
         6
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-65181e1eeac5d0",
@@ -3659,7 +4204,8 @@
         5,
         6
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-caf1e3789974c1",
@@ -3683,7 +4229,8 @@
       "gradeOptions": [
         5
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-b3a1ec7dd9a442",
@@ -3713,7 +4260,8 @@
         8,
         9
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-993126c50687d1",
@@ -3738,7 +4286,8 @@
         5,
         6
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-8ba505673f2106",
@@ -3763,7 +4312,8 @@
       "gradeOptions": [
         5
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-9b9bc1367c2554",
@@ -3787,7 +4337,8 @@
       "gradeOptions": [
         5
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-5e80f6edf502de",
@@ -3812,7 +4363,8 @@
         5,
         6
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-931d9a62f20587",
@@ -3837,7 +4389,8 @@
         5,
         6
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-11d922a61cdcba",
@@ -3860,7 +4413,8 @@
         5,
         6
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-ee496e25daeb24",
@@ -3883,7 +4437,8 @@
         5,
         6
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-e625035d6c391e",
@@ -3905,7 +4460,8 @@
       "gradeOptions": [
         5
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-a7f03408da9310",
@@ -3930,7 +4486,8 @@
         5,
         6
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-75eeeb47443d46",
@@ -3955,7 +4512,8 @@
         5,
         6
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-965b6a8823fc26",
@@ -3979,7 +4537,8 @@
       "gradeOptions": [
         6
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-7630a6e68d2ffc",
@@ -4001,7 +4560,8 @@
       "gradeOptions": [
         6
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-9f47cbb460e9c1",
@@ -4025,7 +4585,8 @@
       "gradeOptions": [
         6
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-9c8dc2de346e98",
@@ -4049,7 +4610,8 @@
       "gradeOptions": [
         6
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-b452215d160b5f",
@@ -4073,7 +4635,8 @@
       "gradeOptions": [
         6
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-e11c453bbf322a",
@@ -4097,7 +4660,8 @@
       "gradeOptions": [
         6
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-1c7638f3175dc0",
@@ -4122,7 +4686,8 @@
       "gradeOptions": [
         6
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-9a8e0a0bbd2a14",
@@ -4146,7 +4711,8 @@
       "gradeOptions": [
         6
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-8faadfbffb750f",
@@ -4168,7 +4734,8 @@
       "gradeOptions": [
         6
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-4dcfb93ca54b17",
@@ -4192,7 +4759,8 @@
       "gradeOptions": [
         7
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-1b3a89769ce058",
@@ -4218,7 +4786,8 @@
         8,
         9
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-9fc00810f80d27",
@@ -4242,7 +4811,8 @@
       "gradeOptions": [
         7
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-8d10398f98ced6",
@@ -4266,7 +4836,8 @@
       "gradeOptions": [
         7
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-6374d54c7e4971",
@@ -4290,7 +4861,8 @@
       "gradeOptions": [
         7
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-a846f4d40a2241",
@@ -4314,7 +4886,8 @@
       "gradeOptions": [
         7
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-75507f87df4639",
@@ -4338,7 +4911,8 @@
       "gradeOptions": [
         7
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-58bf55e3ab2e9d",
@@ -4362,7 +4936,8 @@
       "gradeOptions": [
         7
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-818cb9a6c093a9",
@@ -4386,7 +4961,8 @@
       "gradeOptions": [
         7
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-6c2285c819988e",
@@ -4410,7 +4986,8 @@
       "gradeOptions": [
         7
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-b7472658d729f7",
@@ -4434,7 +5011,8 @@
       "gradeOptions": [
         7
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-21f997ab5693af",
@@ -4456,7 +5034,8 @@
       "gradeOptions": [
         7
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-1d0755a3bb8605",
@@ -4480,7 +5059,8 @@
       "gradeOptions": [
         7
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-6c8f495e3dcc6b",
@@ -4504,7 +5084,8 @@
       "gradeOptions": [
         7
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-fac489692ab0b4",
@@ -4528,7 +5109,8 @@
       "gradeOptions": [
         7
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-87d33a0a806654",
@@ -4550,7 +5132,8 @@
       "gradeOptions": [
         7
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-9f9b0212b7e440",
@@ -4574,7 +5157,8 @@
       "gradeOptions": [
         7
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-d923072893b891",
@@ -4598,7 +5182,8 @@
       "gradeOptions": [
         7
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-b3aaf2beeda936",
@@ -4622,7 +5207,8 @@
       "gradeOptions": [
         7
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-4b31bea08fd16e",
@@ -4646,7 +5232,8 @@
       "gradeOptions": [
         8
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-bfcca78bf780dd",
@@ -4668,7 +5255,8 @@
       "gradeOptions": [
         8
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-5d5899ff867554",
@@ -4693,7 +5281,8 @@
         8
       ],
       "series": "Всеукраїнська школа онлайн",
-      "video": "https://www.youtube.com/watch?v=8w640EQPwmA"
+      "video": "https://www.youtube.com/watch?v=8w640EQPwmA",
+      "cost": "free"
     },
     {
       "id": "vsho-be0e6c60432b60",
@@ -4717,7 +5306,8 @@
       "gradeOptions": [
         8
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-710f0aa0921265",
@@ -4742,7 +5332,8 @@
         8
       ],
       "series": "Всеукраїнська школа онлайн",
-      "video": "https://www.youtube.com/watch?v=G91SEHsclR8"
+      "video": "https://www.youtube.com/watch?v=G91SEHsclR8",
+      "cost": "free"
     },
     {
       "id": "vsho-40a15f2dd7be40",
@@ -4767,7 +5358,8 @@
         8
       ],
       "series": "Всеукраїнська школа онлайн",
-      "video": "https://www.youtube.com/watch?v=9_UeLiKsQpE"
+      "video": "https://www.youtube.com/watch?v=9_UeLiKsQpE",
+      "cost": "free"
     },
     {
       "id": "vsho-debfa64651116a",
@@ -4791,7 +5383,8 @@
       "gradeOptions": [
         8
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-ecfb9f8ccd37de",
@@ -4815,7 +5408,8 @@
       "gradeOptions": [
         8
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-882cf0606f29cb",
@@ -4839,7 +5433,8 @@
       "gradeOptions": [
         8
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-7ce57b46df07a1",
@@ -4863,7 +5458,8 @@
       "gradeOptions": [
         8
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-f603b6c7c336bb",
@@ -4888,7 +5484,8 @@
         8
       ],
       "series": "Всеукраїнська школа онлайн",
-      "video": "https://www.youtube.com/watch?v=ciPmAMzYyOo"
+      "video": "https://www.youtube.com/watch?v=ciPmAMzYyOo",
+      "cost": "free"
     },
     {
       "id": "vsho-e5454e5dddf59d",
@@ -4910,7 +5507,8 @@
       "gradeOptions": [
         8
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-00dac7b79dbcf9",
@@ -4935,7 +5533,8 @@
         8
       ],
       "series": "Всеукраїнська школа онлайн",
-      "video": "https://www.youtube.com/watch?v=TrXAvahEBW4"
+      "video": "https://www.youtube.com/watch?v=TrXAvahEBW4",
+      "cost": "free"
     },
     {
       "id": "vsho-d1968f14fa15de",
@@ -4959,7 +5558,8 @@
       "gradeOptions": [
         8
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-e0ba1daac7c888",
@@ -4986,7 +5586,8 @@
         10,
         11
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-76d87e859d067f",
@@ -5011,7 +5612,8 @@
         8
       ],
       "series": "Всеукраїнська школа онлайн",
-      "video": "https://www.youtube.com/watch?v=OQvoscQy4YM"
+      "video": "https://www.youtube.com/watch?v=OQvoscQy4YM",
+      "cost": "free"
     },
     {
       "id": "vsho-5948cc565ef5e2",
@@ -5033,7 +5635,8 @@
       "gradeOptions": [
         8
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-755689285999d8",
@@ -5057,7 +5660,8 @@
       "gradeOptions": [
         8
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-26440863984c19",
@@ -5081,7 +5685,8 @@
       "gradeOptions": [
         8
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-ca10302cda256b",
@@ -5105,7 +5710,8 @@
       "gradeOptions": [
         8
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-fb0b5816d5c219",
@@ -5129,7 +5735,8 @@
       "gradeOptions": [
         9
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-197fa1975315b9",
@@ -5153,7 +5760,8 @@
       "gradeOptions": [
         9
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-e3275abb5b120b",
@@ -5177,7 +5785,8 @@
       "gradeOptions": [
         9
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-8b1e8cd06b9ff2",
@@ -5201,7 +5810,8 @@
       "gradeOptions": [
         9
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-78958b4d52e8e4",
@@ -5225,7 +5835,8 @@
       "gradeOptions": [
         9
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-af8ddd4872adff",
@@ -5249,7 +5860,8 @@
       "gradeOptions": [
         9
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-2b606a2d01b981",
@@ -5273,7 +5885,8 @@
       "gradeOptions": [
         9
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-3ffb2e3980691a",
@@ -5297,7 +5910,8 @@
       "gradeOptions": [
         9
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-fdeb482d336764",
@@ -5319,7 +5933,8 @@
       "gradeOptions": [
         9
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-1290db0593e8d7",
@@ -5343,7 +5958,8 @@
       "gradeOptions": [
         9
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-d5edf07dfa357d",
@@ -5367,7 +5983,8 @@
       "gradeOptions": [
         9
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-76c12c2f9471ca",
@@ -5391,7 +6008,8 @@
       "gradeOptions": [
         9
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-e012d23a240d73",
@@ -5415,7 +6033,8 @@
       "gradeOptions": [
         9
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-f61eee3a1f890c",
@@ -5437,7 +6056,8 @@
       "gradeOptions": [
         9
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-4e6e790d2e1a0d",
@@ -5461,7 +6081,8 @@
       "gradeOptions": [
         9
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-fc07a774a9c11f",
@@ -5485,7 +6106,8 @@
       "gradeOptions": [
         9
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-4d6d567116848c",
@@ -5509,7 +6131,8 @@
       "gradeOptions": [
         9
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-ca47b962c99bf4",
@@ -5532,7 +6155,8 @@
         10,
         11
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-648f877098fe92",
@@ -5555,7 +6179,8 @@
         10,
         11
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-2e335c3cd8d821",
@@ -5578,7 +6203,8 @@
         10,
         11
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-29a24b2352fe34",
@@ -5601,7 +6227,8 @@
         10,
         11
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-7e3e58f92a5bc0",
@@ -5624,7 +6251,8 @@
         10,
         11
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-10f5b90e15712f",
@@ -5647,7 +6275,8 @@
         10,
         11
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-d7f27e52a4488a",
@@ -5670,7 +6299,8 @@
         10,
         11
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-a773ba0e65cba3",
@@ -5693,7 +6323,8 @@
         10,
         11
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-b1456a0b4093b3",
@@ -5716,7 +6347,8 @@
         10,
         11
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-1e40fd839609db",
@@ -5740,7 +6372,8 @@
       "gradeOptions": [
         10
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-0ef54f68a7925d",
@@ -5764,7 +6397,8 @@
       "gradeOptions": [
         10
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-c99d76d6987851",
@@ -5788,7 +6422,8 @@
       "gradeOptions": [
         10
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-6395128bab5560",
@@ -5812,7 +6447,8 @@
       "gradeOptions": [
         10
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-0eb996899816ed",
@@ -5836,7 +6472,8 @@
       "gradeOptions": [
         10
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-0595fba4db21b3",
@@ -5860,7 +6497,8 @@
       "gradeOptions": [
         10
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-5e07cd2c410d8f",
@@ -5884,7 +6522,8 @@
       "gradeOptions": [
         10
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-a1ea77d169cf1e",
@@ -5908,7 +6547,8 @@
       "gradeOptions": [
         10
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-686f4cc851854e",
@@ -5932,7 +6572,8 @@
       "gradeOptions": [
         10
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-c6258503589a8b",
@@ -5956,7 +6597,8 @@
       "gradeOptions": [
         10
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-81323df560fbfd",
@@ -5980,7 +6622,8 @@
       "gradeOptions": [
         10
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-08c38693c77f45",
@@ -6004,7 +6647,8 @@
       "gradeOptions": [
         10
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-61ce0fdc8b585c",
@@ -6028,7 +6672,8 @@
       "gradeOptions": [
         10
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-67eb61db8afaa4",
@@ -6052,7 +6697,8 @@
       "gradeOptions": [
         11
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-41b64d45244d14",
@@ -6076,7 +6722,8 @@
       "gradeOptions": [
         11
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-850e8a58decd55",
@@ -6100,7 +6747,8 @@
       "gradeOptions": [
         11
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-17a323f93519d5",
@@ -6124,7 +6772,8 @@
       "gradeOptions": [
         11
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-f1c9a0037c99cf",
@@ -6148,7 +6797,8 @@
       "gradeOptions": [
         11
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-aa1fec6f4cf6c1",
@@ -6172,7 +6822,8 @@
       "gradeOptions": [
         11
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-c2e476692e18ae",
@@ -6196,7 +6847,8 @@
       "gradeOptions": [
         11
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-6d75b7b8f2a2c2",
@@ -6220,7 +6872,8 @@
       "gradeOptions": [
         11
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-df4a07a9460135",
@@ -6244,7 +6897,8 @@
       "gradeOptions": [
         11
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-bd4024fc091e89",
@@ -6268,7 +6922,8 @@
       "gradeOptions": [
         11
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-f7faa2db7ef626",
@@ -6292,7 +6947,8 @@
       "gradeOptions": [
         11
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vsho-9e3dbde1bf2cbf",
@@ -6316,7 +6972,8 @@
       "gradeOptions": [
         11
       ],
-      "series": "Всеукраїнська школа онлайн"
+      "series": "Всеукраїнська школа онлайн",
+      "cost": "free"
     },
     {
       "id": "vseosvita-2027-611f5b105e",
@@ -7178,6 +7835,542 @@
         "Увійди до AtCoder або створи обліковий запис.",
         "Відкрий сторінку раунду та обери Register."
       ]
+    },
+    {
+      "id": "hack-club-rec2kw4uiytnggoxh",
+      "organizer": "Hack Club",
+      "url": "https://tickets.hackclub.com/",
+      "source": "hack-club",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "discovered": true,
+      "title": "Tickets · Hack Club",
+      "description": "Практичний проєкт для підлітків із міжнародної програми Hack Club.",
+      "kind": "course",
+      "category": "tech",
+      "tags": [
+        "Програмування"
+      ],
+      "scope": "global",
+      "format": "online",
+      "cost": "free",
+      "language": "Англійська",
+      "age": [
+        13,
+        18
+      ],
+      "start": "2026-11-24",
+      "end": "2027-01-04",
+      "state": "ongoing",
+      "eligibility": "Підлітки з різних країн. Умови подання проєкту та участі в спільноті вказані в програмі."
+    },
+    {
+      "id": "hack-club-recjfwkuo1qovk8ib",
+      "organizer": "Hack Club",
+      "url": "https://haggle.hackclub.com",
+      "source": "hack-club",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "discovered": true,
+      "title": "Haggle  · Hack Club",
+      "description": "Практичний проєкт для підлітків із міжнародної програми Hack Club.",
+      "kind": "course",
+      "category": "tech",
+      "tags": [
+        "Програмування"
+      ],
+      "scope": "global",
+      "format": "online",
+      "cost": "free",
+      "language": "Англійська",
+      "age": [
+        13,
+        18
+      ],
+      "start": "2026-11-18",
+      "end": "2027-01-15",
+      "state": "ongoing",
+      "eligibility": "Підлітки з різних країн. Умови подання проєкту та участі в спільноті вказані в програмі."
+    },
+    {
+      "id": "hack-club-recwxmwmgpgbmxmi4",
+      "organizer": "Hack Club",
+      "url": "https://harvest.hackclub.com",
+      "source": "hack-club",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "discovered": true,
+      "title": "Harvest · Hack Club",
+      "description": "Практичний проєкт для підлітків із міжнародної програми Hack Club.",
+      "kind": "course",
+      "category": "tech",
+      "tags": [
+        "Програмування"
+      ],
+      "scope": "global",
+      "format": "online",
+      "cost": "free",
+      "language": "Англійська",
+      "age": [
+        13,
+        18
+      ],
+      "start": "2026-11-12",
+      "end": "2026-12-04",
+      "state": "ongoing",
+      "eligibility": "Підлітки з різних країн. Умови подання проєкту та участі в спільноті вказані в програмі."
+    },
+    {
+      "id": "hack-club-recugbelqsx4stugf",
+      "organizer": "Hack Club",
+      "url": "https://bashed.hackclub.com",
+      "source": "hack-club",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "discovered": true,
+      "title": "Bashed · Hack Club",
+      "description": "Практичний проєкт для підлітків із міжнародної програми Hack Club.",
+      "kind": "course",
+      "category": "tech",
+      "tags": [
+        "Програмування"
+      ],
+      "scope": "global",
+      "format": "online",
+      "cost": "free",
+      "language": "Англійська",
+      "age": [
+        13,
+        18
+      ],
+      "start": "2026-11-10",
+      "end": "2027-02-28",
+      "state": "ongoing",
+      "eligibility": "Підлітки з різних країн. Умови подання проєкту та участі в спільноті вказані в програмі."
+    },
+    {
+      "id": "hack-club-recznby8d4dzzd4hm",
+      "organizer": "Hack Club",
+      "url": "https://hacklet.hackclub.com",
+      "source": "hack-club",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "discovered": true,
+      "title": "Hacklet · Hack Club",
+      "description": "Практичний проєкт для підлітків із міжнародної програми Hack Club.",
+      "kind": "course",
+      "category": "tech",
+      "tags": [
+        "Програмування"
+      ],
+      "scope": "global",
+      "format": "online",
+      "cost": "free",
+      "language": "Англійська",
+      "age": [
+        13,
+        18
+      ],
+      "start": "2026-11-01",
+      "end": "2027-02-01",
+      "state": "ongoing",
+      "eligibility": "Підлітки з різних країн. Умови подання проєкту та участі в спільноті вказані в програмі."
+    },
+    {
+      "id": "hack-club-recsmpgee5357637k",
+      "organizer": "Hack Club",
+      "url": "https://torque.hackclub.com",
+      "source": "hack-club",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "discovered": true,
+      "title": "Torque · Hack Club",
+      "description": "Практичний проєкт для підлітків із міжнародної програми Hack Club.",
+      "kind": "course",
+      "category": "tech",
+      "tags": [
+        "Програмування"
+      ],
+      "scope": "global",
+      "format": "online",
+      "cost": "free",
+      "language": "Англійська",
+      "age": [
+        13,
+        18
+      ],
+      "start": "2026-10-27",
+      "end": "2026-12-30",
+      "state": "ongoing",
+      "eligibility": "Підлітки з різних країн. Умови подання проєкту та участі в спільноті вказані в програмі."
+    },
+    {
+      "id": "hack-club-recd0ykbtp0mabcie",
+      "organizer": "Hack Club",
+      "url": "https://dayoneof.hackclub.com",
+      "source": "hack-club",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "discovered": true,
+      "title": "Dayoneof · Hack Club",
+      "description": "Практичний проєкт для підлітків із міжнародної програми Hack Club.",
+      "kind": "course",
+      "category": "tech",
+      "tags": [
+        "Програмування"
+      ],
+      "scope": "global",
+      "format": "online",
+      "cost": "free",
+      "language": "Англійська",
+      "age": [
+        13,
+        18
+      ],
+      "start": "2026-10-26",
+      "end": "2026-12-07",
+      "state": "ongoing",
+      "eligibility": "Підлітки з різних країн. Умови подання проєкту та участі в спільноті вказані в програмі."
+    },
+    {
+      "id": "hack-club-recngypju0f781i1a",
+      "organizer": "Hack Club",
+      "url": "https://mipmap.hackclub.com",
+      "source": "hack-club",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "discovered": true,
+      "title": "Mipmap · Hack Club",
+      "description": "Практичний проєкт для підлітків із міжнародної програми Hack Club.",
+      "kind": "course",
+      "category": "tech",
+      "tags": [
+        "Програмування"
+      ],
+      "scope": "global",
+      "format": "online",
+      "cost": "free",
+      "language": "Англійська",
+      "age": [
+        13,
+        18
+      ],
+      "start": "2026-10-08",
+      "end": "2027-01-01",
+      "state": "ongoing",
+      "eligibility": "Підлітки з різних країн. Умови подання проєкту та участі в спільноті вказані в програмі."
+    },
+    {
+      "id": "hack-club-recmbhe93xpc0hrzc",
+      "organizer": "Hack Club",
+      "url": "https://halflife.hackclub.com",
+      "source": "hack-club",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "discovered": true,
+      "title": "Half Life · Hack Club",
+      "description": "Практичний проєкт для підлітків із міжнародної програми Hack Club.",
+      "kind": "course",
+      "category": "tech",
+      "tags": [
+        "Програмування"
+      ],
+      "scope": "global",
+      "format": "online",
+      "cost": "free",
+      "language": "Англійська",
+      "age": [
+        13,
+        18
+      ],
+      "start": "2026-10-05",
+      "end": "2026-12-14",
+      "state": "ongoing",
+      "eligibility": "Підлітки з різних країн. Умови подання проєкту та участі в спільноті вказані в програмі."
+    },
+    {
+      "id": "hack-club-rec5isfpxm8jllgdq",
+      "organizer": "Hack Club",
+      "url": "https://fabricate.hackclub.com/?utm_source=programs_page",
+      "source": "hack-club",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "discovered": true,
+      "title": "Fabricate · Hack Club",
+      "description": "Практичний проєкт для підлітків із міжнародної програми Hack Club.",
+      "kind": "course",
+      "category": "tech",
+      "tags": [
+        "Програмування"
+      ],
+      "scope": "global",
+      "format": "online",
+      "cost": "free",
+      "language": "Англійська",
+      "age": [
+        13,
+        18
+      ],
+      "start": "2026-09-30",
+      "end": "2026-12-31",
+      "state": "ongoing",
+      "eligibility": "Підлітки з різних країн. Умови подання проєкту та участі в спільноті вказані в програмі."
+    },
+    {
+      "id": "hack-club-rec4llts2km6vdori",
+      "organizer": "Hack Club",
+      "url": "https://storyboard.hackclub.com",
+      "source": "hack-club",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "discovered": true,
+      "title": "Storyboard V3 · Hack Club",
+      "description": "Практичний проєкт для підлітків із міжнародної програми Hack Club.",
+      "kind": "course",
+      "category": "tech",
+      "tags": [
+        "Програмування"
+      ],
+      "scope": "global",
+      "format": "online",
+      "cost": "free",
+      "language": "Англійська",
+      "age": [
+        13,
+        18
+      ],
+      "start": "2026-09-30",
+      "end": "2027-02-28",
+      "state": "ongoing",
+      "eligibility": "Підлітки з різних країн. Умови подання проєкту та участі в спільноті вказані в програмі."
+    },
+    {
+      "id": "hack-club-recbr3ecgta1allmr",
+      "organizer": "Hack Club",
+      "url": "https://terra.hackclub.com",
+      "source": "hack-club",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "discovered": true,
+      "title": "Terra · Hack Club",
+      "description": "Практичний проєкт для підлітків із міжнародної програми Hack Club.",
+      "kind": "course",
+      "category": "tech",
+      "tags": [
+        "Програмування"
+      ],
+      "scope": "global",
+      "format": "online",
+      "cost": "free",
+      "language": "Англійська",
+      "age": [
+        13,
+        18
+      ],
+      "start": "2026-09-28",
+      "end": "2027-01-10",
+      "state": "ongoing",
+      "eligibility": "Підлітки з різних країн. Умови подання проєкту та участі в спільноті вказані в програмі."
+    },
+    {
+      "id": "hack-club-recxhambohvvd95x5",
+      "organizer": "Hack Club",
+      "url": "https://flavorless.hackclub.com",
+      "source": "hack-club",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "discovered": true,
+      "title": "flavorless · Hack Club",
+      "description": "Практичний проєкт для підлітків із міжнародної програми Hack Club.",
+      "kind": "course",
+      "category": "tech",
+      "tags": [
+        "Програмування"
+      ],
+      "scope": "global",
+      "format": "online",
+      "cost": "free",
+      "language": "Англійська",
+      "age": [
+        13,
+        18
+      ],
+      "start": "2026-05-01",
+      "end": "2027-07-02",
+      "state": "ongoing",
+      "eligibility": "Підлітки з різних країн. Умови подання проєкту та участі в спільноті вказані в програмі."
+    },
+    {
+      "id": "hack-club-rece2drmugxuwji3l",
+      "organizer": "Hack Club",
+      "url": "https://hackcraft.hackclub.com",
+      "source": "hack-club",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "discovered": true,
+      "title": "Hackcraft Mod Edition · Hack Club",
+      "description": "Практичний проєкт для підлітків із міжнародної програми Hack Club.",
+      "kind": "course",
+      "category": "tech",
+      "tags": [
+        "Програмування"
+      ],
+      "scope": "global",
+      "format": "online",
+      "cost": "free",
+      "language": "Англійська",
+      "age": [
+        13,
+        18
+      ],
+      "start": "2024-10-21",
+      "end": "2026-12-31",
+      "state": "ongoing",
+      "eligibility": "Підлітки з різних країн. Умови подання проєкту та участі в спільноті вказані в програмі."
+    },
+    {
+      "id": "ilearn-0b646550aaa9",
+      "organizer": "iLearn · Освіторія",
+      "url": "https://ilearn.org.ua/webinars/view/2",
+      "source": "ilearn",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "discovered": true,
+      "title": "Математика · вебінар iLearn",
+      "description": "Підготовка до НМТ наживо. Початок о 18:00 за розкладом iLearn.",
+      "kind": "course",
+      "activity": "webinar",
+      "category": "program",
+      "tags": [
+        "Математика"
+      ],
+      "scope": "national",
+      "language": "Українська",
+      "format": "online",
+      "cost": "free",
+      "state": "ongoing",
+      "start": "2026-12-07",
+      "end": "2026-12-07"
+    },
+    {
+      "id": "ilearn-0acab4ac0bbc",
+      "organizer": "iLearn · Освіторія",
+      "url": "https://ilearn.org.ua/webinars/view/10",
+      "source": "ilearn",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "discovered": true,
+      "title": "Біологія · вебінар iLearn",
+      "description": "Підготовка до НМТ наживо. Початок о 18:00 за розкладом iLearn.",
+      "kind": "course",
+      "activity": "webinar",
+      "category": "program",
+      "tags": [
+        "Біологія"
+      ],
+      "scope": "national",
+      "language": "Українська",
+      "format": "online",
+      "cost": "free",
+      "state": "ongoing",
+      "start": "2026-12-08",
+      "end": "2026-12-08"
+    },
+    {
+      "id": "ilearn-ec1e65d1e84a",
+      "organizer": "iLearn · Освіторія",
+      "url": "https://ilearn.org.ua/webinars/view/9",
+      "source": "ilearn",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "discovered": true,
+      "title": "Хімія · вебінар iLearn",
+      "description": "Підготовка до НМТ наживо. Початок о 19:10 за розкладом iLearn.",
+      "kind": "course",
+      "activity": "webinar",
+      "category": "program",
+      "tags": [
+        "Хімія"
+      ],
+      "scope": "national",
+      "language": "Українська",
+      "format": "online",
+      "cost": "free",
+      "state": "ongoing",
+      "start": "2026-12-08",
+      "end": "2026-12-08"
+    },
+    {
+      "id": "ilearn-358c4a6b1df5",
+      "organizer": "iLearn · Освіторія",
+      "url": "https://ilearn.org.ua/webinars/view/1",
+      "source": "ilearn",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "discovered": true,
+      "title": "Історія України · вебінар iLearn",
+      "description": "Підготовка до НМТ наживо. Початок о 17:15 за розкладом iLearn.",
+      "kind": "course",
+      "activity": "webinar",
+      "category": "program",
+      "tags": [
+        "Історія"
+      ],
+      "scope": "national",
+      "language": "Українська",
+      "format": "online",
+      "cost": "free",
+      "state": "ongoing",
+      "start": "2026-12-09",
+      "end": "2026-12-09"
+    },
+    {
+      "id": "ilearn-a4f2641de6fc",
+      "organizer": "iLearn · Освіторія",
+      "url": "https://ilearn.org.ua/webinars/view/3",
+      "source": "ilearn",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "discovered": true,
+      "title": "Українська мова · вебінар iLearn",
+      "description": "Підготовка до НМТ наживо. Початок о 18:30 за розкладом iLearn.",
+      "kind": "course",
+      "activity": "webinar",
+      "category": "program",
+      "tags": [
+        "Українська мова"
+      ],
+      "scope": "national",
+      "language": "Українська",
+      "format": "online",
+      "cost": "free",
+      "state": "ongoing",
+      "start": "2026-12-04",
+      "end": "2026-12-04"
+    },
+    {
+      "id": "ilearn-c939d4082e2e",
+      "organizer": "iLearn · Освіторія",
+      "url": "https://ilearn.org.ua/webinars/view/12",
+      "source": "ilearn",
+      "checked": "2026-12-03",
+      "added": "2026-12-03",
+      "discovered": true,
+      "title": "Географія · вебінар iLearn",
+      "description": "Підготовка до НМТ наживо. Початок о 17:15 за розкладом iLearn.",
+      "kind": "course",
+      "activity": "webinar",
+      "category": "program",
+      "tags": [
+        "Географія"
+      ],
+      "scope": "national",
+      "language": "Українська",
+      "format": "online",
+      "cost": "free",
+      "state": "ongoing",
+      "start": "2026-12-04",
+      "end": "2026-12-04"
     }
   ],
   "sources": [
@@ -7552,7 +8745,7 @@
       "check_courses": true,
       "state": "review",
       "attempt": "2026-12-03",
-      "count": 1
+      "count": 2
     },
     {
       "id": "kangaroo",
@@ -7581,6 +8774,7 @@
       "reviewed": "2026-12-02",
       "discovery": "diia",
       "check_courses": true,
+      "freeCoursePolicy": "https://carpathia.gov.ua/ua/news/news-758",
       "state": "ok",
       "updated": "2026-12-03",
       "attempt": "2026-12-03",
@@ -7763,6 +8957,7 @@
       "description": "Курси та відеоуроки, згруповані за шкільними класами.",
       "reviewed": "2026-12-02",
       "discovery": "school",
+      "freeCoursePolicy": "https://mon.gov.ua/osvita-2/tsifrova-transformatsiya-osviti-i-nauki/vseukrainska-shkola-onlayn-2",
       "state": "review",
       "updated": "2026-12-02",
       "attempt": "2026-12-03",
@@ -8081,8 +9276,8 @@
       "kind": "Університет",
       "monitor": true,
       "state": "ok",
-      "attempt": "2026-12-03",
       "updated": "2026-12-03",
+      "attempt": "2026-12-03",
       "count": 0
     },
     {
@@ -8178,7 +9373,7 @@
       "state": "ok",
       "updated": "2026-12-03",
       "attempt": "2026-12-03",
-      "count": 0
+      "count": 1
     },
     {
       "id": "regeneron-isef",
@@ -8302,6 +9497,156 @@
       "updated": "2026-12-03",
       "attempt": "2026-12-03",
       "count": 0
+    },
+    {
+      "id": "hack-club",
+      "name": "Hack Club",
+      "url": "https://hackclub.com/programs",
+      "description": "Безкоштовні проєкти для підлітків. Офіційний Events API.",
+      "reviewed": "2026-12-03",
+      "kind": "Освітня ініціатива",
+      "scope": "global",
+      "discovery": "hackclub",
+      "state": "ok",
+      "updated": "2026-12-03",
+      "attempt": "2026-12-03",
+      "count": 14
+    },
+    {
+      "id": "devpost-student",
+      "name": "Devpost · учнівські хакатони",
+      "url": "https://devpost.com/hackathons",
+      "description": "Офіційні сторінки учнівських хакатонів, опубліковані організаторами.",
+      "reviewed": "2026-12-03",
+      "kind": "Освітня ініціатива",
+      "scope": "global",
+      "count": 6
+    },
+    {
+      "id": "hack-united",
+      "name": "Hack United",
+      "url": "https://unitedhacks.hackunited.org/",
+      "description": "Міжнародні учнівські хакатони та майстер-класи.",
+      "reviewed": "2026-12-03",
+      "kind": "Освітня ініціатива",
+      "scope": "global",
+      "monitor": true,
+      "count": 2
+    },
+    {
+      "id": "hack-the-cure",
+      "name": "Hack The Cure",
+      "url": "https://www.hackthecure.world/",
+      "description": "Учнівський хакатон про доступні рішення для охорони здоров’я.",
+      "reviewed": "2026-12-03",
+      "kind": "Освітня ініціатива",
+      "scope": "global",
+      "monitor": true,
+      "count": 1
+    },
+    {
+      "id": "special-maths",
+      "name": "Special Maths Academy",
+      "url": "https://www.specialmathscontest.com/",
+      "description": "Міжнародне шкільне математичне змагання.",
+      "reviewed": "2026-12-03",
+      "kind": "Освітня ініціатива",
+      "scope": "global",
+      "adapter": "special_maths",
+      "monitor": true,
+      "state": "ok",
+      "updated": "2026-12-03",
+      "attempt": "2026-12-03",
+      "count": 1
+    },
+    {
+      "id": "meridian-math",
+      "name": "Meridian Mathematics Competition",
+      "url": "https://meridianmath.org/",
+      "description": "Відкрите міжнародне змагання з олімпіадної математики.",
+      "reviewed": "2026-12-03",
+      "kind": "Освітня ініціатива",
+      "scope": "global",
+      "monitor": true,
+      "count": 1
+    },
+    {
+      "id": "raspberry-pi",
+      "name": "Raspberry Pi Foundation",
+      "url": "https://www.raspberrypi.org/learn/",
+      "description": "Відкриті матеріали для навчання програмування дітей і підлітків.",
+      "reviewed": "2026-12-03",
+      "kind": "Освітня ініціатива",
+      "scope": "global",
+      "check_courses": true,
+      "count": 4
+    },
+    {
+      "id": "man-events",
+      "name": "Мала академія наук · події",
+      "url": "https://man.gov.ua/events",
+      "description": "Анонси вебінарів і майстер-класів МАН для учнів.",
+      "reviewed": "2026-12-03",
+      "kind": "Освітня ініціатива",
+      "scope": "global",
+      "monitor": true,
+      "state": "ok",
+      "updated": "2026-12-03",
+      "attempt": "2026-12-03",
+      "count": 0
+    },
+    {
+      "id": "man-lectures",
+      "name": "МАН · Лекції майбутнього",
+      "url": "https://man.gov.ua/online-projects/lekciyi-majbutnsogo",
+      "description": "Відкриті записи онлайн-лекцій науковців.",
+      "reviewed": "2026-12-03",
+      "kind": "Освітня ініціатива",
+      "scope": "global",
+      "check_courses": true,
+      "count": 2
+    },
+    {
+      "id": "codejoy",
+      "name": "CodeJoy",
+      "url": "https://codejoy.org/upcoming-events/",
+      "description": "Відкриті учнівські заняття з програмування та робототехніки.",
+      "reviewed": "2026-12-03",
+      "kind": "Освітня ініціатива",
+      "scope": "global",
+      "monitor": true,
+      "state": "ok",
+      "updated": "2026-12-03",
+      "attempt": "2026-12-03",
+      "count": 1
+    },
+    {
+      "id": "hack-club-calendar",
+      "name": "Hack Club · календар хакатонів",
+      "url": "https://hackathons.hackclub.com/",
+      "description": "Пошук нових шкільних онлайн-хакатонів для перевірки умов.",
+      "reviewed": "2026-12-03",
+      "kind": "Освітня ініціатива",
+      "scope": "global",
+      "discovery": "hackclub-calendar",
+      "attempt": "2026-12-03",
+      "state": "ok",
+      "updated": "2026-12-03",
+      "count": 0
+    },
+    {
+      "id": "ilearn",
+      "name": "iLearn · Освіторія",
+      "url": "https://ilearn.org.ua/",
+      "description": "Безплатна підготовка до НМТ. Найближчі вебінари з офіційного розкладу.",
+      "reviewed": "2026-12-03",
+      "kind": "Освітня ініціатива",
+      "scope": "global",
+      "discovery": "ilearn",
+      "state": "ok",
+      "updated": "2026-12-03",
+      "attempt": "2026-12-03",
+      "count": 7
     }
   ],
   "refreshed": "2026-12-03",

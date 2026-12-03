@@ -2,7 +2,7 @@
   {
     "url": "https://man.gov.ua/all-ukrainian-olympiads",
     "title": "Всеукраїнські учнівські олімпіади та турніри",
-    "source": "man",
+    "source": "man-events",
     "status": "pending_review"
   },
   {
@@ -20,7 +20,7 @@
   {
     "url": "https://man.gov.ua/all-ukrainian-olympiads?category=teachers",
     "title": "Всеукраїнські учнівські олімпіади та турніри",
-    "source": "man",
+    "source": "man-events",
     "status": "pending_review"
   },
   {
@@ -939,6 +939,24 @@
     "url": "https://don.kr.ua/news/shevchenko-poza-chasom-uchnivska-molod-mista-doluchylasya-do-mizhnarodnogo-konkursu/",
     "title": "Шевченко поза часом: учнівська молодь міста долучилася до Міжнародного конкурсу",
     "source": "kryvyi-rih",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://pixelforgejam.org",
+    "title": "Pixel Forge Mega Jam Nov 28–Dec 8",
+    "source": "hack-club-calendar",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://www.cosmohacks.com",
+    "title": "Cosmo Hacks December 18–21",
+    "source": "hack-club-calendar",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://checkpointhacks.org",
+    "title": "checkpoint 1 — games for good January 8–10, 2027",
+    "source": "hack-club-calendar",
     "status": "pending_review"
   }
 ]

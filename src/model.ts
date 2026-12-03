@@ -22,6 +22,7 @@ export type Opp = {
   deadline?:string; start?:string; end?:string; opens?:string; registration?:string; state?:'ongoing'|'closed'|'upcoming'|'open';
   stages?:string[]; url:string; source:string; checked:string; added:string;
   kind?:'olympiad'|'course'|'other'; video?:string; gradeOptions?:number[]; series?:string
+  activity?:'hackathon'|'webinar'
   applicationMode?:'individual'|'team'|'school'|'either'; applicationSteps?:string[]
 }
 export type Source = {id:string; name:string; url:string; kind:string; description:string; adapter?:string; discovery?:string; reviewed?:string; state?:string; updated?:string; count?:number; attempt?:string; monitor?:boolean; youtube?:string; youtubeSearch?:boolean; check_courses?:boolean}
@@ -62,7 +63,8 @@ export function matchesQuery(o:Opp,q:string) {
   const aliases=o.tags.flatMap(tag=>searchAliases[tag]??[])
   const organizerAlias=o.source==='waterloo'?'Ватерлоо':o.source==='kpi'?'КПІ KPI':''
   const contestAliases=o.kind==='olympiad'||o.category==='olympiad'?'олимпиада olympiad contest':''
-  const haystack=normalize([o.title,o.organizer,initials,organizerAlias,source,o.description,o.eligibility,o.video,contestAliases,categories[o.category],...o.tags,...aliases].join(' '))
+  const activityAliases=o.activity==='hackathon'?'хакатон hackathon':o.activity==='webinar'?'вебінар вебинар webinar майстер-клас':''
+  const haystack=normalize([o.title,o.organizer,initials,organizerAlias,source,o.description,o.eligibility,o.video,contestAliases,activityAliases,categories[o.category],...o.tags,...aliases].join(' '))
   return normalize(q.trim()).split(/\s+/).every(word=>haystack.includes(word))
 }
 const searchAliases:Record<string,string[]>={'Програмування':['it','іт','coding','code','программирование'],'Інформатика':['it','іт','informatics','computer science','информатика'],'Штучний інтелект':['ai','ші','artificial intelligence'],'Математика':['math','математика','математичний'],'Фізика':['physics','физика'],'Англійська мова':['english','английский']}

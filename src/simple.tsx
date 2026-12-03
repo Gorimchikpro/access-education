@@ -48,13 +48,13 @@ function BookmarkButton({o}:{o:Opp}){
 }
 function ResourceRow({o}:{o:Opp}){
   const course=kindOf(o)==='course'
-  const apply=!course&&canApply(o)
+  const apply=(!course||o.activity==='webinar')&&canApply(o)
   const grade=o.grades?rangeLabel(o.grades):o.gradeOptions?.join(', ')
-  const meta=[o.organizer,course?(o.language??''):contestStatus(o),grade&&!/клас/i.test(o.title)?grade+' кл.':'',o.cost==='free'?'Безкоштовно':o.cost==='paid'?'Платно':'',apply&&o.applicationMode?applicationModes[o.applicationMode]:''].filter(Boolean)
+  const meta=[o.organizer,o.activity==='hackathon'?'Хакатон':o.activity==='webinar'?'Вебінар':'',course&&!o.start?(o.language??''):contestStatus(o),grade&&!/клас/i.test(o.title)?grade+' кл.':'',o.cost==='free'?'Безкоштовно':'',apply&&o.applicationMode?applicationModes[o.applicationMode]:''].filter(Boolean)
   return <li className="resource">
     <div className="resource-body"><h2><Link to={'/opportunity/'+o.id}>{o.title}</Link></h2><p className="metadata">{meta.join(' · ')}</p>{!o.series&&<p className="summary">{o.description}</p>}</div>
     <div className="row-actions"><div className="row-links">
-      <a className={apply?'external apply-link':'external'} href={apply?o.registration:o.url} target="_blank" rel="noreferrer">{course?'До курсу':apply?'Подати заявку':'Джерело'}</a>
+      <a className={apply?'external apply-link':'external'} href={apply?o.registration:o.url} target="_blank" rel="noreferrer">{apply?'Подати заявку':o.activity==='webinar'?'До вебінару':course?'До курсу':'Джерело'}</a>
       {o.video&&o.video!==o.url&&<a className="external video-link" href={o.video} target="_blank" rel="noreferrer">YouTube</a>}
     </div><BookmarkButton o={o}/></div>
   </li>
@@ -71,6 +71,9 @@ export function Listing({kind}:{kind:Kind|'saved'}){
   const past=params.get('archive')==='1'
   const applyOnly=params.get('apply')==='1'
   const across=!isSaved&&params.get('all')==='1'
+  const requestedType=params.get('type')
+  const activity=requestedType==='standard'||(requestedType==='hackathon'&&(across||!course))||
+    (requestedType==='webinar'&&(across||course))?requestedType:null
   const openSurvey=params.get('survey')==='1'
   function change(key:string,value:string,replace=false){
     setParams(previous=>{const next=new URLSearchParams(previous);if(value)next.set(key,value);else next.delete(key);return next},{replace,preventScrollReset:true})
@@ -78,6 +81,8 @@ export function Listing({kind}:{kind:Kind|'saved'}){
   }
   const filtered=sortOpportunities(opportunities.filter(o=>{
     if(isSaved)return !!saved[o.id]&&matchesQuery(o,query)
+    if(activity==='standard'&&o.activity)return false
+    if((activity==='hackathon'||activity==='webinar')&&o.activity!==activity)return false
     const itemKind=kindOf(o)
     return (across?itemKind!=='other':itemKind===kind)&&matchesQuery(o,query)&&(!direction||inDirection(o,direction))&&fitsSchool(o,preferences)&&(past||status(o)!=='closed')&&(!applyOnly||itemKind==='course'||canApply(o))
   }),'active')
@@ -92,7 +97,7 @@ export function Listing({kind}:{kind:Kind|'saved'}){
   const list=[...first,...more]
   const settings=[preferences.grade?preferences.grade+' клас':'',preferences.region].filter(Boolean).join(', ')
   return <><div className="page-title"><div><h1>{across?'Пошук у каталозі':isSaved?'Обране':course?'Курси':'Олімпіади'}</h1>
-    <p>{across?'Олімпіади, курси й відеоуроки в одному пошуку.':isSaved?'Збережені курси та змагання.':course?'Онлайн-курси, відкриті матеріали й відеоуроки.':'Шкільні олімпіади та конкурси від університетів й інших організаторів.'}</p></div>
+    <p>{across?'Безкоштовні олімпіади, хакатони, курси й вебінари.':isSaved?'Збережені курси та змагання.':course?'Безкоштовні онлайн-курси, вебінари й відеоуроки.':'Безкоштовні шкільні олімпіади, хакатони й конкурси.'}</p></div>
     {!isSaved&&<button className="outline" type="button" aria-expanded={openSurvey} onClick={()=>change('survey',openSurvey?'':'1')}>{settings||'Вказати клас і область'}</button>}</div>
     {openSurvey&&!isSaved&&<Survey onClose={()=>change('survey','')} onApply={nextDirection=>{setParams(previous=>{const next=new URLSearchParams(previous);next.delete('survey');if(nextDirection)next.set('direction',nextDirection);else next.delete('direction');return next});setSize(30)}}/>}
     {!isSaved&&<div className="directions" aria-label="Напрями">
@@ -102,6 +107,12 @@ export function Listing({kind}:{kind:Kind|'saved'}){
     <div className="list-controls"><form className="search" role="search" onSubmit={e=>{e.preventDefault();change('q',query.trim())}}>
       <Search size={19}/><input type="search" aria-label="Пошук" placeholder="Назва, предмет або організатор" value={query} onChange={e=>change('q',e.target.value,true)}/>
     </form>{!isSaved&&<button type="button" className="outline search-scope" aria-pressed={across} onClick={()=>change('all',across?'':'1')}>Увесь каталог</button>}</div>
+    {!isSaved&&<div className="directions activity-filters" aria-label="Тип можливості">
+      <button type="button" aria-pressed={!activity} onClick={()=>change('type','')}>Усі формати</button>
+      <button type="button" aria-pressed={activity==='standard'} onClick={()=>change('type','standard')}>{across?'Курси й олімпіади':course?'Курси':'Олімпіади й конкурси'}</button>
+      {(across||!course)&&<button type="button" aria-pressed={activity==='hackathon'} onClick={()=>change('type','hackathon')}>Хакатони</button>}
+      {(across||course)&&<button type="button" aria-pressed={activity==='webinar'} onClick={()=>change('type','webinar')}>Вебінари</button>}
+    </div>}
     {!isSaved&&!course&&<div className="catalog-filters"><label className="archive"><input type="checkbox" checked={applyOnly} onChange={e=>change('apply',e.target.checked?'1':'')}/> Можна податися</label>{!applyOnly&&<label className="archive"><input type="checkbox" checked={past} onChange={e=>change('archive',e.target.checked?'1':'')}/> Завершені теж</label>}</div>}
     {!!query.trim()&&!isSaved&&<div className="search-elsewhere"><a href={'https://www.youtube.com/results?'+new URLSearchParams({search_query:query.trim()})} target="_blank" rel="noreferrer">Шукати на YouTube</a><a href={'https://www.google.com/search?'+new URLSearchParams({q:query.trim()})} target="_blank" rel="noreferrer">Шукати в інтернеті</a></div>}
     <CatalogState/>
@@ -129,7 +140,7 @@ export function Details(){
     {o.eligibility&&<p className="notice">{o.eligibility}</p>}
     {o.applicationSteps?.length&&<section className="application-steps"><h2>Як податися</h2><ol>{o.applicationSteps.map(step=><li key={step}>{step}</li>)}</ol></section>}
     {!fitsSchool(o,preferences)&&<p className="notice">Опубліковані умови не збігаються з указаним класом або областю.</p>}
-    <div className="details-actions">{canApply(o)&&<a className="button" href={o.registration} target="_blank" rel="noreferrer">{course?'Почати навчання':'Подати заявку'}</a>}
+    <div className="details-actions">{canApply(o)&&<a className="button" href={o.registration} target="_blank" rel="noreferrer">{o.activity==='webinar'?'Зареєструватися':course?'Почати навчання':'Подати заявку'}</a>}
     {(!canApply(o)||o.url!==o.registration)&&<a className={canApply(o)?'outline':'button'} href={o.url} target="_blank" rel="noreferrer">Офіційне джерело</a>}
     {o.video&&<a className="outline" href={o.video} target="_blank" rel="noreferrer">Дивитися на YouTube</a>}</div>
     <p className="metadata">Перевірено {dateLabel(o.checked,true)}</p>

@@ -11,7 +11,11 @@ from .discovery import SCHOOL, source_record, tags_for, youtube_link
 from .http_source import Html, space
 from .youtube_api import youtube_query
 
-SUBJECT = re.compile(r"олімпіад|турнір|конкурс|olympiad|competition|contest", re.I)
+HACKATHON = re.compile(r"хакатон|hackathon|techathon", re.I)
+WEBINAR = re.compile(r"вебінар|webinar|онлайн[- ]майстер[- ]клас|online workshop", re.I)
+SUBJECT = re.compile(r"олімпіад|турнір|конкурс|olympiad|competition|contest|"+HACKATHON.pattern+"|"+WEBINAR.pattern, re.I)
+FREE = re.compile(r"участь (?:є )?без(?:коштовна|оплатна|платна)|без(?:коштовн[аи],? |оплатн[аи] |платн[аи] )(?:участь|вебінар|хакатон)|free (?:to attend|to join|to enter|entry|webinar|online hackathon)|no (?:entry|registration) fee", re.I)
+FEE = re.compile(r"реєстраційн(?:ий внесок|а плата)|вартість участі|paid registration|registration fee", re.I)
 NOTICE = re.compile(r"школяр|учнів|старшоклас|реєстрац|заявк|register|school|20\d{2}", re.I)
 IGNORE = re.compile(r"підсумки|результати|переможц|студентськ|викладач|призер|скасован|архів|results|winners", re.I)
 VIDEO_LESSON = re.compile(r"урок|лекці|курс|майстер-клас|розбір задач|tutorial|lecture|lesson", re.I)
@@ -94,11 +98,19 @@ def contest_record(fetch, source, link, label, as_of, trusted_hosts):
     # A dated window by itself does not prove that registration has already opened.
     if not OPEN_WORDS.search(article.text):
         return None
+    webinar = bool(WEBINAR.search(title))
+    hackathon = bool(HACKATHON.search(title))
     row = {**source_record(source, article.url, as_of), "title": title,
-           "description": "Актуальне оголошення про шкільне змагання.",
-           "kind": "olympiad", "category": "olympiad", "tags": tags_for(title),
+           "description": "Оголошення про онлайн-заняття для школярів." if webinar else "Актуальне оголошення про шкільне змагання.",
+           "kind": "course" if webinar else "olympiad", "category": "program" if webinar else "tech" if hackathon else "olympiad", "tags": tags_for(title),
            "scope": source.get("scope", "national"), "deadline": deadline,
            "state": "open", "registration": registration}
+    if webinar or hackathon:
+        row["activity"] = "webinar" if webinar else "hackathon"
+    if FREE.search(article.text) and not FEE.search(article.text):
+        row["cost"] = "free"
+    if "cost" not in row:
+        return None
     if source.get("regions"):
         row["regions"] = source["regions"]
     grades = re.search(r"(\d{1,2})\s*[–—-]\s*(\d{1,2})\s+клас", article.text, re.I)
@@ -185,7 +197,7 @@ def youtube_feed(fetch, source, known, as_of, trusted_sites):
         rows.append({**source_record(source, video, as_of), "title": title,
                      "description": "Навчальне відео з офіційного каналу.",
                      "kind": "course", "category": "program", "tags": tags, "scope": "global",
-                     "format": "online", "state": "ongoing", "video": video, "series": source["name"]})
+                     "format": "online", "state": "ongoing", "cost": "free", "video": video, "series": source["name"]})
     return rows, pending
 
 

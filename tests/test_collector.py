@@ -133,7 +133,7 @@ class CollectorTests(TestCase):
         source = next(s for s in self.sources if s["id"] == "man")
 
         class Fetch:
-            text = "Реєстрацію відкрито. Реєстрація учнів 8–11 класів триває до 25 грудня 2026 року."
+            text = "Участь безкоштовна. Реєстрацію відкрито. Реєстрація учнів 8–11 класів триває до 25 грудня 2026 року."
 
             def get(self, url):
                 return Page(url, self.text, [(form, "Подати заявку")], "Олімпіада з математики")
@@ -141,6 +141,9 @@ class CollectorTests(TestCase):
         fetch = Fetch()
         parsed = contest_record(fetch, source, base, "", "2026-12-02", {"forms.gle"})
         self.assertEqual((parsed["deadline"], parsed["registration"]), ("2026-12-25", form))
+        fetch.text = fetch.text.replace("Участь безкоштовна. ", "")
+        self.assertIsNone(contest_record(fetch, source, base, "", "2026-12-02", {"forms.gle"}))
+        fetch.text = "Участь безкоштовна. " + fetch.text
         self.assertIsNone(contest_record(fetch, source, base, "", "2026-12-26", {"forms.gle"}))
         fetch.text = fetch.text.replace("Реєстрацію відкрито.", "Реєстрація відкриється пізніше.")
         self.assertIsNone(contest_record(fetch, source, base, "", "2026-12-02", {"forms.gle"}))
