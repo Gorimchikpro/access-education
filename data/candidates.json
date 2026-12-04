@@ -54,25 +54,25 @@
     "status": "pending_review"
   },
   {
-    "url": "https://kpi.ua/index%2Ephp/norma",
+    "url": "https://kpi.ua/norma",
     "title": "Конкурси НДЧ",
     "source": "kpi",
     "status": "pending_review"
   },
   {
-    "url": "https://kpi.ua/index%2Ephp/teacher-researcher",
+    "url": "https://kpi.ua/teacher-researcher",
     "title": "Конкурс «Викладач-дослідник»",
     "source": "kpi",
     "status": "pending_review"
   },
   {
-    "url": "https://kpi.ua/index%2Ephp/best-textbooks-competition",
+    "url": "https://kpi.ua/best-textbooks-competition",
     "title": "Конкурс на кращі підручники",
     "source": "kpi",
     "status": "pending_review"
   },
   {
-    "url": "https://kpi.ua/index%2Ephp/vors",
+    "url": "https://kpi.ua/vors",
     "title": "Гуртки. Олімпіади. Проєкти",
     "source": "kpi",
     "status": "pending_review"
@@ -122,6 +122,12 @@
   {
     "url": "https://kpi.ua/taxonomy/term/2656/feed",
     "title": "Підписка на Олімпіади для школярів",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/web_mobilnist",
+    "title": "🕔 Дайджест актуальних подій та конкурсів від Відділу академічної мобільності",
     "source": "kpi",
     "status": "pending_review"
   },
@@ -660,8 +666,8 @@
     "status": "pending_review"
   },
   {
-    "url": "https://kyivobl-man.in.ua/butanski-drakony-vyboroly-bronzu-xxxii-vseukrayinskogo-uchnivskogo-turniru-z-himiyi-2/",
-    "title": "«Бутанські дракони» вибороли бронзу XXXII Всеукраїнського учнівського турніру з хімії!",
+    "url": "https://kyivobl-man.in.ua/natsionalna-yednist-ochyma-molodi-konkurs-tvorchyh-robit-do-dnya-sobornosti-ukrayiny/",
+    "title": "Національна єдність очима молоді: конкурс творчих робіт до Дня Соборності України",
     "source": "man-kyiv-oblast",
     "status": "pending_review"
   },
@@ -846,12 +852,6 @@
     "status": "pending_review"
   },
   {
-    "url": "https://matholymp.com.ua/kiyivskii-cikl/drugii-tur-xiv-kiyivskoyi-miskoyi-olimpiadi-dlya-ucniv-4-7-klasiv-utocnennya-lokacii-m0k052",
-    "title": "Другий тур ХІV Київської міської олімпіади для учнів 4–7 класів, уточнення локацій Київський цикл",
-    "source": "kyiv-math",
-    "status": "pending_review"
-  },
-  {
     "url": "https://olimp.free-lib.com/news_main/vi-simejna-olimpiada-ripka/",
     "title": "VI сімейна олімпіада “Ріпка”",
     "source": "math-workshop",
@@ -972,8 +972,20 @@
     "status": "pending_review"
   },
   {
+    "url": "https://www.syntaxhacks.org",
+    "title": "Syntax Hacks 2026 Dec 14–Jan 17",
+    "source": "hack-club-calendar",
+    "status": "pending_review"
+  },
+  {
     "url": "https://www.cosmohacks.com",
     "title": "Cosmo Hacks December 18–21",
+    "source": "hack-club-calendar",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://www.nextgenstem.xyz",
+    "title": "NextGen STEM Hackathon Dec 26–Jan 2",
     "source": "hack-club-calendar",
     "status": "pending_review"
   },
