@@ -24,12 +24,6 @@
     "status": "pending_review"
   },
   {
-    "url": "https://man.gov.ua/about/news/vid-inzhenernoyi-ideyi-do-polsotu-vidbuvsya-vseukrayinsskij-inzhenerno-tehnologichnij-hakaton-engineering-hackfest-2026",
-    "title": "25.11.2026 Від інженерної ідеї до польоту: відбувся Всеукраїнський інженерно-технологічний хакатон Engineering HackFest — 2026",
-    "source": "man",
-    "status": "pending_review"
-  },
-  {
     "url": "https://nenc.gov.ua/wp-content/uploads/2026/09/2026-09-289.pdf",
     "title": "Проведення Всеукраїнської інтернет-олімпіади «Крок до знань» у 2026/2027 навчальному році",
     "source": "nenc",
@@ -744,12 +738,6 @@
     "status": "pending_review"
   },
   {
-    "url": "https://vippo.org.ua/view_news.php?id=4538",
-    "title": "Про реєстрацію учасників ІІІ (обласного) етапу ХХVІІ Міжнародного конкурсу з української мови імені Петра Яцика",
-    "source": "volyn-olympics",
-    "status": "pending_review"
-  },
-  {
     "url": "https://vippo.org.ua/files/olimpiada/-2025-176029079210647-1765822530140495.pdf",
     "title": "Наказ №194-од від 09 жовтня 2025 року Про проведення обласної математичної олімпіади імені академіка Михайла Кравчука у 2025 році",
     "source": "volyn-olympics",
@@ -842,12 +830,6 @@
   {
     "url": "https://matholymp.com.ua/kiyivskii-cikl/naperedodni-drugogo-turu-xv-kiyivskoyi-miskoyi-olimpiadi-dlya-ucniv-4-7-klasiv-mq5y8m",
     "title": "Напередодні другого туру ХV Київської міської олімпіади для учнів 4–7 класів Київський цикл",
-    "source": "kyiv-math",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://matholymp.com.ua/kiyivskii-cikl/drugii-tur-xv-kiyivskoyi-miskoyi-olimpiadi-dlya-ucniv-4-6-klasiv-lokaciyi-ucasnikiv-28k0dm",
-    "title": "Другий тур ХV Київської міської олімпіади для учнів 4–6 класів, локації учасників Київський цикл",
     "source": "kyiv-math",
     "status": "pending_review"
   },

@@ -8,7 +8,7 @@
       "category": "olympiad",
       "description": "Всеукраїнська дистанційна олімпіада з природничих дисциплін для учнів 3–11 класів.",
       "url": "https://nenc.gov.ua/?page_id=52674",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "tags": [
         "Біологія",
@@ -52,7 +52,7 @@
       "category": "science",
       "description": "Розробіть концепцію постійного поселення на орбіті й представте її на міжнародному конкурсі.",
       "url": "https://isdc.nss.org/nss-space-settlement-contest/",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "tags": [
         "Інженерія",
@@ -89,7 +89,7 @@
       "category": "tech",
       "description": "Відкритий курс з комп’ютерних наук і програмування в українському перекладі.",
       "url": "https://prometheus.org.ua/prometheus-free/osnovy-programuvannya-cs50-2019/",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "tags": [
         "Програмування",
@@ -116,7 +116,7 @@
       "category": "science",
       "description": "Дослідіть екологічну проблему за допомогою супутникових знімків і захистіть свій проєкт.",
       "url": "https://man.gov.ua/contests/vseukrayinsskij-konkurs-ekopoglyad",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "tags": [
         "Екологія",
@@ -180,7 +180,7 @@
       "category": "program",
       "description": "Безкоштовні інтерактивні завдання, з якими можна дослідити принципи роботи ШІ та створити перший проєкт.",
       "url": "https://code.org/en-US/hour-of-ai",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "tags": [
         "Штучний інтелект",
@@ -207,7 +207,7 @@
       "category": "tech",
       "description": "Курс з основ штучного інтелекту, машинного навчання й роботи з мовними моделями в українському перекладі.",
       "url": "https://prometheus.org.ua/prometheus-free/cs50-introduction-to-ai-with-python/",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "tags": [
         "Штучний інтелект",
@@ -236,7 +236,7 @@
       "category": "tech",
       "description": "Учнівське змагання зі штучного інтелекту. Реєстрацію на перший етап сезону 2027 завершено.",
       "url": "https://ai.uoi.ua/",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "tags": [
         "Штучний інтелект",
@@ -258,7 +258,7 @@
       "category": "olympiad",
       "description": "Завдання на алгоритмічне мислення та інформатику. Заявку на український конкурс подає школа.",
       "url": "https://bober.in.ua/bober-2026/",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "tags": [
         "Інформатика",
@@ -567,7 +567,7 @@
       "title": "Основи програмування на Python",
       "description": "Початковий курс з алгоритмів і Python, зокрема для школярів.",
       "url": "https://prometheus.org.ua/prometheus-free/programming-basics/",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "course",
       "category": "tech",
@@ -587,7 +587,7 @@
       "title": "Програмування для всіх: основи Python",
       "description": "Україномовна версія вступного курсу Університету Мічигану.",
       "url": "https://prometheus.org.ua/prometheus-free/python-fundamentals-for-everyone/",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "course",
       "category": "tech",
@@ -607,7 +607,7 @@
       "title": "Англійська для початківців (A1–A2)",
       "description": "Базова англійська з вправами на лексику й повсякденне спілкування.",
       "url": "https://prometheus.org.ua/prometheus-free/english-for-beginners/",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "course",
       "category": "program",
@@ -627,7 +627,7 @@
       "title": "Математика: підготовка до ЗНО",
       "description": "Повторення шкільної математики за програмою ЗНО. Звіряй актуальні вимоги НМТ окремо.",
       "url": "https://prometheus.org.ua/prometheus-free/math-zno-prep/",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "course",
       "category": "program",
@@ -648,7 +648,7 @@
       "title": "Українська мова та література: підготовка до ЗНО",
       "description": "Лекції й завдання для повторення шкільної мови та літератури.",
       "url": "https://prometheus.org.ua/prometheus-free/ukrainian-language-literature-zno/",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "course",
       "category": "program",
@@ -669,7 +669,7 @@
       "title": "Історія України: підготовка до ЗНО",
       "description": "Огляд історії України з матеріалами для повторення.",
       "url": "https://prometheus.org.ua/prometheus-free/history-ukraine-zno/",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "course",
       "category": "program",
@@ -690,7 +690,7 @@
       "title": "Наука повсякденного мислення",
       "description": "Курс про те, як оцінювати докази й перевіряти власні судження.",
       "url": "https://prometheus.org.ua/prometheus-free/critical-thinking-science/",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "course",
       "category": "program",
@@ -710,7 +710,7 @@
       "title": "Навчаймось вчитись",
       "description": "Прийоми, які допомагають опановувати складні предмети.",
       "url": "https://prometheus.org.ua/prometheus-free/how-to-learn/",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "course",
       "category": "program",
@@ -731,7 +731,7 @@
       "title": "Просто про гроші",
       "description": "Вступ до фінансової грамотності й розуміння грошей.",
       "url": "https://prometheus.org.ua/prometheus-free/prostogroshi-financecourse/",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "course",
       "category": "program",
@@ -751,7 +751,7 @@
       "title": "Особистий та сімейний бюджет",
       "description": "Основи планування доходів, витрат і заощаджень.",
       "url": "https://prometheus.org.ua/prometheus-free/personal-and-family-budget/",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "course",
       "category": "program",
@@ -771,7 +771,7 @@
       "title": "CS50: основи програмування для бізнесу",
       "description": "Вступ до комп’ютерних наук українською для слухачів без технічної підготовки.",
       "url": "https://prometheus.org.ua/prometheus-free/cs50-programming-for-business/",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "course",
       "category": "tech",
@@ -791,7 +791,7 @@
       "title": "Штучний інтелект для школярів",
       "description": "Освітній серіал про ШІ для школярів.",
       "url": "https://osvita.diia.gov.ua/courses/artificial-intelligence-for-schoolchildren",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "course",
       "category": "tech",
@@ -811,7 +811,7 @@
       "title": "Нові цифрові професії",
       "description": "Знайомство з професіями, які з’явилися завдяки цифровим технологіям.",
       "url": "https://osvita.diia.gov.ua/courses/digital-professions",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "course",
       "category": "tech",
@@ -831,7 +831,7 @@
       "title": "Штучний інтелект",
       "description": "Освітній серіал про застосування штучного інтелекту.",
       "url": "https://osvita.diia.gov.ua/courses/artificial-intelligence-2",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "course",
       "category": "tech",
@@ -851,7 +851,7 @@
       "title": "Кібергігієна для молоді",
       "description": "Як захищати свої дані та облікові записи онлайн.",
       "url": "https://osvita.diia.gov.ua/courses/cyber-hygiene-for-youth",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "course",
       "category": "tech",
@@ -871,7 +871,7 @@
       "title": "Майбутні лідери ШІ",
       "description": "Навчальний серіал, присвячений штучному інтелекту.",
       "url": "https://osvita.diia.gov.ua/courses/future-ai-leaders",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "course",
       "category": "tech",
@@ -891,7 +891,7 @@
       "title": "Відкрий для себе кар’єрні шляхи в ІТ",
       "description": "Огляд напрямів роботи в галузі IT.",
       "url": "https://osvita.diia.gov.ua/courses/discover-career-paths-in-it",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "course",
       "category": "tech",
@@ -911,7 +911,7 @@
       "title": "Цифрові навички та онлайн-безпека",
       "description": "Відеоуроки про захист даних і розпізнавання фейків.",
       "url": "https://osvita.diia.gov.ua/courses/digital-skills-and-online-safety",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "course",
       "category": "tech",
@@ -931,7 +931,7 @@
       "title": "Дружні цифрові фінанси",
       "description": "Освітній серіал про користування цифровими фінансовими послугами.",
       "url": "https://osvita.diia.gov.ua/courses/digital-finance",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "course",
       "category": "program",
@@ -951,7 +951,7 @@
       "title": "Права дитини: як ними користуватися",
       "description": "Приклади й пояснення прав дітей та підлітків.",
       "url": "https://osvita.diia.gov.ua/courses/childrens-rights-how-to-use-them",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "course",
       "category": "program",
@@ -971,7 +971,7 @@
       "title": "CS50: програмування на Python",
       "description": "Десять тем з Python, лекції й практичні завдання англійською.",
       "url": "https://cs50.harvard.edu/python/",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "course",
       "category": "tech",
@@ -1035,7 +1035,7 @@
       "title": "Програмування на JavaScript і веб",
       "description": "Інтерактивні уроки Khan Academy з програмування та вебу.",
       "url": "https://www.khanacademy.org/computing/computer-programming/computer-programming",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "course",
       "category": "tech",
@@ -1077,7 +1077,7 @@
       "title": "Олімпіада КНУ з математики",
       "description": "Олімпіада для школярів і абітурієнтів факультету комп’ютерних наук та кібернетики.",
       "url": "https://csc.knu.ua/media/filer_public/c7/e5/c7e5a8f0-87e2-4b05-a8ab-e9485698dcfd/plan_fknk_2026_2027_final.pdf",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "olympiad",
       "category": "olympiad",
@@ -1098,7 +1098,7 @@
       "title": "Олімпіада КНУ з інформаційних технологій",
       "description": "Олімпіада для школярів і абітурієнтів факультету комп’ютерних наук та кібернетики.",
       "url": "https://csc.knu.ua/media/filer_public/c7/e5/c7e5a8f0-87e2-4b05-a8ab-e9485698dcfd/plan_fknk_2026_2027_final.pdf",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "olympiad",
       "category": "olympiad",
@@ -1119,7 +1119,7 @@
       "title": "Олімпіада КНУ з програмування",
       "description": "Олімпіада для школярів і абітурієнтів факультету комп’ютерних наук та кібернетики.",
       "url": "https://csc.knu.ua/media/filer_public/c7/e5/c7e5a8f0-87e2-4b05-a8ab-e9485698dcfd/plan_fknk_2026_2027_final.pdf",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "olympiad",
       "category": "olympiad",
@@ -1140,7 +1140,7 @@
       "title": "Інтернет-олімпіада з англійської мови",
       "description": "Олімпіада Острозької академії з трьома етапами онлайн-тестування.",
       "url": "https://olimp.oa.edu.ua/?lang=uk",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "kind": "olympiad",
       "category": "olympiad",
@@ -1331,7 +1331,7 @@
       "kind": "olympiad",
       "category": "olympiad",
       "scope": "national",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "opens": "2026-11-12",
       "deadline": "2027-02-10",
@@ -2101,7 +2101,7 @@
       "description": "Олімпіада з алгоритмів і програмування. Учасники розв’язують задачі через онлайн-систему CEMC під наглядом школи.",
       "url": "https://cemc.uwaterloo.ca/contests/ccc",
       "source": "waterloo",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "scope": "global",
       "category": "olympiad",
@@ -2136,7 +2136,7 @@
       "description": "Математичні тести з логіки та розв’язування задач. Школа вибирає один із двох днів проведення.",
       "url": "https://cemc.uwaterloo.ca/contests/pcf",
       "source": "waterloo",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "scope": "global",
       "category": "olympiad",
@@ -2171,7 +2171,7 @@
       "description": "Паперове математичне змагання з короткими відповідями та задачами на повне розв’язання.",
       "url": "https://cemc.uwaterloo.ca/contests/euclid",
       "source": "waterloo",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "scope": "global",
       "category": "olympiad",
@@ -2201,7 +2201,7 @@
       "description": "Три рівні математичного змагання із завданнями на повне розв’язання.",
       "url": "https://cemc.uwaterloo.ca/contests/fgh",
       "source": "waterloo",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "scope": "global",
       "category": "olympiad",
@@ -2235,7 +2235,7 @@
       "description": "Командне змагання, яке українська школа може провести в себе. У програмі є індивідуальні, командні й естафетні завдання.",
       "url": "https://cemc.uwaterloo.ca/contests/ctmc",
       "source": "waterloo",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "scope": "global",
       "category": "olympiad",
@@ -2269,7 +2269,7 @@
       "description": "Математичне змагання з 25 тестовими задачами. Школа обирає день у межах опублікованого періоду.",
       "url": "https://cemc.uwaterloo.ca/contests/gauss",
       "source": "waterloo",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "scope": "global",
       "category": "olympiad",
@@ -2298,7 +2298,7 @@
       "end": "2027-05-21"
     },
     {
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "scope": "national",
       "category": "program",
@@ -2324,7 +2324,7 @@
       "video": "https://www.youtube.com/watch?v=lQfGSwcc0bQ"
     },
     {
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "scope": "national",
       "category": "program",
@@ -2346,7 +2346,7 @@
       "cost": "free"
     },
     {
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "scope": "national",
       "kind": "olympiad",
@@ -2677,7 +2677,7 @@
       "scope": "global",
       "cost": "free",
       "format": "online",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-03",
       "language": "Англійська",
       "kind": "olympiad",
@@ -2732,7 +2732,7 @@
       "scope": "global",
       "cost": "free",
       "format": "online",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-03",
       "language": "Англійська",
       "kind": "course",
@@ -2967,7 +2967,7 @@
       "scope": "national",
       "cost": "free",
       "format": "online",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-03",
       "language": "Українська",
       "kind": "course",
@@ -2980,7 +2980,7 @@
       "organizer": "На Урок",
       "url": "https://naurok.com.ua/olimpiada",
       "source": "naurok",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "Я досліджую світ — олімпіада «На Урок»",
@@ -3012,7 +3012,7 @@
       "organizer": "На Урок",
       "url": "https://naurok.com.ua/olimpiada",
       "source": "naurok",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "Предмети початкової школи — олімпіада «На Урок»",
@@ -3044,7 +3044,7 @@
       "organizer": "На Урок",
       "url": "https://naurok.com.ua/olimpiada",
       "source": "naurok",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "Мистецтво — олімпіада «На Урок»",
@@ -3078,7 +3078,7 @@
       "organizer": "На Урок",
       "url": "https://naurok.com.ua/olimpiada",
       "source": "naurok",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "Основи здоров’я — олімпіада «На Урок»",
@@ -3110,7 +3110,7 @@
       "organizer": "На Урок",
       "url": "https://naurok.com.ua/olimpiada",
       "source": "naurok",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "Технології — олімпіада «На Урок»",
@@ -3142,7 +3142,7 @@
       "organizer": "На Урок",
       "url": "https://naurok.com.ua/olimpiada",
       "source": "naurok",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "Здоров'я, безпека та добробут — олімпіада «На Урок»",
@@ -3174,7 +3174,7 @@
       "organizer": "На Урок",
       "url": "https://naurok.com.ua/olimpiada",
       "source": "naurok",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "Пізнаємо природу — олімпіада «На Урок»",
@@ -3206,7 +3206,7 @@
       "organizer": "На Урок",
       "url": "https://naurok.com.ua/olimpiada",
       "source": "naurok",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "Захист України — олімпіада «На Урок»",
@@ -3238,7 +3238,7 @@
       "organizer": "На Урок",
       "url": "https://naurok.com.ua/olimpiada",
       "source": "naurok",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "Математика — олімпіада «На Урок»",
@@ -3272,7 +3272,7 @@
       "organizer": "На Урок",
       "url": "https://naurok.com.ua/olimpiada",
       "source": "naurok",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "Українська мова та література — олімпіада «На Урок»",
@@ -3307,7 +3307,7 @@
       "organizer": "На Урок",
       "url": "https://naurok.com.ua/olimpiada",
       "source": "naurok",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "Англійська мова — олімпіада «На Урок»",
@@ -3341,7 +3341,7 @@
       "organizer": "На Урок",
       "url": "https://naurok.com.ua/olimpiada",
       "source": "naurok",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "Інформатика — олімпіада «На Урок»",
@@ -3375,7 +3375,7 @@
       "organizer": "На Урок",
       "url": "https://naurok.com.ua/olimpiada",
       "source": "naurok",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "Біологія — олімпіада «На Урок»",
@@ -3409,7 +3409,7 @@
       "organizer": "На Урок",
       "url": "https://naurok.com.ua/olimpiada",
       "source": "naurok",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "Фізика — олімпіада «На Урок»",
@@ -3443,7 +3443,7 @@
       "organizer": "На Урок",
       "url": "https://naurok.com.ua/olimpiada",
       "source": "naurok",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "Хімія — олімпіада «На Урок»",
@@ -3477,7 +3477,7 @@
       "organizer": "На Урок",
       "url": "https://naurok.com.ua/olimpiada",
       "source": "naurok",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "Історія — олімпіада «На Урок»",
@@ -3511,7 +3511,7 @@
       "organizer": "На Урок",
       "url": "https://naurok.com.ua/olimpiada",
       "source": "naurok",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "Географія — олімпіада «На Урок»",
@@ -3545,7 +3545,7 @@
       "organizer": "На Урок",
       "url": "https://naurok.com.ua/olimpiada",
       "source": "naurok",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "Зарубіжна література — олімпіада «На Урок»",
@@ -3579,7 +3579,7 @@
       "organizer": "На Урок",
       "url": "https://naurok.com.ua/olimpiada",
       "source": "naurok",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "Німецька мова — олімпіада «На Урок»",
@@ -3613,7 +3613,7 @@
       "organizer": "На Урок",
       "url": "https://naurok.com.ua/olimpiada",
       "source": "naurok",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "Громадянська освіта — олімпіада «На Урок»",
@@ -3647,7 +3647,7 @@
       "organizer": "На Урок",
       "url": "https://naurok.com.ua/olimpiada",
       "source": "naurok",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "Правознавство — олімпіада «На Урок»",
@@ -3681,7 +3681,7 @@
       "organizer": "На Урок",
       "url": "https://naurok.com.ua/olimpiada",
       "source": "naurok",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "Астрономія — олімпіада «На Урок»",
@@ -3715,7 +3715,7 @@
       "organizer": "Harvard CS50",
       "url": "https://cs50.harvard.edu/scratch/",
       "source": "harvard",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "CS50 Scratch",
@@ -3737,7 +3737,7 @@
       "organizer": "Harvard CS50",
       "url": "https://cs50.harvard.edu/x/",
       "source": "harvard",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "CS50x",
@@ -3759,7 +3759,7 @@
       "organizer": "Harvard CS50",
       "url": "https://cs50.harvard.edu/ai/",
       "source": "harvard",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "CS50 AI",
@@ -3781,7 +3781,7 @@
       "organizer": "Harvard CS50",
       "url": "https://cs50.harvard.edu/cybersecurity/",
       "source": "harvard",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "CS50 Cybersecurity",
@@ -3803,7 +3803,7 @@
       "organizer": "Harvard CS50",
       "url": "https://cs50.harvard.edu/r/",
       "source": "harvard",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "CS50 R",
@@ -3825,7 +3825,7 @@
       "organizer": "Harvard CS50",
       "url": "https://cs50.harvard.edu/sql/",
       "source": "harvard",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "CS50 SQL",
@@ -3847,7 +3847,7 @@
       "organizer": "Harvard CS50",
       "url": "https://cs50.harvard.edu/web/",
       "source": "harvard",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "CS50 Web",
@@ -3869,7 +3869,7 @@
       "organizer": "Harvard CS50",
       "url": "https://cs50.harvard.edu/technology/",
       "source": "harvard",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "CS50 Technology",
@@ -7719,7 +7719,7 @@
       "organizer": "AtCoder",
       "url": "https://atcoder.jp/contests/abc488",
       "source": "atcoder",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "AtCoder Beginner Contest 488",
@@ -7750,7 +7750,7 @@
       "organizer": "AtCoder",
       "url": "https://atcoder.jp/contests/abc489",
       "source": "atcoder",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "AtCoder Beginner Contest 489",
@@ -7781,7 +7781,7 @@
       "organizer": "AtCoder",
       "url": "https://atcoder.jp/contests/abc490",
       "source": "atcoder",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "AtCoder Beginner Contest 490",
@@ -7812,7 +7812,7 @@
       "organizer": "AtCoder",
       "url": "https://atcoder.jp/contests/abc491",
       "source": "atcoder",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-02",
       "discovered": true,
       "title": "AtCoder Beginner Contest 491",
@@ -7843,7 +7843,7 @@
       "organizer": "Hack Club",
       "url": "https://tickets.hackclub.com/",
       "source": "hack-club",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-03",
       "discovered": true,
       "title": "Tickets · Hack Club",
@@ -7871,7 +7871,7 @@
       "organizer": "Hack Club",
       "url": "https://haggle.hackclub.com",
       "source": "hack-club",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-03",
       "discovered": true,
       "title": "Haggle  · Hack Club",
@@ -7927,7 +7927,7 @@
       "organizer": "Hack Club",
       "url": "https://bashed.hackclub.com",
       "source": "hack-club",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-03",
       "discovered": true,
       "title": "Bashed · Hack Club",
@@ -7955,7 +7955,7 @@
       "organizer": "Hack Club",
       "url": "https://hacklet.hackclub.com",
       "source": "hack-club",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-03",
       "discovered": true,
       "title": "Hacklet · Hack Club",
@@ -7983,7 +7983,7 @@
       "organizer": "Hack Club",
       "url": "https://torque.hackclub.com",
       "source": "hack-club",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-03",
       "discovered": true,
       "title": "Torque · Hack Club",
@@ -8011,7 +8011,7 @@
       "organizer": "Hack Club",
       "url": "https://dayoneof.hackclub.com",
       "source": "hack-club",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-03",
       "discovered": true,
       "title": "Dayoneof · Hack Club",
@@ -8039,7 +8039,7 @@
       "organizer": "Hack Club",
       "url": "https://mipmap.hackclub.com",
       "source": "hack-club",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-03",
       "discovered": true,
       "title": "Mipmap · Hack Club",
@@ -8067,7 +8067,7 @@
       "organizer": "Hack Club",
       "url": "https://halflife.hackclub.com",
       "source": "hack-club",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-03",
       "discovered": true,
       "title": "Half Life · Hack Club",
@@ -8095,7 +8095,7 @@
       "organizer": "Hack Club",
       "url": "https://fabricate.hackclub.com/?utm_source=programs_page",
       "source": "hack-club",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-03",
       "discovered": true,
       "title": "Fabricate · Hack Club",
@@ -8123,7 +8123,7 @@
       "organizer": "Hack Club",
       "url": "https://storyboard.hackclub.com",
       "source": "hack-club",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-03",
       "discovered": true,
       "title": "Storyboard V3 · Hack Club",
@@ -8151,7 +8151,7 @@
       "organizer": "Hack Club",
       "url": "https://terra.hackclub.com",
       "source": "hack-club",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-03",
       "discovered": true,
       "title": "Terra · Hack Club",
@@ -8179,7 +8179,7 @@
       "organizer": "Hack Club",
       "url": "https://flavorless.hackclub.com",
       "source": "hack-club",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-03",
       "discovered": true,
       "title": "flavorless · Hack Club",
@@ -8207,7 +8207,7 @@
       "organizer": "Hack Club",
       "url": "https://hackcraft.hackclub.com",
       "source": "hack-club",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-03",
       "discovered": true,
       "title": "Hackcraft Mod Edition · Hack Club",
@@ -8235,7 +8235,7 @@
       "organizer": "iLearn · Освіторія",
       "url": "https://ilearn.org.ua/webinars/view/2",
       "source": "ilearn",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-03",
       "discovered": true,
       "title": "Математика · вебінар iLearn",
@@ -8259,7 +8259,7 @@
       "organizer": "iLearn · Освіторія",
       "url": "https://ilearn.org.ua/webinars/view/10",
       "source": "ilearn",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-03",
       "discovered": true,
       "title": "Біологія · вебінар iLearn",
@@ -8283,7 +8283,7 @@
       "organizer": "iLearn · Освіторія",
       "url": "https://ilearn.org.ua/webinars/view/9",
       "source": "ilearn",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-03",
       "discovered": true,
       "title": "Хімія · вебінар iLearn",
@@ -8307,7 +8307,7 @@
       "organizer": "iLearn · Освіторія",
       "url": "https://ilearn.org.ua/webinars/view/1",
       "source": "ilearn",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "added": "2026-12-03",
       "discovered": true,
       "title": "Історія України · вебінар iLearn",
@@ -8373,6 +8373,54 @@
       "state": "ongoing",
       "start": "2026-12-04",
       "end": "2026-12-04"
+    },
+    {
+      "id": "ilearn-c09333df742e",
+      "organizer": "iLearn · Освіторія",
+      "url": "https://ilearn.org.ua/webinars/view/3",
+      "source": "ilearn",
+      "checked": "2026-12-05",
+      "added": "2026-12-05",
+      "discovered": true,
+      "title": "Українська мова · вебінар iLearn",
+      "description": "Підготовка до НМТ наживо. Початок о 18:30 за розкладом iLearn.",
+      "kind": "course",
+      "activity": "webinar",
+      "category": "program",
+      "tags": [
+        "Українська мова"
+      ],
+      "scope": "national",
+      "language": "Українська",
+      "format": "online",
+      "cost": "free",
+      "state": "ongoing",
+      "start": "2026-12-09",
+      "end": "2026-12-09"
+    },
+    {
+      "id": "ilearn-1bd6f0f95a32",
+      "organizer": "iLearn · Освіторія",
+      "url": "https://ilearn.org.ua/webinars/view/12",
+      "source": "ilearn",
+      "checked": "2026-12-05",
+      "added": "2026-12-05",
+      "discovered": true,
+      "title": "Географія · вебінар iLearn",
+      "description": "Підготовка до НМТ наживо. Початок о 17:15 за розкладом iLearn.",
+      "kind": "course",
+      "activity": "webinar",
+      "category": "program",
+      "tags": [
+        "Географія"
+      ],
+      "scope": "national",
+      "language": "Українська",
+      "format": "online",
+      "cost": "free",
+      "state": "ongoing",
+      "start": "2026-12-11",
+      "end": "2026-12-11"
     }
   ],
   "sources": [
@@ -8391,8 +8439,8 @@
         "https://man.gov.ua/about/news"
       ],
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 6
     },
     {
@@ -8408,8 +8456,8 @@
         "https://nenc.gov.ua/"
       ],
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 7
     },
     {
@@ -8421,8 +8469,8 @@
       "adapter": "nss",
       "reviewed": "2026-12-02",
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 1
     },
     {
@@ -8435,8 +8483,8 @@
       "reviewed": "2026-12-02",
       "check_courses": true,
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 14
     },
     {
@@ -8449,7 +8497,7 @@
       "reviewed": "2026-12-02",
       "state": "error",
       "updated": "2026-12-02",
-      "attempt": "2026-12-04",
+      "attempt": "2026-12-05",
       "count": 4
     },
     {
@@ -8461,8 +8509,8 @@
       "adapter": "code",
       "reviewed": "2026-12-02",
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 1
     },
     {
@@ -8474,8 +8522,8 @@
       "adapter": "uoi",
       "reviewed": "2026-12-02",
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 1
     },
     {
@@ -8491,8 +8539,8 @@
         "https://bober.in.ua/"
       ],
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 1
     },
     {
@@ -8549,7 +8597,7 @@
       "reviewed": "2026-12-02",
       "monitor": true,
       "state": "review",
-      "attempt": "2026-12-04",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -8586,8 +8634,8 @@
       ],
       "check_courses": true,
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 1
     },
     {
@@ -8599,7 +8647,7 @@
       "reviewed": "2026-12-02",
       "discovery": "olympiad",
       "state": "error",
-      "attempt": "2026-12-04",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -8616,8 +8664,8 @@
         "https://csc.knu.ua/uk/"
       ],
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 3
     },
     {
@@ -8629,8 +8677,8 @@
       "reviewed": "2026-12-02",
       "discovery": "naurok",
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 23
     },
     {
@@ -8644,7 +8692,7 @@
       "featured": "https://vseosvita.ua/olympiad/s61",
       "state": "error",
       "updated": "2026-12-02",
-      "attempt": "2026-12-04",
+      "attempt": "2026-12-05",
       "count": 17
     },
     {
@@ -8746,8 +8794,8 @@
       "reviewed": "2026-12-02",
       "check_courses": true,
       "state": "partial",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 2
     },
     {
@@ -8779,8 +8827,8 @@
       "check_courses": true,
       "freeCoursePolicy": "https://carpathia.gov.ua/ua/news/news-758",
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 9
     },
     {
@@ -8793,8 +8841,8 @@
       "discovery": "harvard",
       "check_courses": true,
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 9
     },
     {
@@ -8807,8 +8855,8 @@
       "discovery": "olympiad",
       "monitor": true,
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 2
     },
     {
@@ -8821,8 +8869,8 @@
       "discovery": "olympiad",
       "monitor": true,
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 1
     },
     {
@@ -8834,8 +8882,8 @@
       "reviewed": "2026-12-02",
       "discovery": "olympiad",
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -8847,7 +8895,7 @@
       "reviewed": "2026-12-02",
       "check_courses": true,
       "state": "review",
-      "attempt": "2026-12-04",
+      "attempt": "2026-12-05",
       "count": 2
     },
     {
@@ -8859,8 +8907,8 @@
       "reviewed": "2026-12-02",
       "check_courses": true,
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 1
     },
     {
@@ -8872,8 +8920,8 @@
       "reviewed": "2026-12-02",
       "discovery": "olympiad",
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 1
     },
     {
@@ -8890,8 +8938,8 @@
         "https://uoi.ua/calendar"
       ],
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 1
     },
     {
@@ -8905,8 +8953,8 @@
       "scope": "regional",
       "monitor": true,
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -8920,8 +8968,8 @@
       "reviewed": "2026-12-02",
       "monitor": true,
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 1
     },
     {
@@ -8934,8 +8982,8 @@
       "reviewed": "2026-12-02",
       "monitor": true,
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 1
     },
     {
@@ -8948,8 +8996,8 @@
       "reviewed": "2026-12-02",
       "monitor": true,
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -8961,9 +9009,9 @@
       "reviewed": "2026-12-02",
       "discovery": "school",
       "freeCoursePolicy": "https://mon.gov.ua/osvita-2/tsifrova-transformatsiya-osviti-i-nauki/vseukrainska-shkola-onlayn-2",
-      "state": "ok",
+      "state": "review",
       "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "attempt": "2026-12-05",
       "count": 124
     },
     {
@@ -8975,8 +9023,8 @@
       "reviewed": "2026-12-02",
       "discovery": "atcoder",
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 5
     },
     {
@@ -9052,8 +9100,8 @@
       "monitor": true,
       "scope": "global",
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 1
     },
     {
@@ -9066,8 +9114,8 @@
       "monitor": true,
       "scope": "global",
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 1
     },
     {
@@ -9080,8 +9128,8 @@
       "monitor": true,
       "scope": "global",
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 1
     },
     {
@@ -9097,8 +9145,8 @@
         "Київська"
       ],
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9114,8 +9162,8 @@
         "Рівненська"
       ],
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9131,8 +9179,8 @@
         "Полтавська"
       ],
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9148,8 +9196,8 @@
         "Волинська"
       ],
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9165,8 +9213,8 @@
         "Харківська"
       ],
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9182,8 +9230,8 @@
         "Чернігівська"
       ],
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9202,8 +9250,8 @@
         "https://osvita-omr.gov.ua/diialnist/napriamky-roboty/olimpiady-ta-konkursy/"
       ],
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9219,8 +9267,8 @@
         "Хмельницька"
       ],
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9236,8 +9284,8 @@
         "Черкаська"
       ],
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9253,8 +9301,8 @@
         "м. Київ"
       ],
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9266,8 +9314,8 @@
       "kind": "Освітнє джерело",
       "monitor": true,
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9279,8 +9327,8 @@
       "kind": "Університет",
       "monitor": true,
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9292,8 +9340,8 @@
       "kind": "Університет",
       "monitor": true,
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9305,8 +9353,8 @@
       "kind": "Національна",
       "monitor": true,
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9318,8 +9366,8 @@
       "kind": "Національна",
       "monitor": true,
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9332,8 +9380,8 @@
       "monitor": true,
       "scope": "global",
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9346,8 +9394,8 @@
       "monitor": true,
       "scope": "global",
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9360,8 +9408,8 @@
       "monitor": true,
       "scope": "global",
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9374,8 +9422,8 @@
       "monitor": true,
       "scope": "global",
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 1
     },
     {
@@ -9388,8 +9436,8 @@
       "monitor": true,
       "scope": "global",
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9401,7 +9449,7 @@
       "youtube": "UCqSeppXKUO6x8FSCWiMD1zA",
       "description": "Офіційний канал. Перевіряється через публічну ленту або YouTube Data API.",
       "state": "disabled",
-      "attempt": "2026-12-04",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9413,7 +9461,7 @@
       "youtube": "UCp_ZjjvKE_lScv09caE6z3A",
       "description": "Офіційний канал. Перевіряється через публічну ленту або YouTube Data API.",
       "state": "disabled",
-      "attempt": "2026-12-04",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9425,7 +9473,7 @@
       "youtube": "UCv_nvsITutJMu4F3V7WJZng",
       "description": "Офіційний канал. Перевіряється через публічну ленту або YouTube Data API.",
       "state": "disabled",
-      "attempt": "2026-12-04",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9436,7 +9484,7 @@
       "youtubeSearch": true,
       "description": "Пошук оголошень із посиланнями на перевірені сайти. Потребує ключа API.",
       "state": "disabled",
-      "attempt": "2026-12-04",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9449,8 +9497,8 @@
       "adapter": "waterloo",
       "scope": "global",
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 6
     },
     {
@@ -9463,8 +9511,8 @@
       "monitor": true,
       "reviewed": "2026-12-02",
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 1
     },
     {
@@ -9480,8 +9528,8 @@
       ],
       "reviewed": "2026-12-02",
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9497,8 +9545,8 @@
       ],
       "reviewed": "2026-12-02",
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9511,8 +9559,8 @@
       "scope": "global",
       "discovery": "hackclub",
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 14
     },
     {
@@ -9535,8 +9583,8 @@
       "scope": "global",
       "monitor": true,
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 2
     },
     {
@@ -9549,8 +9597,8 @@
       "scope": "global",
       "monitor": true,
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 1
     },
     {
@@ -9564,8 +9612,8 @@
       "adapter": "special_maths",
       "monitor": true,
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 1
     },
     {
@@ -9578,8 +9626,8 @@
       "scope": "global",
       "monitor": true,
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 1
     },
     {
@@ -9592,8 +9640,8 @@
       "scope": "global",
       "check_courses": true,
       "state": "partial",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 4
     },
     {
@@ -9606,8 +9654,8 @@
       "scope": "global",
       "monitor": true,
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9620,7 +9668,7 @@
       "scope": "global",
       "check_courses": true,
       "state": "error",
-      "attempt": "2026-12-04",
+      "attempt": "2026-12-05",
       "count": 2
     },
     {
@@ -9633,8 +9681,8 @@
       "scope": "global",
       "monitor": true,
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 1
     },
     {
@@ -9647,8 +9695,8 @@
       "scope": "global",
       "discovery": "hackclub-calendar",
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
       "count": 0
     },
     {
@@ -9661,11 +9709,11 @@
       "scope": "global",
       "discovery": "ilearn",
       "state": "ok",
-      "updated": "2026-12-04",
-      "attempt": "2026-12-04",
-      "count": 7
+      "updated": "2026-12-05",
+      "attempt": "2026-12-05",
+      "count": 9
     }
   ],
-  "refreshed": "2026-12-04",
-  "updatedAt": "2026-12-04T14:06:03+00:00"
+  "refreshed": "2026-12-05",
+  "updatedAt": "2026-12-05T14:40:18+00:00"
 }
