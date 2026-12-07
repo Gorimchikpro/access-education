@@ -283,17 +283,29 @@ class FeedAndRunTests(TestCase):
     def test_ai_cache_avoids_repeat_requests(self):
         from collector import llm
 
-        with TemporaryDirectory() as folder, patch.dict("os.environ", {"ANTHROPIC_API_KEY": "test"}):
+        try:
+            import google.genai  # noqa: F401
+        except ImportError:
+            self.skipTest("google-genai is not installed")
+        with TemporaryDirectory() as folder:
             path = Path(folder) / "cache.json"
-            extractor = llm.Extractor(path)
+            extractor = llm.Extractor(path, interval=0, api_key="test")
 
             class Response:
-                stop_reason = "end_turn"
-                content = [type("Block", (), {"type": "text", "text": json.dumps({"is_opportunity": False})})()]
+                candidates = [type("Candidate", (), {"finish_reason": type("Reason", (), {"name": "STOP"})()})()]
+                text = json.dumps({"is_opportunity": False})
 
-            with patch.object(extractor.client.beta.messages, "create", return_value=Response()) as create:
+            with patch.object(extractor.client.models, "generate_content", return_value=Response()) as create:
                 self.assertEqual(extractor.extract("https://a.org", "T", "body", TODAY), {"is_opportunity": False})
                 self.assertEqual(extractor.extract("https://a.org", "T", "body", TODAY), {"is_opportunity": False})
                 self.assertEqual(create.call_count, 1)
             extractor.save(TODAY)
             self.assertEqual(len(json.loads(path.read_text(encoding="utf-8"))), 1)
+
+            # An exhausted free-tier quota stops further requests for the rest of the run.
+            from google.genai import errors
+            quota = errors.ClientError(429, {"error": {"code": 429, "message": "quota", "status": "RESOURCE_EXHAUSTED"}})
+            with patch.object(extractor.client.models, "generate_content", side_effect=quota) as create:
+                self.assertIsNone(extractor.extract("https://b.org", "T", "body", TODAY))
+                self.assertIsNone(extractor.extract("https://c.org", "T", "body", TODAY))
+                self.assertEqual(create.call_count, 1)

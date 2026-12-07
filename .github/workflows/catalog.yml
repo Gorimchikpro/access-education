@@ -30,10 +30,11 @@ jobs:
       - run: python -m collector --log-file .work/collector.log
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-          # Optional. Without it announcements are read by the built-in heuristics only.
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Optional free Gemini API key. Without it announcements are read by the built-in heuristics only.
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ACCESS_AI_MODEL: ${{ vars.ACCESS_AI_MODEL }}
           ACCESS_AI_LIMIT: ${{ vars.ACCESS_AI_LIMIT }}
+          ACCESS_AI_INTERVAL: ${{ vars.ACCESS_AI_INTERVAL }}
       - name: Summarize sources
         if: always()
         run: |
