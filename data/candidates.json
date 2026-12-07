@@ -120,7 +120,19 @@
     "status": "pending_review"
   },
   {
-    "url": "https://kpi.ua/web_mobilnist",
+    "url": "https://kpi.ua/index%2Ephp/2026-circuit_theory",
+    "title": "Вітаємо переможців ХIX олімпіади з теорії електронних кіл \"ТЕК`2026\" !!!",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/index%2Ephp/2026-aic",
+    "title": "Міжнародний конкурс студентських наукових робіт зі штучного інтелекту 2026 року: інноваційні ідеї, дослідження та молоді таланти 🎥",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/index%2Ephp/web_mobilnist",
     "title": "🕔 Дайджест актуальних подій та конкурсів від Відділу академічної мобільності",
     "source": "kpi",
     "status": "pending_review"
@@ -432,12 +444,6 @@
     "status": "pending_review"
   },
   {
-    "url": "https://kman.kyiv.ua/ua/podiyi/Vebinar-pro-etapi-konkursu-Vidatni-matematiki-v-kubi_2026",
-    "title": "05 Грудня 2026 12:00 - Вебінар про етапи конкурсу Видатні математики в кубі",
-    "source": "kman",
-    "status": "pending_review"
-  },
-  {
     "url": "https://kman.kyiv.ua/ua/konkurs-zahyst-naukovo-doslidnyczkyh-robit-uchniv-chleniv-man-ukrayiny",
     "title": "Конкурс-захист",
     "source": "kman",
@@ -588,6 +594,12 @@
     "status": "pending_review"
   },
   {
+    "url": "https://oman.lviv.ua/vidbuvsya-fynalnyy-etap-xxxii-vseukryayntskoho-turniry-ynuh-himykiv/",
+    "title": "Відбувся фінальний етап ХХХІІ Всеукраїнського турніру юних хіміків",
+    "source": "man-lviv",
+    "status": "pending_review"
+  },
+  {
     "url": "https://oman.lviv.ua/vidbuvsya-injunerno-tehnychnyy-hakaton-engineering-hackfest-2026/",
     "title": "Відбувся Всеукраїнський інженерно-технологічний хакатон Engineering HackFest – 2026",
     "source": "man-lviv",
@@ -614,12 +626,6 @@
   {
     "url": "https://oman.lviv.ua/xxxii-oblasnyy-turnir-ynuh-fisukiv/",
     "title": "XXXII обласний турнір юних фізиків імені Анатолія Васильовича Бородчука",
-    "source": "man-lviv",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://oman.lviv.ua/vidbuvsa-turnir-yunuh-heografiv/",
-    "title": "Обласний турнір юних географів – простір для наукового зростання та командної взаємодії",
     "source": "man-lviv",
     "status": "pending_review"
   },
@@ -738,6 +744,12 @@
     "status": "pending_review"
   },
   {
+    "url": "https://vippo.org.ua/view_news.php?id=4547",
+    "title": "Крок до успіху: професійна підготовка учасників конкурсу «Учитель року – 2027»",
+    "source": "volyn-olympics",
+    "status": "pending_review"
+  },
+  {
     "url": "https://vippo.org.ua/files/olimpiada/-2025-176029079210647-1765822530140495.pdf",
     "title": "Наказ №194-од від 09 жовтня 2025 року Про проведення обласної математичної олімпіади імені академіка Михайла Кравчука у 2025 році",
     "source": "volyn-olympics",
@@ -752,6 +764,12 @@
   {
     "url": "https://chernihiv-man.com/%d1%80%d0%b5%d1%94%d1%81%d1%82%d1%80%d0%b0%d1%86%d1%96%d1%8f-%d0%bd%d0%b0-%d0%be%d0%bb%d1%96%d0%bc%d0%bf%d1%96%d0%b0%d0%b4%d0%b8/",
     "title": "Реєстрація на олімпіади 2026/2027",
+    "source": "man-chernihiv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://chernihiv-man.com/%d1%80%d0%be%d0%b7%d0%bf%d0%be%d1%87%d0%b0%d0%b2%d1%81%d1%8f-ii-%d0%b5%d1%82%d0%b0%d0%bf-%d0%b2%d1%81%d0%b5%d1%83%d0%ba%d1%80%d0%b0%d1%97%d0%bd%d1%81%d1%8c%d0%ba%d0%b8%d1%85-%d1%83%d1%87%d0%bd%d1%96/",
+    "title": "РОЗПОЧАВСЯ II ЕТАП ВСЕУКРАЇНСЬКИХ УЧНІВСЬКИХ ОЛІМПІАД",
     "source": "man-chernihiv",
     "status": "pending_review"
   },
@@ -825,12 +843,6 @@
     "url": "https://osvita-omr.gov.ua/wp-content/uploads/2018/11/Графік-олімпіад.-11.2018-1.pdf",
     "title": "Графік проведення відбіркового туру ІІ етапу Всеукраїнських учнівських олімпіад у інформаційно-комунікаційній формі",
     "source": "odesa-don",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://matholymp.com.ua/kiyivskii-cikl/naperedodni-drugogo-turu-xv-kiyivskoyi-miskoyi-olimpiadi-dlya-ucniv-4-7-klasiv-mq5y8m",
-    "title": "Напередодні другого туру ХV Київської міської олімпіади для учнів 4–7 класів Київський цикл",
-    "source": "kyiv-math",
     "status": "pending_review"
   },
   {
