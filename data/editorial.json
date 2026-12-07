@@ -41,7 +41,8 @@
     "applicationSteps": [
       "Перевір положення та розмір внеску.",
       "Заповни форму. Податися можна самостійно або за допомогою вчителя чи батьків."
-    ]
+    ],
+    "refresh": "nenc"
   },
   {
     "id": "nss-space-settlement-2027",
@@ -78,7 +79,8 @@
       "Подання проєкту до конкурсу",
       "Оцінювання робіт"
     ],
-    "state": "open"
+    "state": "open",
+    "refresh": "nss"
   },
   {
     "id": "cs50",
@@ -104,7 +106,8 @@
     "format": "online",
     "cost": "free",
     "registration": "https://prometheus.org.ua/prometheus-free/osnovy-programuvannya-cs50-2019/",
-    "kind": "course"
+    "kind": "course",
+    "refresh": "prometheus"
   },
   {
     "id": "ekopohliad-2027",
@@ -139,7 +142,8 @@
     "stages": [
       "Заочний відбір",
       "Фінальний захист проєктів"
-    ]
+    ],
+    "refresh": "man"
   },
   {
     "id": "olimpis-ukrainian-2027",
@@ -168,7 +172,8 @@
     "end": "2027-03-31",
     "deadline": "2027-03-31",
     "state": "upcoming",
-    "eligibility": "Також приймають дошкільнят. Дату початку реєстрації перевірте на сайті."
+    "eligibility": "Також приймають дошкільнят. Дату початку реєстрації перевірте на сайті.",
+    "refresh": "olimpis"
   },
   {
     "id": "hour-of-ai",
@@ -195,7 +200,8 @@
     "level": "Початковий",
     "registration": "https://code.org/en-US/hour-of-ai",
     "eligibility": "Вікові й мовні параметри залежать від обраного завдання.",
-    "kind": "course"
+    "kind": "course",
+    "refresh": "code"
   },
   {
     "id": "cs50-ai",
@@ -224,7 +230,8 @@
     "state": "ongoing",
     "language": "Українська",
     "eligibility": "Перевірте на сторінці курсу вимоги до попереднього досвіду з Python.",
-    "kind": "course"
+    "kind": "course",
+    "refresh": "course_page"
   },
   {
     "id": "uoai-2027",
@@ -246,7 +253,8 @@
     "scope": "national",
     "deadline": "2026-11-11",
     "state": "closed",
-    "eligibility": "Школярі України без обмеження на клас навчання."
+    "eligibility": "Школярі України без обмеження на клас навчання.",
+    "refresh": "uoi"
   },
   {
     "id": "bober-2026",
@@ -269,7 +277,8 @@
     "start": "2026-11-09",
     "end": "2026-11-20",
     "state": "closed",
-    "eligibility": "Зверніться до вчителя інформатики, щоб дізнатися про наступний набір."
+    "eligibility": "Зверніться до вчителя інформатики, щоб дізнатися про наступний набір.",
+    "refresh": "bober"
   },
   {
     "id": "teens-in-ai",
@@ -561,7 +570,7 @@
   {
     "id": "prom-programming-basics",
     "source": "prometheus",
-    "organizer": "Prometheus · викладач КПІ ім. Ігоря Сікорського",
+    "organizer": "Prometheus, викладач КПІ ім. Ігоря Сікорського",
     "title": "Основи програмування на Python",
     "description": "Початковий курс з алгоритмів і Python, зокрема для школярів.",
     "url": "https://prometheus.org.ua/prometheus-free/programming-basics/",
@@ -576,7 +585,8 @@
     "format": "online",
     "state": "ongoing",
     "language": "Українська",
-    "cost": "free"
+    "cost": "free",
+    "refresh": "course_page"
   },
   {
     "id": "prom-python-fundamentals-for-everyone",
@@ -596,7 +606,8 @@
     "format": "online",
     "state": "ongoing",
     "language": "Українська",
-    "cost": "free"
+    "cost": "free",
+    "refresh": "course_page"
   },
   {
     "id": "prom-english-for-beginners",
@@ -616,7 +627,8 @@
     "format": "online",
     "state": "ongoing",
     "language": "Українська",
-    "cost": "free"
+    "cost": "free",
+    "refresh": "course_page"
   },
   {
     "id": "prom-math-zno-prep",
@@ -636,7 +648,8 @@
     "format": "online",
     "state": "ongoing",
     "language": "Українська",
-    "cost": "free"
+    "cost": "free",
+    "refresh": "course_page"
   },
   {
     "id": "prom-ukrainian-language-literature-zno",
@@ -656,7 +669,8 @@
     "format": "online",
     "state": "ongoing",
     "language": "Українська",
-    "cost": "free"
+    "cost": "free",
+    "refresh": "course_page"
   },
   {
     "id": "prom-history-ukraine-zno",
@@ -676,7 +690,8 @@
     "format": "online",
     "state": "ongoing",
     "language": "Українська",
-    "cost": "free"
+    "cost": "free",
+    "refresh": "course_page"
   },
   {
     "id": "prom-critical-thinking-science",
@@ -696,7 +711,8 @@
     "format": "online",
     "state": "ongoing",
     "language": "Українська",
-    "cost": "free"
+    "cost": "free",
+    "refresh": "course_page"
   },
   {
     "id": "prom-how-to-learn",
@@ -716,7 +732,8 @@
     "format": "online",
     "state": "ongoing",
     "language": "Українська",
-    "cost": "free"
+    "cost": "free",
+    "refresh": "course_page"
   },
   {
     "id": "prom-prostogroshi-financecourse",
@@ -736,7 +753,8 @@
     "format": "online",
     "state": "ongoing",
     "language": "Українська",
-    "cost": "free"
+    "cost": "free",
+    "refresh": "course_page"
   },
   {
     "id": "prom-personal-and-family-budget",
@@ -756,7 +774,8 @@
     "format": "online",
     "state": "ongoing",
     "language": "Українська",
-    "cost": "free"
+    "cost": "free",
+    "refresh": "course_page"
   },
   {
     "id": "prom-cs50-programming-for-business",
@@ -776,7 +795,8 @@
     "format": "online",
     "state": "ongoing",
     "language": "Українська",
-    "cost": "free"
+    "cost": "free",
+    "refresh": "course_page"
   },
   {
     "id": "diia-artificial-intelligence-for-schoolchildren",
@@ -795,7 +815,8 @@
     "scope": "global",
     "format": "online",
     "state": "ongoing",
-    "language": "Українська"
+    "language": "Українська",
+    "refresh": "course_page"
   },
   {
     "id": "diia-digital-professions",
@@ -814,7 +835,8 @@
     "scope": "global",
     "format": "online",
     "state": "ongoing",
-    "language": "Українська"
+    "language": "Українська",
+    "refresh": "course_page"
   },
   {
     "id": "diia-artificial-intelligence-2",
@@ -833,7 +855,8 @@
     "scope": "global",
     "format": "online",
     "state": "ongoing",
-    "language": "Українська"
+    "language": "Українська",
+    "refresh": "course_page"
   },
   {
     "id": "diia-cyber-hygiene-for-youth",
@@ -852,7 +875,8 @@
     "scope": "global",
     "format": "online",
     "state": "ongoing",
-    "language": "Українська"
+    "language": "Українська",
+    "refresh": "course_page"
   },
   {
     "id": "diia-future-ai-leaders",
@@ -871,7 +895,8 @@
     "scope": "global",
     "format": "online",
     "state": "ongoing",
-    "language": "Українська"
+    "language": "Українська",
+    "refresh": "course_page"
   },
   {
     "id": "diia-discover-career-paths-in-it",
@@ -890,7 +915,8 @@
     "scope": "global",
     "format": "online",
     "state": "ongoing",
-    "language": "Українська"
+    "language": "Українська",
+    "refresh": "course_page"
   },
   {
     "id": "diia-digital-skills-and-online-safety",
@@ -909,7 +935,8 @@
     "scope": "global",
     "format": "online",
     "state": "ongoing",
-    "language": "Українська"
+    "language": "Українська",
+    "refresh": "course_page"
   },
   {
     "id": "diia-digital-finance",
@@ -928,7 +955,8 @@
     "scope": "global",
     "format": "online",
     "state": "ongoing",
-    "language": "Українська"
+    "language": "Українська",
+    "refresh": "course_page"
   },
   {
     "id": "diia-childrens-rights-how-to-use-them",
@@ -947,7 +975,8 @@
     "scope": "global",
     "format": "online",
     "state": "ongoing",
-    "language": "Українська"
+    "language": "Українська",
+    "refresh": "course_page"
   },
   {
     "id": "cs50p-harvard",
@@ -969,7 +998,8 @@
     "state": "ongoing",
     "language": "Англійська",
     "cost": "free",
-    "video": "https://www.youtube.com/watch?v=OvKCESUCWII"
+    "video": "https://www.youtube.com/watch?v=OvKCESUCWII",
+    "refresh": "course_page"
   },
   {
     "id": "fcc-web",
@@ -990,7 +1020,8 @@
     "format": "online",
     "state": "ongoing",
     "language": "Англійська",
-    "cost": "free"
+    "cost": "free",
+    "refresh": "course_page"
   },
   {
     "id": "fcc-full-stack",
@@ -1011,7 +1042,8 @@
     "format": "online",
     "state": "ongoing",
     "language": "Англійська",
-    "cost": "free"
+    "cost": "free",
+    "refresh": "course_page"
   },
   {
     "id": "khan-js",
@@ -1032,7 +1064,8 @@
     "format": "online",
     "state": "ongoing",
     "language": "Англійська",
-    "cost": "free"
+    "cost": "free",
+    "refresh": "course_page"
   },
   {
     "id": "edera-very-verified",
@@ -1053,7 +1086,8 @@
     "format": "online",
     "state": "ongoing",
     "language": "Українська",
-    "cost": "free"
+    "cost": "free",
+    "refresh": "course_page"
   },
   {
     "id": "knu-math-2027",
@@ -1074,7 +1108,8 @@
     "end": "2027-04-17",
     "format": "offline",
     "state": "upcoming",
-    "eligibility": "Дедлайн і класи у календарі факультету не вказані."
+    "eligibility": "Дедлайн і класи у календарі факультету не вказані.",
+    "refresh": "knu_calendar"
   },
   {
     "id": "knu-it-2027",
@@ -1095,7 +1130,8 @@
     "end": "2027-04-24",
     "format": "online",
     "state": "upcoming",
-    "eligibility": "Дедлайн і класи у календарі факультету не вказані."
+    "eligibility": "Дедлайн і класи у календарі факультету не вказані.",
+    "refresh": "knu_calendar"
   },
   {
     "id": "knu-coding-2027",
@@ -1116,7 +1152,8 @@
     "end": "2027-05-01",
     "format": "online",
     "state": "upcoming",
-    "eligibility": "Дедлайн і класи у календарі факультету не вказані."
+    "eligibility": "Дедлайн і класи у календарі факультету не вказані.",
+    "refresh": "knu_calendar"
   },
   {
     "id": "oa-english-2027",
@@ -1147,7 +1184,8 @@
     "applicationSteps": [
       "Створи або підтвердь обліковий запис на порталі Острозької академії.",
       "Відкрий курс олімпіади та обери самореєстрацію. Звір додаткові вимоги в оголошенні."
-    ]
+    ],
+    "refresh": "oa_english"
   },
   {
     "id": "oa-ukrainian-2026",
@@ -1250,7 +1288,8 @@
     "start": "2027-03-01",
     "end": "2027-03-31",
     "deadline": "2027-03-31",
-    "state": "upcoming"
+    "state": "upcoming",
+    "refresh": "olimpis"
   },
   {
     "id": "olimpis-bio-2027",
@@ -1275,7 +1314,8 @@
     "start": "2027-03-01",
     "end": "2027-03-31",
     "deadline": "2027-03-31",
-    "state": "upcoming"
+    "state": "upcoming",
+    "refresh": "olimpis"
   },
   {
     "id": "olimpis-it-2027",
@@ -1300,7 +1340,8 @@
     "start": "2027-03-01",
     "end": "2027-03-31",
     "deadline": "2027-03-31",
-    "state": "upcoming"
+    "state": "upcoming",
+    "refresh": "olimpis"
   },
   {
     "id": "ecosoft-2027",
@@ -1327,7 +1368,8 @@
     "applicationSteps": [
       "Подай матеріали авторської розробки через Google-форму в оголошенні.",
       "Окремо завантаж відеозахист через другу форму з регламенту."
-    ]
+    ],
+    "refresh": "ecosoft"
   },
   {
     "id": "man-puzzles-2026",
@@ -1978,7 +2020,7 @@
       "Економіка"
     ],
     "url": "https://horn.udel.edu/participant-toolkit-2627",
-    "organizer": "University of Delaware · Horn Entrepreneurship",
+    "organizer": "University of Delaware, Horn Entrepreneurship",
     "kind": "olympiad",
     "category": "olympiad",
     "state": "open",
@@ -2006,7 +2048,7 @@
       "Математика"
     ],
     "url": "https://fykos.org/events/fykos",
-    "organizer": "FYKOS · Карлів університет",
+    "organizer": "FYKOS, Карлів університет",
     "kind": "olympiad",
     "category": "olympiad",
     "state": "open",
@@ -2031,7 +2073,7 @@
       "Фізика"
     ],
     "url": "https://fyziklani.org/",
-    "organizer": "Fyziklani · Карлів університет",
+    "organizer": "Fyziklani, Карлів університет",
     "kind": "olympiad",
     "category": "olympiad",
     "state": "open",
@@ -2082,7 +2124,7 @@
   {
     "id": "waterloo-ccc-2027",
     "title": "Canadian Computing Competition",
-    "organizer": "University of Waterloo · CEMC",
+    "organizer": "University of Waterloo, CEMC",
     "description": "Олімпіада з алгоритмів і програмування. Учасники розв’язують задачі через онлайн-систему CEMC під наглядом школи.",
     "url": "https://cemc.uwaterloo.ca/contests/ccc",
     "source": "waterloo",
@@ -2112,12 +2154,13 @@
     "grades": [
       9,
       12
-    ]
+    ],
+    "refresh": "waterloo"
   },
   {
     "id": "waterloo-pcf-2027",
     "title": "Pascal, Cayley та Fermat",
-    "organizer": "University of Waterloo · CEMC",
+    "organizer": "University of Waterloo, CEMC",
     "description": "Математичні тести з логіки та розв’язування задач. Школа вибирає один із двох днів проведення.",
     "url": "https://cemc.uwaterloo.ca/contests/pcf",
     "source": "waterloo",
@@ -2147,12 +2190,13 @@
       1,
       11
     ],
-    "end": "2027-02-25"
+    "end": "2027-02-25",
+    "refresh": "waterloo"
   },
   {
     "id": "waterloo-euclid-2027",
     "title": "Euclid Contest",
-    "organizer": "University of Waterloo · CEMC",
+    "organizer": "University of Waterloo, CEMC",
     "description": "Паперове математичне змагання з короткими відповідями та задачами на повне розв’язання.",
     "url": "https://cemc.uwaterloo.ca/contests/euclid",
     "source": "waterloo",
@@ -2177,12 +2221,13 @@
       "Попроси вчителя або керівника школи перевірити умови участі на сторінці CEMC.",
       "Якщо школа ще не має облікового запису CEMC, керівник подає заявку. Розгляд може тривати до трьох тижнів.",
       "Учитель замовляє змагання через Contest Supervisor Portal і повідомляє час проведення."
-    ]
+    ],
+    "refresh": "waterloo"
   },
   {
     "id": "waterloo-fgh-2027",
     "title": "Fryer, Galois та Hypatia",
-    "organizer": "University of Waterloo · CEMC",
+    "organizer": "University of Waterloo, CEMC",
     "description": "Три рівні математичного змагання із завданнями на повне розв’язання.",
     "url": "https://cemc.uwaterloo.ca/contests/fgh",
     "source": "waterloo",
@@ -2211,12 +2256,13 @@
     "grades": [
       1,
       11
-    ]
+    ],
+    "refresh": "waterloo"
   },
   {
     "id": "waterloo-ctmc-2027",
     "title": "Canadian Team Mathematics Contest",
-    "organizer": "University of Waterloo · CEMC",
+    "organizer": "University of Waterloo, CEMC",
     "description": "Командне змагання, яке українська школа може провести в себе. У програмі є індивідуальні, командні й естафетні завдання.",
     "url": "https://cemc.uwaterloo.ca/contests/ctmc",
     "source": "waterloo",
@@ -2245,12 +2291,13 @@
     "grades": [
       9,
       12
-    ]
+    ],
+    "refresh": "waterloo"
   },
   {
     "id": "waterloo-gauss-2027",
     "title": "Gauss Contests",
-    "organizer": "University of Waterloo · CEMC",
+    "organizer": "University of Waterloo, CEMC",
     "description": "Математичне змагання з 25 тестовими задачами. Школа обирає день у межах опублікованого періоду.",
     "url": "https://cemc.uwaterloo.ca/contests/gauss",
     "source": "waterloo",
@@ -2280,7 +2327,8 @@
       1,
       8
     ],
-    "end": "2027-05-21"
+    "end": "2027-05-21",
+    "refresh": "waterloo"
   },
   {
     "checked": "2026-12-02",
@@ -2291,7 +2339,7 @@
     "format": "online",
     "language": "Українська",
     "id": "kpi-winter-nmt-2027",
-    "title": "Відкритий шлях до вищої освіти · підготовка до НМТ",
+    "title": "Відкритий шлях до вищої освіти — підготовка до НМТ",
     "organizer": "КПІ ім. Ігоря Сікорського",
     "description": "П’ятимісячна онлайн-підготовка до НМТ-2027 у вечірній час. Обов’язкові предмети — українська мова, математика й історія України. Додатково можна обрати фізику, англійську мову або хімію.",
     "url": "https://kpi.ua/enter",
@@ -2306,7 +2354,8 @@
     ],
     "state": "open",
     "eligibility": "КПІ зазначає випускників шкіл 2027 року та людей із повною середньою освітою, які раніше не навчалися у ЗВО. Навчання триває із січня по травень 2027 року. Строк подання й вартість уточнюй у КПІ.",
-    "video": "https://www.youtube.com/watch?v=lQfGSwcc0bQ"
+    "video": "https://www.youtube.com/watch?v=lQfGSwcc0bQ",
+    "refresh": "course_page"
   },
   {
     "checked": "2026-12-02",
@@ -2318,7 +2367,7 @@
     "language": "Українська",
     "id": "prom-kpi-algorithms-1",
     "title": "Розробка та аналіз алгоритмів. Частина 1",
-    "organizer": "Prometheus · викладач КПІ ім. Ігоря Сікорського",
+    "organizer": "Prometheus, викладач КПІ ім. Ігоря Сікорського",
     "description": "Курс із базових методів аналізу алгоритмів, структур даних і алгоритмів на графах. Підходить тим, хто вже знайомий з основами програмування.",
     "url": "https://prometheus.org.ua/prometheus-free/algorithms-design-analysis-part1/",
     "source": "prometheus",
@@ -2328,7 +2377,8 @@
       "Математика"
     ],
     "state": "ongoing",
-    "cost": "free"
+    "cost": "free",
+    "refresh": "course_page"
   },
   {
     "checked": "2026-12-02",
@@ -2362,7 +2412,8 @@
       "Напиши авторську історію обсягом від двох сторінок А4 і створи за допомогою ШІ від семи ілюстрацій або відео.",
       "Заповни офіційну форму та надішли роботу на адресу bioetika@happypaw.ua з тієї самої електронної пошти до 16 квітня.",
       "Перед подачею переглянь на сайті умови передачі прав і вказівки про те, що додати до листа."
-    ]
+    ],
+    "refresh": "happy_paw"
   },
   {
     "checked": "2026-12-02",
@@ -2399,7 +2450,7 @@
     "source": "nenc",
     "organizer": "НЕНЦ",
     "id": "nenc-parostok-2027",
-    "title": "Паросток · екологічне бінго",
+    "title": "Паросток — екологічне бінго",
     "url": "https://nenc.gov.ua/wp-content/uploads/2026/09/2026-09-296.pdf",
     "start": "2026-10-01",
     "end": "2026-12-20",
@@ -2494,7 +2545,7 @@
   {
     "id": "cosmo-hacks-2026",
     "source": "devpost-student",
-    "organizer": "Devpost · учнівські хакатони",
+    "organizer": "Devpost, учнівські хакатони",
     "title": "Cosmo Hacks 2026",
     "description": "Місяць на створення технологічного рішення для школярів або громади. Є майстер-класи й ментори.",
     "url": "https://cosmohacks.devpost.com/",
@@ -2521,7 +2572,7 @@
   {
     "id": "syntax-hacks-2026",
     "source": "devpost-student",
-    "organizer": "Devpost · учнівські хакатони",
+    "organizer": "Devpost, учнівські хакатони",
     "title": "Syntax Hacks 2026",
     "description": "Створи сайт, застосунок, гру або інший робочий програмний проєкт.",
     "url": "https://syntax-hacks-2026.devpost.com/",
@@ -2547,7 +2598,7 @@
   {
     "id": "hackout-2027",
     "source": "devpost-student",
-    "organizer": "Devpost · учнівські хакатони",
+    "organizer": "Devpost, учнівські хакатони",
     "title": "HackOut! 2027",
     "description": "Командна розробка технологічного рішення для громади, освіти або довкілля.",
     "url": "https://hackout-branchout.devpost.com/",
@@ -2574,8 +2625,8 @@
   {
     "id": "checkpoint-games-for-good",
     "source": "devpost-student",
-    "organizer": "Devpost · учнівські хакатони",
-    "title": "Checkpoint 01 · Games for Good",
+    "organizer": "Devpost, учнівські хакатони",
+    "title": "Checkpoint 01 — Games for Good",
     "description": "За 48 годин створи гру, яка вчить, пояснює важливу тему або робить ігри доступнішими. Є майстер-клас для початківців.",
     "url": "https://checkpoint-1.devpost.com/",
     "tags": [
@@ -2600,8 +2651,8 @@
   {
     "id": "sunnyhacks-2027",
     "source": "devpost-student",
-    "organizer": "Devpost · учнівські хакатони",
-    "title": "SunnyHacks · січень 2027",
+    "organizer": "Devpost, учнівські хакатони",
+    "title": "SunnyHacks — січень 2027",
     "description": "Студентський онлайн-хакатон на тему нового старту. Збери прототип у команді або самостійно.",
     "url": "https://sunnyhacks-jan-2027.devpost.com/",
     "tags": [
@@ -2626,7 +2677,7 @@
   {
     "id": "ryze-hacks-2026",
     "source": "devpost-student",
-    "organizer": "Devpost · учнівські хакатони",
+    "organizer": "Devpost, учнівські хакатони",
     "title": "Ryze Hacks 2026",
     "description": "Створи інструмент для навчання, доступності освіти або повсякденного життя учнів.",
     "url": "https://ryzehacks.devpost.com/",
@@ -2676,13 +2727,14 @@
     "start": "2027-01-09",
     "registration": "https://exam.specialmathscontest.com/",
     "applicationMode": "individual",
-    "eligibility": "Молодша категорія — 5–9 класи, старша — 10–12 класи. Організатор також допускає окремих випускників."
+    "eligibility": "Молодша категорія — 5–9 класи, старша — 10–12 класи. Організатор також допускає окремих випускників.",
+    "refresh": "special_maths"
   },
   {
     "id": "meridian-math-2027",
     "source": "meridian-math",
     "organizer": "Meridian Mathematics Competition",
-    "title": "Meridian · математична олімпіада",
+    "title": "Meridian — математична олімпіада",
     "description": "Чотири олімпіадні задачі за чотири години. Участь відкрита для школярів з різних країн.",
     "url": "https://meridianmath.org/",
     "tags": [
@@ -2707,7 +2759,7 @@
     "id": "raspberry-pi-projects",
     "source": "raspberry-pi",
     "organizer": "Raspberry Pi Foundation",
-    "title": "Безкоштовні проєкти з програмування · Raspberry Pi",
+    "title": "Безкоштовні проєкти з програмування — Raspberry Pi",
     "description": "Практичні навчальні проєкти для дітей і підлітків. Є вправи з блочного програмування й створення цифрових проєктів.",
     "url": "https://www.raspberrypi.org/learn/",
     "tags": [
@@ -2722,13 +2774,14 @@
     "language": "Англійська",
     "kind": "course",
     "category": "tech",
-    "state": "ongoing"
+    "state": "ongoing",
+    "refresh": "course_page"
   },
   {
     "id": "rpi-python-intro",
     "source": "raspberry-pi",
     "organizer": "Raspberry Pi Foundation",
-    "title": "Основи Python · Raspberry Pi",
+    "title": "Основи Python — Raspberry Pi",
     "description": "Змінні, цикли й функції через створення малюнків, симуляцій та ігор.",
     "url": "https://projects.raspberrypi.org/en/pathways/python-intro",
     "tags": [
@@ -2743,13 +2796,14 @@
     "language": "Англійська",
     "kind": "course",
     "category": "tech",
-    "state": "ongoing"
+    "state": "ongoing",
+    "refresh": "course_page"
   },
   {
     "id": "rpi-scratch-intro",
     "source": "raspberry-pi",
     "organizer": "Raspberry Pi Foundation",
-    "title": "Scratch для початківців · Raspberry Pi",
+    "title": "Scratch для початківців — Raspberry Pi",
     "description": "Створюй анімації та ігри у Scratch, додавай персонажів, звуки й власні сценарії.",
     "url": "https://projects.raspberrypi.org/en/pathways/scratch-intro",
     "tags": [
@@ -2764,13 +2818,14 @@
     "language": "Англійська",
     "kind": "course",
     "category": "tech",
-    "state": "ongoing"
+    "state": "ongoing",
+    "refresh": "course_page"
   },
   {
     "id": "rpi-web-intro",
     "source": "raspberry-pi",
     "organizer": "Raspberry Pi Foundation",
-    "title": "Основи веброзробки · Raspberry Pi",
+    "title": "Основи веброзробки — Raspberry Pi",
     "description": "Проєкти з HTML і CSS для першого знайомства зі створенням сайтів.",
     "url": "https://projects.raspberrypi.org/en/technology/web_development",
     "tags": [
@@ -2785,13 +2840,14 @@
     "language": "Англійська",
     "kind": "course",
     "category": "tech",
-    "state": "ongoing"
+    "state": "ongoing",
+    "refresh": "course_page"
   },
   {
     "id": "codejoy-robot-memories-2026",
     "source": "codejoy",
     "organizer": "CodeJoy",
-    "title": "Robot Memories · онлайн-заняття з робототехніки",
+    "title": "Robot Memories — онлайн-заняття з робототехніки",
     "description": "Живий інтерактив із програмуванням картонних роботів на екрані. Досвід і власний робот не потрібні.",
     "url": "https://codejoy.org/2026/11/11/celebrating-csedweek-2026-come-on-in-cs-belongs-in-every-classroom/",
     "tags": [
@@ -2818,7 +2874,7 @@
     "id": "united-hacks-workshops-2027",
     "source": "hack-united",
     "organizer": "Hack United",
-    "title": "United Hacks V8 · майстер-класи для початківців",
+    "title": "United Hacks V8 — майстер-класи для початківців",
     "description": "Практичні заняття з розробки в межах онлайн-хакатону. Організатор запрошує слухачів, які хочуть відвідати лише майстер-класи.",
     "url": "https://unitedhacks.hackunited.org/",
     "tags": [
@@ -2843,8 +2899,8 @@
   {
     "id": "man-lectures-future",
     "source": "man-lectures",
-    "organizer": "МАН · Лекції майбутнього",
-    "title": "Лекції майбутнього · записи МАН",
+    "organizer": "МАН, Лекції майбутнього",
+    "title": "Лекції майбутнього — записи МАН",
     "description": "Відкриті записи онлайн-зустрічей із науковцями. Теми включають фізику, хімію, космос і технології.",
     "url": "https://man.gov.ua/online-projects/lekciyi-majbutnsogo",
     "tags": [
@@ -2865,13 +2921,14 @@
     "age": [
       12,
       99
-    ]
+    ],
+    "refresh": "course_page"
   },
   {
     "id": "man-nobel-webinars",
     "source": "man-lectures",
-    "organizer": "МАН · Лекції майбутнього",
-    "title": "Лекції нобелівських лауреатів · записи МАН",
+    "organizer": "МАН, Лекції майбутнього",
+    "title": "Лекції нобелівських лауреатів — записи МАН",
     "description": "Добірка записів і конспектів про світлодіоди, атомні годинники, каталізатори та інші наукові відкриття.",
     "url": "https://platform.man.gov.ua/media/0579079d-bc35-477e-8a04-fc2dd351b4ac",
     "tags": [
@@ -2888,7 +2945,8 @@
     "kind": "course",
     "category": "science",
     "state": "ongoing",
-    "activity": "webinar"
+    "activity": "webinar",
+    "refresh": "course_page"
   },
   {
     "id": "purple-comet-2027",
@@ -2919,8 +2977,8 @@
   {
     "id": "ilearn-webinar-archive",
     "source": "ilearn",
-    "organizer": "iLearn · Освіторія",
-    "title": "Вебінари iLearn · записи для підготовки до НМТ",
+    "organizer": "iLearn, Освіторія",
+    "title": "Вебінари iLearn — записи для підготовки до НМТ",
     "description": "Записи вебінарів із математики, української мови, історії та інших предметів. Для архіву потрібен безплатний акаунт iLearn.",
     "url": "https://ilearn.org.ua/webinars/archive",
     "tags": [
@@ -2943,7 +3001,7 @@
     "id": "edera-history-in-stories",
     "source": "edera",
     "organizer": "EdEra",
-    "title": "Історія України в історіях · EdEra",
+    "title": "Історія України в історіях — EdEra",
     "description": "Безкоштовний курс історії України з відео, подкастами, картами та тестами для самоперевірки.",
     "url": "https://ed-era.com/projects/znohistory/",
     "tags": [
@@ -2957,6 +3015,7 @@
     "language": "Українська",
     "kind": "course",
     "category": "program",
-    "state": "ongoing"
+    "state": "ongoing",
+    "refresh": "course_page"
   }
 ]

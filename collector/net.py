@@ -1,7 +1,8 @@
-"""Public HTML fetches with per-origin robots checks and a conservative request rate."""
+"""Public fetches with per-origin robots checks, a polite per-host rate and an in-run cache."""
 from dataclasses import dataclass, field
 from html.parser import HTMLParser
 from io import BytesIO
+import json
 from time import monotonic, sleep
 from threading import Lock
 from urllib.error import HTTPError
@@ -11,15 +12,13 @@ from urllib.robotparser import RobotFileParser
 import re
 from pypdf import PdfReader
 
+from .text import space
+
 AGENT = "ACCESSCatalogBot"
-LIMIT = 3_000_000
+LIMIT = 6_000_000
 _host_guard = Lock()
 _host_locks = {}
 _last_request = {}
-
-
-def space(value):
-    return re.sub(r"\s+", " ", value).strip()
 
 
 class Html(HTMLParser):
@@ -32,6 +31,7 @@ class Html(HTMLParser):
         self.heading = []
         self.in_heading = False
         self.description = ""
+        self.image = ""
         self.feeds = []
 
     def handle_starttag(self, tag, attrs):
@@ -45,6 +45,8 @@ class Html(HTMLParser):
             values = dict(attrs)
             if values.get("name") == "description" or values.get("property") == "og:description":
                 self.description = self.description or values.get("content", "")
+            if values.get("property") == "og:image" and values.get("content"):
+                self.image = self.image or values["content"]
         if tag == "iframe":
             src = dict(attrs).get("src")
             if src:
@@ -84,6 +86,7 @@ class Page:
     heading: str = ""
     description: str = ""
     feeds: list = field(default_factory=list)
+    image: str = ""
 
 
 class ManualRedirect(HTTPRedirectHandler):
@@ -107,7 +110,11 @@ class Fetcher:
             _last_request[host] = monotonic()
         target = urlunsplit((parts.scheme, host, quote(parts.path, safe="/%:@!$&'()*+,;="),
                              quote(parts.query, safe="/?%:@!$&'()*+,;="), ""))
-        return self.opener.open(Request(target, headers={"User-Agent": AGENT}), timeout=12)
+        return self.opener.open(Request(target, headers={"User-Agent": AGENT, "Accept-Language": "uk,en;q=0.8"}), timeout=20)
+
+    def get_json(self, url):
+        """Fetch a public JSON API (robots rules still apply)."""
+        return json.loads(self.get(url, json_api=True).text)
 
     def robots_for(self, origin):
         if origin not in self.robots:
@@ -147,8 +154,9 @@ class Fetcher:
             self.robots[origin] = robot
         return self.robots[origin]
 
-    def get(self, url, pdf=False, xml=False, json_api=False):
-        key = (url, pdf, xml, json_api)
+    def get(self, url, pdf=False, xml=False, json_api=False, source_html=False):
+        """Fetch a page; source_html=True returns the HTML source itself as Page.text."""
+        key = (url, pdf, xml, json_api, source_html)
         if key in self.cache:
             return self.cache[key]
         target = url
@@ -177,7 +185,7 @@ class Fetcher:
                         if reader.is_encrypted or len(reader.pages) > 40:
                             raise ValueError("unsupported regulation PDF")
                         page = Page(target, space(" ".join(p.extract_text() or "" for p in reader.pages)))
-                    elif xml or json_api:
+                    elif xml or json_api or source_html:
                         page = Page(target, raw.decode(response.headers.get_content_charset() or "utf-8-sig", errors="replace"))
                     else:
                         parser = Html()
@@ -185,7 +193,8 @@ class Fetcher:
                         page = Page(target, space(" ".join(parser.chunks)),
                                     [(urljoin(target, href), label) for href, label in parser.links if href],
                                     space(" ".join(parser.heading)), parser.description,
-                                    [urljoin(target, feed) for feed in parser.feeds])
+                                    [urljoin(target, feed) for feed in parser.feeds],
+                                    urljoin(target, parser.image) if parser.image else "")
                 self.cache[key] = page
                 return page
             except HTTPError as exc:

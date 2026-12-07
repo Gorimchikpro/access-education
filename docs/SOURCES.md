@@ -1,4 +1,12 @@
-# Огляд джерел станом на 2 грудня 2026 року
+# Огляд джерел
+
+## Версія 2, 7 грудня 2026 року
+
+Реєстр містить 103 джерела. Кожне джерело в `data/sources.json` перелічує плагіни збору в полі `collect`. Нові джерела цієї версії: API [Devpost](https://devpost.com/hackathons), [MLH](https://mlh.io/) і [Hack Club](https://hackclub.com/), змагання [Codeforces](https://codeforces.com/contests), [CodeChef](https://www.codechef.com/contests) і [AtCoder](https://atcoder.jp/contests/), повний каталог курсів [Prometheus](https://prometheus.org.ua/) через Open edX і [IT-календар DOU](https://dou.ua/calendar/). Записи «Hack Club calendar» замінено плагіном API.
+
+Відомі обмеження останнього запуску: МОН і Черкаський ІППО не мають доступного індексу оголошень, сайт КАІ забороняє збір у `robots.txt`, а джерела YouTube вимкнено без ключа API. Актуальний стан кожного джерела видно на сторінці `/sources` і в підсумку щоденного запуску GitHub Actions.
+
+## Початкове дослідження, 2 грудня 2026 року
 
 Після розширення каталогу чинний перелік і результати перевірок фіксуються в `data/sources.json` і `public/catalog.json`. Додані [шкільні курси ВШО](https://lms.e-school.net.ua/), [олімпіади «На Урок»](https://naurok.com.ua/olimpiada), [розклад КНУ](https://csc.knu.ua/media/filer_public/c7/e5/c7e5a8f0-87e2-4b05-a8ab-e9485698dcfd/plan_fknk_2026_2027_final.pdf), [портал Острозької академії](https://olimp.oa.edu.ua/?lang=uk), [Дія.Освіта](https://osvita.diia.gov.ua/courses) та [відкриті курси Harvard CS50](https://cs50.harvard.edu/scratch/courses/). Таблиця нижче зберігає дані початкового дослідження.
 

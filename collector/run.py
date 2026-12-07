@@ -1,290 +1,255 @@
-"""Build and refresh the static catalog. Run with python -m collector.run."""
+"""Build the catalog. Run with `python -m collector` (see --help)."""
 from argparse import ArgumentParser
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 import json
 import logging
 from logging.handlers import RotatingFileHandler
 from pathlib import Path
 from tempfile import NamedTemporaryFile
-from time import sleep
+from time import monotonic
 from urllib.parse import urlsplit
-from zoneinfo import ZoneInfo
-from pypdf.errors import PdfReadError
 import re
+from zoneinfo import ZoneInfo
 
-from .adapters import ADAPTERS, Review
-from .discovery import PINNED_EVENTS, discover, pin_course, pinned_event, youtube_link
-from .http_source import Fetcher
-from .feeds import host_of, monitor, search_youtube, youtube_feed
-from .youtube_api import NotConfigured
+from pypdf.errors import PdfReadError
+
+from .llm import Extractor
+from .model import Invalid, last_day, normalize, validate
+from .net import Fetcher
+from .pinned import PDF_LINKS, REFRESHERS, Review
+from .sources import PLUGINS, Context, Skip, collectors
+from .text import host_of
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 CATALOG = ROOT / "public" / "catalog.json"
 CANDIDATES = DATA / "candidates.json"
-CATEGORIES = {"olympiad", "tech", "science", "creative", "finance", "program", "international", "initiative"}
+AI_CACHE = DATA / "ai-cache.json"
+KEEP_CLOSED_DAYS = 30
+KEEP_STALE_DAYS = 10
+FAILURES = (OSError, ValueError, PdfReadError, KeyError, TypeError)
 
 
-def read(path):
+def read(path, default=None):
+    if default is not None and not path.exists():
+        return default
     return json.loads(path.read_text(encoding="utf-8-sig"))
 
 
-def write(path, data):
-    content = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
-    with NamedTemporaryFile(mode="w", encoding="utf-8", newline="\n", dir=path.parent,
-                           prefix=f".{path.name}-", suffix=".tmp", delete=False) as handle:
-        temp = Path(handle.name)
-        handle.write(content)
-    try:
-        for attempt in range(8):
-            try:
-                temp.replace(path)
-                return
-            except PermissionError:
-                if attempt == 7:
-                    raise
-                sleep(0.2 * (attempt + 1))
-    finally:
-        temp.unlink(missing_ok=True)
+def write(path, data, compact=False):
+    content = json.dumps(data, ensure_ascii=False, separators=(",", ":")) if compact else json.dumps(data, ensure_ascii=False, indent=2)
+    with NamedTemporaryFile("w", encoding="utf-8", newline="\n", dir=path.parent, prefix=f".{path.name}-", suffix=".tmp", delete=False) as handle:
+        handle.write(content + "\n")
+    Path(handle.name).replace(path)
 
 
-def canonical(url):
-    parts = urlsplit(url)
-    if parts.scheme != "https" or not parts.hostname or parts.username or parts.password:
-        raise ValueError("catalog URLs must be public HTTPS links")
-    return parts.hostname.removeprefix("www."), parts.path.rstrip("/"), parts.query
+def identity(o):
+    parts = urlsplit(o["url"])
+    title = re.sub(r"[^\w]+", " ", o["title"].casefold()).strip()
+    return title, o.get("start") or o.get("deadline") or (parts.hostname or "").removeprefix("www.") + parts.path.rstrip("/")
 
 
-def validate(records, sources):
-    source_ids = {s["id"] for s in sources}
-    by_id, identity = {}, set()
-    for o in records:
-        for key in ("id", "title", "organizer", "description", "url", "source", "checked", "added", "scope", "category", "tags"):
-            if not o.get(key) and (key != "tags" or o.get(key) != []):
-                raise ValueError(f"missing {key}")
-        if o["source"] not in source_ids or o["category"] not in CATEGORIES or not re.fullmatch(r"[a-z0-9-]+", o["id"]):
-            raise ValueError(f'invalid source, category or ID: {o["id"]}')
-        if o["scope"] not in {"regional", "national", "global"}:
-            raise ValueError("unsupported scope")
-        for field, allowed in (("format", {"online", "offline", "hybrid"}), ("cost", {"free", "paid"}), ("state", {"open", "closed", "ongoing", "upcoming"})):
-            if field in o and o[field] not in allowed:
-                raise ValueError(f"invalid {field}")
-        if "applicationMode" in o and o["applicationMode"] not in {"individual", "team", "school", "either"}:
-            raise ValueError("invalid application mode")
-        for field in ("tags", "skills", "goals", "regions", "stages", "applicationSteps"):
-            if field in o and (not isinstance(o[field], list) or any(not isinstance(x, str) or not x.strip() for x in o[field])):
-                raise ValueError(f"invalid {field}")
-        for field, maximum in (("age", 99), ("grades", 12)):
-            if field in o:
-                bounds = o[field]
-                if not isinstance(bounds, list) or len(bounds) != 2 or not all(type(n) is int for n in bounds) or not 1 <= bounds[0] <= bounds[1] <= maximum:
-                    raise ValueError(f"invalid {field} range")
-        for key in ("checked", "added", "deadline", "opens", "start", "end"):
-            if key in o and date.fromisoformat(o[key]).isoformat() != o[key]:
-                raise ValueError(f'invalid {key}: {o["id"]}')
-        if (o.get("end", "9999") < o.get("start", "") or
-                o.get("deadline", "9999") < o.get("opens", "")):
-            raise ValueError(f'inverted dates: {o["id"]}')
-        if o.get("registration"):
-            canonical(o["registration"])
-        if "kind" in o and o["kind"] not in {"course", "olympiad", "other"}:
-            raise ValueError("invalid resource kind")
-        if o.get("activity") not in {None, "hackathon", "webinar"}:
-            raise ValueError("invalid activity type")
-        if "gradeOptions" in o and (not isinstance(o["gradeOptions"], list) or not o["gradeOptions"] or any(type(n) is not int or not 1 <= n <= 12 for n in o["gradeOptions"])):
-            raise ValueError("invalid grade options")
-        if o.get("video") and not youtube_link(o["video"]):
-            raise ValueError("invalid YouTube resource")
-        fingerprint = (canonical(o["url"]), " ".join(o["title"].casefold().split()), o.get("start", o.get("deadline")))
-        if o["id"] in by_id and by_id[o["id"]] != o:
-            raise ValueError(f'conflicting ID: {o["id"]}')
-        if fingerprint not in identity:
-            identity.add(fingerprint)
-            by_id[o["id"]] = o
+def richness(o):
+    return (not o.get("discovered"), o.get("via") != "auto", len(o))
+
+
+def merge(rows):
+    """Drop duplicates (same title and date, or same ID), keeping the richest record."""
+    by_id, by_identity = {}, {}
+    for o in sorted(rows, key=richness, reverse=True):
+        key = identity(o)
+        if o["id"] in by_id or key in by_identity:
+            continue
+        by_id[o["id"]] = by_identity[key] = o
     return list(by_id.values())
 
 
-def refresh(sources, records, previous, fetch, as_of, selected):
-    prior_records = {o["id"]: o for o in previous.get("opportunities", [])}
-    prior_sources = {s["id"]: s for s in previous.get("sources", [])}
-    result = {o["id"]: o.copy() for o in records}
-    enabled = {s["id"] for s in sources if s.get("discovery") or s.get("monitor") or s.get("youtube")}
-    for old in prior_records.values():
-        if old.get("discovered") and old["source"] in enabled and old["id"] not in result:
-            result[old["id"]] = old
-    if selected:
-        for row in records:
-            old = prior_records.get(row["id"])
-            if row["source"] != selected and old and old["checked"] >= row["checked"]:
-                result[row["id"]] = old
+def finalize(rows, sources, today, previous_added):
+    source_ids = {s["id"] for s in sources}
+    audience = {s["id"]: s.get("audience") for s in sources}
+    cutoff = (date.fromisoformat(today) - timedelta(days=KEEP_CLOSED_DAYS)).isoformat()
+    result = []
+    for raw in rows:
+        try:
+            o = validate(normalize(raw, audience.get(raw.get("source"))), source_ids)
+        except (Invalid, ValueError) as exc:
+            if not raw.get("discovered"):
+                raise
+            logging.warning("dropped invalid record: %s", exc)
+            continue
+        end = last_day(o)
+        if end and end < cutoff:
+            continue
+        if o["id"] in previous_added:
+            o["added"] = min(previous_added[o["id"]], o["added"])
+        result.append(o)
+    return merge(result)
 
+
+def refresh_curated(ctx, source, rows):
+    """Re-read organiser pages for curated records that opt in with `refresh`."""
+    updated, outcomes = {}, []
+    for row in rows:
+        name = row.get("refresh")
+        if not name:
+            continue
+        refresher = REFRESHERS[name]
+        try:
+            pdf = urlsplit(row["url"]).path.lower().endswith(".pdf")
+            page = ctx.fetch.get(row["url"], pdf=pdf)
+            if name in PDF_LINKS:
+                pattern = PDF_LINKS[name](row)
+                link = next((url for url, _ in page.links if re.search(pattern, urlsplit(url).path, re.I)), None)
+                if not link:
+                    raise Review("season regulation link not present")
+                page = ctx.fetch.get(link, pdf=True)
+            updated[row["id"]] = {**row, **refresher(page, row), "checked": ctx.today}
+            outcomes.append("ok")
+        except FAILURES as exc:
+            outcomes.append("review" if isinstance(exc, Review) else "error")
+            logging.info("%s %s: %s", source["id"], row["id"], exc)
+    return updated, outcomes
+
+
+def collect_source(ctx, source, curated):
+    started = monotonic()
+    records, candidates = {}, []
+    updated, outcomes = refresh_curated(ctx, source, curated)
+    for kind, options in collectors(source):
+        try:
+            found, pending = PLUGINS[kind](ctx, source, options)
+            for row in found:
+                records[row["id"]] = row
+            candidates.extend(pending)
+            outcomes.append("ok")
+        except Skip as exc:
+            outcomes.append("disabled")
+            logging.info("%s %s: %s", source["id"], kind, exc)
+        except FAILURES as exc:
+            outcomes.append("review" if isinstance(exc, Review) else "error")
+            logging.warning("%s %s: %s", source["id"], kind, exc)
+    state = None
+    if outcomes:
+        good = outcomes.count("ok")
+        state = ("ok" if good == len(outcomes) else "partial" if good else
+                 "error" if "error" in outcomes else "disabled" if "disabled" in outcomes else "review")
+    logging.info("%-22s %-8s %4d records %5.1fs", source["id"], state or "manual", len(records), monotonic() - started)
+    return updated, records, candidates, state
+
+
+def build(sources, curated, previous, ctx, selected=None, workers=8):
+    prior = {o["id"]: o for o in previous.get("opportunities", [])}
+    prior_sources = {s["id"]: s for s in previous.get("sources", [])}
+    by_source = {}
+    for row in curated:
+        by_source.setdefault(row["source"], []).append(row)
+    running = [s for s in sources if (not selected or s["id"] == selected) and (collectors(s) or any(r.get("refresh") for r in by_source.get(s["id"], [])))]
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        results = dict(zip((s["id"] for s in running), pool.map(lambda s: collect_source(ctx, s, by_source.get(s["id"], [])), running)))
+
+    rows, candidates = [], []
+    stale_cutoff = (date.fromisoformat(ctx.today) - timedelta(days=KEEP_STALE_DAYS)).isoformat()
     for source in sources:
         old = prior_sources.get(source["id"], {})
         for field in ("state", "updated", "attempt"):
             if field in old:
                 source[field] = old[field]
-    known = {o["url"].rstrip("/") for o in records} | {o["video"] for o in records if o.get("video")}
-    trusted = {host_of(s["url"]) for s in sources if not s.get("youtube")}
-    running = [s for s in sources if (not selected or selected == s["id"]) and any(
-        s.get(key) for key in ("adapter", "discovery", "check_courses", "monitor", "youtube", "youtubeSearch")
-    )]
-    concurrently = selected is None and isinstance(fetch, Fetcher)
-
-    def check(source):
-        client = Fetcher() if concurrently else fetch
-        results, candidates, outcomes = {}, [], []
-        source["attempt"] = as_of
-
-        for row in records:
-            if row["source"] != source["id"]:
-                continue
-            adapter = ADAPTERS.get(source.get("adapter"))
-            if row.get("kind") == "course" and source.get("check_courses"):
-                adapter = pin_course
-            if row["id"] in PINNED_EVENTS:
-                adapter = pinned_event
-            if not adapter or (adapter.__name__ in ("man", "nenc") and row["id"] not in {"ekopohliad-2027", "krok-do-znan-2027"}):
-                continue
-            try:
-                if adapter is pinned_event and urlsplit(row["url"]).path.lower().endswith(".pdf"):
-                    page = client.get(row["url"], pdf=True)
-                else:
-                    page = client.get(row["url"])
-                if adapter.__name__ == "nenc":
-                    regulation = next((url for url, _ in page.links if urlsplit(url).hostname == "nenc.gov.ua"
-                                       and urlsplit(url).path.lower().endswith("krok_do_znan2027.pdf")), None)
-                    if not regulation:
-                        raise Review("season regulation link not present")
-                    page = client.get(regulation, pdf=True)
-                candidate = {**row, **adapter(page, row), "checked": as_of}
-                validate([candidate], sources)
-                results[row["id"]] = candidate
-                outcomes.append("ok")
-            except (OSError, ValueError, PdfReadError) as exc:
-                outcome = "review" if isinstance(exc, Review) else "error"
-                outcomes.append(outcome)
-                prior = prior_records.get(row["id"])
-                if prior and prior["checked"] >= row["checked"]:
-                    results[row["id"]] = prior
-                logging.warning("%s %s: %s", source["id"], outcome, exc)
-
-        checks = []
-        if source.get("discovery"):
-            checks.append(("discovery", lambda: discover(client, source, known, as_of)))
-        if source.get("monitor"):
-            checks.append(("public feeds", lambda: monitor(client, source, known | {r["url"] for r in results.values()}, as_of)))
-        if source.get("youtube"):
-            checks.append(("YouTube RSS", lambda: youtube_feed(client, source, known, as_of, trusted)))
-        if source.get("youtubeSearch"):
-            checks.append(("YouTube search", lambda: search_youtube(source, known, trusted, as_of)))
-        for label, collect in checks:
-            try:
-                found, pending = collect()
-                for item in validate(found, sources):
-                    if item["id"] in prior_records:
-                        item["added"] = prior_records[item["id"]]["added"]
-                    results[item["id"]] = item
-                candidates.extend(pending)
-                outcomes.append("ok")
-            except NotConfigured as exc:
-                outcomes.append("disabled")
-                logging.info("%s: %s", source["id"], exc)
-            except (OSError, ValueError, PdfReadError) as exc:
-                outcomes.append("review" if isinstance(exc, Review) else "error")
-                logging.warning("%s %s: %s", source["id"], label, exc)
-
-        if outcomes:
-            good = outcomes.count("ok")
-            source["state"] = ("ok" if good == len(outcomes) else "partial" if good
-                               else "error" if "error" in outcomes else "disabled" if "disabled" in outcomes else "review")
-            if good:
-                source["updated"] = as_of
-            logging.info("%s: %s (%d resource updates)", source["id"], source["state"], len(results))
-        return results, candidates
-
-    candidates = []
-    if concurrently:
-        with ThreadPoolExecutor(max_workers=6) as workers:
-            for updated, pending in workers.map(check, running):
-                result.update(updated)
-                candidates.extend(pending)
-    else:
-        for source in running:
-            updated, pending = check(source)
-            result.update(updated)
-            candidates.extend(pending)
-    return validate(list(result.values()), sources), candidates
+        own_curated = by_source.get(source["id"], [])
+        if source["id"] not in results:
+            rows.extend(own_curated)
+            rows.extend(o for o in prior.values() if o["source"] == source["id"] and o.get("discovered"))
+            continue
+        updated, records, pending, state = results[source["id"]]
+        source["attempt"] = ctx.today
+        if state:
+            source["state"] = state
+        if state in {"ok", "partial"}:
+            source["updated"] = ctx.today
+        for row in own_curated:
+            if row["id"] in updated:
+                rows.append(updated[row["id"]])
+            elif row["id"] in prior and prior[row["id"]]["checked"] > row["checked"]:
+                rows.append({**row, **{k: prior[row["id"]][k] for k in ("start", "end", "deadline", "opens", "checked") if k in prior[row["id"]]}})
+            else:
+                rows.append(row)
+        rows.extend(records.values())
+        if state in {"error", "review"} and not records:
+            # Keep recent discoveries of a source that failed today, so one bad night does not empty it.
+            rows.extend(o for o in prior.values() if o["source"] == source["id"] and o.get("discovered")
+                        and o["id"] not in records and o["checked"] >= stale_cutoff)
+        candidates.extend(pending)
+    return rows, candidates
 
 
 def main():
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("--offline", action="store_true", help="Rebuild from manually reviewed records")
-    parser.add_argument("--source", help="Run a single source")
-    parser.add_argument("--import-reviewed", type=Path, help="Import a JSON array of verified records")
-    parser.add_argument("--no-write", action="store_true", help="Validate and log without writing files")
+    parser.add_argument("--offline", action="store_true", help="Rebuild from curated records and the previous catalog without network access")
+    parser.add_argument("--source", help="Run a single source by ID")
+    parser.add_argument("--no-write", action="store_true", help="Collect and validate without writing files")
     parser.add_argument("--log-file", type=Path, help="Also write a rotating log file")
+    parser.add_argument("--workers", type=int, default=8)
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
     logging.getLogger("pypdf").setLevel(logging.ERROR)
     if args.log_file:
         args.log_file.parent.mkdir(parents=True, exist_ok=True)
-        log = RotatingFileHandler(args.log_file, maxBytes=250_000, backupCount=2, encoding="utf-8")
-        log.setFormatter(logging.Formatter("%(asctime)s %(levelname)s %(message)s"))
-        logging.getLogger().addHandler(log)
-    source_file = DATA / "sources.json"
-    editorial = DATA / "editorial.json"
-    sources = read(source_file)
+        handler = RotatingFileHandler(args.log_file, maxBytes=500_000, backupCount=2, encoding="utf-8")
+        handler.setFormatter(logging.Formatter("%(asctime)s %(levelname)s %(message)s"))
+        logging.getLogger().addHandler(handler)
+
+    sources = read(DATA / "sources.json")
     if args.source and not any(s["id"] == args.source for s in sources):
         parser.error("unknown source ID")
-    records = read(editorial)
-    if args.import_reviewed:
-        incoming = read(args.import_reviewed)
-        if not isinstance(incoming, list) or any(record.get("status") == "pending_review" for record in incoming):
-            parser.error("import requires a reviewed array in catalog schema")
-        records = validate(records + incoming, sources)
-    records = validate(records, sources)
+    curated = read(DATA / "editorial.json")
+    previous = read(CATALOG, {})
+    today = datetime.now(ZoneInfo("Europe/Kyiv")).date().isoformat()
+    previous_added = {o["id"]: o["added"] for o in previous.get("opportunities", [])}
+
+    llm = None
     candidates = None
-    if not args.offline:
-        previous = read(CATALOG) if CATALOG.exists() else {}
-        as_of = datetime.now(ZoneInfo("Europe/Kyiv")).date().isoformat()
-        records, candidates = refresh(sources, records, previous, Fetcher(), as_of, args.source)
+    if args.offline:
+        rows = curated + [o for o in previous.get("opportunities", []) if o.get("discovered")]
+    else:
+        llm = Extractor.from_env(AI_CACHE)
+        # Only curated pages are skipped; discovered pages are re-read so their facts stay current.
+        known = {o["url"].rstrip("/") for o in curated}
+        trusted = {host_of(s["url"]) for s in sources} | {host_of(u) for s in sources for u in s.get("indices", ())}
+        ctx = Context(Fetcher(), today, known, llm, trusted)
+        rows, candidates = build(sources, curated, previous, ctx, args.source, args.workers)
+        if args.source:
+            rows += [o for o in previous.get("opportunities", []) if o["source"] != args.source]
+
+    records = finalize(rows, sources, today, previous_added)
     for source in sources:
         source["count"] = sum(o["source"] == source["id"] for o in records)
-    free_course_sources = {source["id"] for source in sources if source.get("freeCoursePolicy")}
-    for row in records:
-        if row.get("kind") == "course" and row["source"] in free_course_sources:
-            row.setdefault("cost", "free")
-    if not args.no_write:
-        if args.import_reviewed:
-            chosen = {o["id"] for o in incoming}
-            original = read(editorial)
-            write(editorial, validate(original + [o for o in incoming if o["id"] in chosen], sources))
-        snapshot = {"opportunities": records, "sources": sources}
-        complete_refresh = not args.offline and not args.source and any(
-            source.get("state") in {"ok", "partial"} for source in sources)
-        if complete_refresh:
-            completed = datetime.now(timezone.utc)
-            snapshot["refreshed"] = completed.astimezone(ZoneInfo("Europe/Kyiv")).date().isoformat()
-            snapshot["updatedAt"] = completed.isoformat(timespec="seconds")
-        elif not args.offline:
-            if not args.source:
-                logging.warning("No source could be refreshed; preserving the previous update timestamp")
-            for key in ("refreshed", "updatedAt"):
-                if key in previous:
-                    snapshot[key] = previous[key]
-        write(CATALOG, snapshot)
-        if candidates is not None:
-            previous_candidates = read(CANDIDATES) if CANDIDATES.exists() else []
-            if args.source:
-                previous_candidates = [item for item in previous_candidates if item["source"] != args.source]
-            else:
-                failed = {s["id"] for s in sources if s.get("state") != "ok"}
-                previous_candidates = [item for item in previous_candidates if item["source"] in failed]
-            visible = {o["url"].rstrip("/") for o in records}
-            by_url = {item["url"]: item for item in previous_candidates + candidates if item["url"].rstrip("/") not in visible}
-            write(CANDIDATES, list(by_url.values()))
-    logging.info("%s catalog records, %s official sources", len(records), len(sources))
+    records.sort(key=lambda o: (o["type"], o["title"]))
+
+    snapshot = {"generated": today, "opportunities": records, "sources": sources}
+    if not args.offline and not args.source and any(s.get("state") in {"ok", "partial"} for s in sources):
+        snapshot["refreshed"] = today
+        snapshot["updatedAt"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    else:
+        for key in ("refreshed", "updatedAt"):
+            if key in previous:
+                snapshot[key] = previous[key]
+
+    summary = {}
+    for o in records:
+        summary[o["type"]] = summary.get(o["type"], 0) + 1
+    logging.info("catalog: %d records %s from %d sources", len(records), summary, len(sources))
+    if args.no_write:
+        return
+    write(CATALOG, snapshot, compact=True)
+    if candidates is not None:
+        visible = {o["url"].rstrip("/") for o in records}
+        old = read(CANDIDATES, [])
+        if args.source:
+            old = [c for c in old if c["source"] != args.source]
+        merged = {c["url"]: c for c in old + candidates if c["url"].rstrip("/") not in visible}
+        write(CANDIDATES, sorted(merged.values(), key=lambda c: (c["source"], c["url"])))
+    if llm:
+        llm.save(today)
 
 
 if __name__ == "__main__":

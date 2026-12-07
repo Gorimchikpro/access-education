@@ -1,32 +1,56 @@
-import {StrictMode} from 'react'
-import {createRoot} from 'react-dom/client'
-import {BrowserRouter,HashRouter,Link,Navigate,Route,Routes,useLocation} from 'react-router-dom'
-import {AppProvider} from './state'
-import {Layout,Listing,Details,Empty,SourceDirectory} from './simple'
-import {Calendar} from './calendar'
-import './simple.css'
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import { BrowserRouter, HashRouter, Link, Navigate, Route, Routes, useLocation, useParams } from 'react-router-dom'
+import '@fontsource-variable/unbounded'
+import '@fontsource-variable/manrope'
+import './styles.css'
+import { AppProvider } from './state'
+import { Empty, Layout, useTitle } from './ui'
+import { Home } from './home'
+import { CatalogPage } from './catalog'
+import { DetailsPage } from './details'
+import { CalendarPage, SavedPage, SourcesPage } from './pages'
 
-function CatalogRedirect(){
-  const {search}=useLocation()
-  const filters=new URLSearchParams(search)
-  if(filters.get('category')==='tech')filters.set('direction','it')
-  if(filters.get('category')==='program')return <Navigate replace to="/courses"/>
-  filters.delete('category')
-  return <Navigate replace to={{pathname:'/',search:filters.toString()}}/>
+function OldDetails() {
+  const { id } = useParams()
+  return <Navigate replace to={`/o/${id}`} />
 }
-const hashRoutes=import.meta.env.VITE_HASH_ROUTER==='true'
-const Router=hashRoutes?HashRouter:BrowserRouter
-createRoot(document.getElementById('root')!).render(<StrictMode><Router basename={hashRoutes?undefined:import.meta.env.BASE_URL}><AppProvider><Layout><Routes>
-  <Route path="/" element={<Listing key="olympiad" kind="olympiad"/>}/>
-  <Route path="/courses" element={<Listing key="course" kind="course"/>}/>
-  <Route path="/opportunity/:id" element={<Details/>}/>
-  <Route path="/calendar" element={<Calendar/>}/>
-  <Route path="/saved" element={<Listing key="saved" kind="saved"/>}/>
-  <Route path="/sources" element={<SourceDirectory/>}/>
-  <Route path="/explore" element={<CatalogRedirect/>}/>
-  {['/onboarding','/dashboard','/profile'].map(path=><Route path={path} key={path} element={<Navigate replace to="/?survey=1"/>}/>)}
-  <Route path="/organizers" element={<Navigate replace to="/sources"/>}/>
-  <Route path="/about" element={<Navigate replace to="/"/>}/>
-  <Route path="/submit" element={<Navigate replace to="/sources"/>}/>
-  <Route path="*" element={<Empty title="Сторінку не знайдено"><Link to="/">Повернутися до каталогу</Link></Empty>}/>
-</Routes></Layout></AppProvider></Router></StrictMode>)
+
+function OldExplore() {
+  const params = new URLSearchParams(useLocation().search)
+  const next = new URLSearchParams()
+  if (params.get('q')) next.set('q', params.get('q')!)
+  if (params.get('category') === 'program') next.set('type', 'course')
+  return <Navigate replace to={{ pathname: '/catalog', search: next.toString() }} />
+}
+
+function NotFound() {
+  useTitle('Сторінку не знайдено')
+  return <div className="wrap"><Empty title="Такої сторінки немає"><p>Посилання застаріло або містить помилку.</p><Link className="button" to="/catalog">Відкрити каталог</Link></Empty></div>
+}
+
+const hashRoutes = import.meta.env.VITE_HASH_ROUTER === 'true'
+const Router = hashRoutes ? HashRouter : BrowserRouter
+
+createRoot(document.getElementById('root')!).render(<StrictMode>
+  <Router basename={hashRoutes ? undefined : import.meta.env.BASE_URL}>
+    <AppProvider>
+      <Layout>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/catalog" element={<CatalogPage />} />
+          <Route path="/o/:id" element={<DetailsPage />} />
+          <Route path="/calendar" element={<CalendarPage />} />
+          <Route path="/saved" element={<SavedPage />} />
+          <Route path="/sources" element={<SourcesPage />} />
+          <Route path="/courses" element={<Navigate replace to="/catalog?type=course" />} />
+          <Route path="/opportunity/:id" element={<OldDetails />} />
+          <Route path="/explore" element={<OldExplore />} />
+          {['/onboarding', '/dashboard', '/profile', '/about'].map(path => <Route key={path} path={path} element={<Navigate replace to="/" />} />)}
+          {['/organizers', '/submit'].map(path => <Route key={path} path={path} element={<Navigate replace to="/sources" />} />)}
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </Layout>
+    </AppProvider>
+  </Router>
+</StrictMode>)
