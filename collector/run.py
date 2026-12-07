@@ -44,9 +44,19 @@ def write(path, data, compact=False):
     Path(handle.name).replace(path)
 
 
+def site_of(url):
+    """The registrable domain: courses.prometheus.org.ua and prometheus.org.ua are one site."""
+    labels = (urlsplit(url).hostname or "").split(".")
+    keep = 3 if len(labels) > 2 and labels[-2] in {"org", "com", "gov", "edu", "net", "in", "co", "ac"} else 2
+    return ".".join(labels[-keep:])
+
+
 def identity(o):
     parts = urlsplit(o["url"])
     title = re.sub(r"[^\w]+", " ", o["title"].casefold()).strip()
+    if o.get("type") == "course" and not (o.get("start") or o.get("deadline")):
+        # A self-paced course listed both on a provider's landing page and on its course platform.
+        return title, site_of(o["url"])
     return title, o.get("start") or o.get("deadline") or (parts.hostname or "").removeprefix("www.") + parts.path.rstrip("/")
 
 
@@ -55,13 +65,18 @@ def richness(o):
 
 
 def merge(rows):
-    """Drop duplicates (same title and date, or same ID), keeping the richest record."""
-    by_id, by_identity = {}, {}
+    """Drop duplicates (same title and date, same page, or same ID), keeping the richest record."""
+    by_id, by_identity, by_page = {}, {}, set()
     for o in sorted(rows, key=richness, reverse=True):
         key = identity(o)
-        if o["id"] in by_id or key in by_identity:
+        parts = urlsplit(o["url"])
+        page = ((parts.hostname or "").removeprefix("www."), parts.path.rstrip("/"), parts.query)
+        # A discovered record for a page that a curated record already describes adds nothing.
+        if o["id"] in by_id or key in by_identity or (o.get("discovered") and page in by_page):
             continue
         by_id[o["id"]] = by_identity[key] = o
+        if not o.get("discovered"):
+            by_page.add(page)
     return list(by_id.values())
 
 

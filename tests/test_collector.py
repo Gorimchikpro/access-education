@@ -89,6 +89,13 @@ class ModelTests(TestCase):
         curated = {"id": "a", "title": "Hack Day", "url": "https://a.org", "start": "2027-01-01", "description": "x"}
         found = {**curated, "id": "b", "url": "https://b.org", "discovered": True}
         self.assertEqual([o["id"] for o in merge([found, curated])], ["a"])
+        course = {"id": "prom-x", "type": "course", "title": "Просто про гроші", "url": "https://prometheus.org.ua/free/x/"}
+        mirror = {**course, "id": "prometheus-1", "url": "https://courses.prometheus.org.ua/courses/v1:X", "discovered": True}
+        other = {**course, "id": "other-1", "url": "https://other.org/x"}
+        self.assertEqual(sorted(o["id"] for o in merge([mirror, course, other])), ["other-1", "prom-x"])
+        listed = {"id": "cosmo", "title": "Cosmo Hacks", "url": "https://cosmo.devpost.com/", "start": "2026-12-19"}
+        api = {**listed, "id": "devpost-1", "url": "https://cosmo.devpost.com", "deadline": "2027-01-18", "start": None, "discovered": True}
+        self.assertEqual([o["id"] for o in merge([api, listed])], ["cosmo"])
 
     def test_validation_rejects_bad_links_and_ranges(self):
         good = normalize({"id": "ok-1", "title": "T", "organizer": "O", "url": "https://x.org", "source": "s",
@@ -135,9 +142,17 @@ class ApiTests(TestCase):
         rows = parse_devpost([item, {**item, "id": 2, "invite_only": True},
                               {**item, "id": 3, "submission_period_dates": "Nov 01 - Dec 01, 2026"},
                               {**item, "id": 4, "title": "2026-2027 Fall ESE Senior Design"},
-                              {**item, "id": 5, "title": "CIS 4000 Final Project"}], self.source, self.ctx())
-        self.assertEqual(len(rows), 1)
+                              {**item, "id": 5, "title": "CIS 4000 Final Project"},
+                              {**item, "id": 6, "displayed_location": {"location": "Boston, MA"}},
+                              {**item, "id": 7, "title": "Kyiv AI Hack", "displayed_location": {"location": "Kyiv, Ukraine"}}],
+                             self.source, self.ctx())
+        self.assertEqual([r["id"] for r in rows], ["devpost-1", "devpost-7"])  # in-person abroad is dropped
         row = rows[0]
+        self.assertEqual((row["audience"], rows[1]["format"]), ("adult", "offline"))
+        self.assertIn("18+", row["eligibility"])
+        self.assertIn("штучний інтелект", row["description"])
+        teen = parse_devpost([{**item, "title": "High School Hacks 2027"}], self.source, self.ctx())[0]
+        self.assertEqual(teen["audience"], "school")
         self.assertEqual(parse_devpost([{**item, "organization_name": "university of pennsylvania"}], self.source, self.ctx())[0]["organizer"],
                          "University of Pennsylvania")
         self.assertEqual((row["type"], row["deadline"], row["format"], row["prize"]), ("hackathon", "2026-12-22", "online", "$10,000"))
@@ -152,13 +167,14 @@ class ApiTests(TestCase):
 
     def test_mlh_embedded_events(self):
         html = ('<script>x = [{"id":"a1","slug":"hack-x","name":"HackX","startsAt":"2027-01-08T22:00:00Z",'
-                '"endsAt":"2027-01-10T20:00:00Z","formatType":"physical","location":"London, Ontario",'
-                '"websiteUrl":"https:\\/\\/hackx.org\\/"},{"id":"b2","slug":"old","name":"Old","startsAt":"2026-01-01T00:00:00Z",'
+                '"endsAt":"2027-01-10T20:00:00Z","formatType":"hybrid","location":"London, Ontario",'
+                '"websiteUrl":"https:\\/\\/hackx.org\\/"},{"id":"c3","slug":"far","name":"Far","startsAt":"2027-01-08T22:00:00Z",'
+                '"endsAt":"2027-01-10T20:00:00Z","formatType":"physical","location":"Austin, TX","websiteUrl":"https://far.org"},{"id":"b2","slug":"old","name":"Old","startsAt":"2026-01-01T00:00:00Z",'
                 '"endsAt":"2026-01-02T00:00:00Z","websiteUrl":"https://old.org"}]</script>')
         rows = parse_mlh(html, self.source, self.ctx())
         self.assertEqual(len(rows), 1)
         self.assertEqual((rows[0]["url"], rows[0]["format"], rows[0]["location"], rows[0]["audience"]),
-                         ("https://hackx.org/", "offline", "London, Ontario", "student"))
+                         ("https://hackx.org/", "hybrid", "London, Ontario", "student"))
         self.assertEqual(mlh_season("2026-12-07"), 2027)
         self.assertEqual(mlh_season("2027-03-01"), 2027)
 

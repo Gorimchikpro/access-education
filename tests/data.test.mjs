@@ -11,6 +11,8 @@ test('status: passed deadline closes registration even before the event', () => 
   assert.equal(status(item({ deadline: '2026-12-20' }), NOW), 'open')
   assert.equal(status(item({ opens: '2027-01-01', deadline: '2027-02-01' }), NOW), 'upcoming')
   assert.equal(status(item({ type: 'course' }), NOW), 'ongoing')
+  assert.equal(status(item({}), NOW), 'tba')
+  assert.equal(status(item({ type: 'program' }), NOW), 'ongoing')
   assert.equal(status(item({ state: 'closed', deadline: '2027-01-01' }), NOW), 'closed')
 })
 
@@ -44,6 +46,7 @@ test('grade fit respects ranges and audience', () => {
   assert.ok(!fitsGrade(item({ grades: [8, 11] }), 7))
   assert.ok(!fitsGrade(item({ audience: 'student' }), 10))
   assert.ok(fitsGrade(item({ audience: 'all' }), 5))
+  assert.ok(!fitsGrade(item({ audience: 'adult' }), 11))
 })
 
 test('filters round-trip through the URL', () => {
@@ -56,9 +59,19 @@ test('applyFilters hides closed items unless asked and keeps "all" audience for 
   const rows = [item({ id: 'a', deadline: '2026-12-20' }), item({ id: 'b', deadline: '2026-11-01' }), item({ id: 'c', audience: 'all', deadline: '2026-12-30' })]
   assert.deepEqual(applyFilters(rows, { ...emptyFilters, audience: 'school' }, NOW).map(o => o.id), ['a', 'c'])
   assert.deepEqual(applyFilters(rows, { ...emptyFilters, past: true }, NOW).map(o => o.id), ['a', 'b', 'c'])
+  const adult = [...rows, item({ id: 'd', audience: 'adult', deadline: '2026-12-30' })]
+  assert.deepEqual(applyFilters(adult, { ...emptyFilters, audience: 'student' }, NOW).map(o => o.id), ['c', 'd'])
+  assert.deepEqual(applyFilters(adult, { ...emptyFilters, audience: 'school' }, NOW).map(o => o.id), ['a', 'c'])
 })
 
 test('smart sort puts open items with the nearest date first', () => {
   const rows = [item({ id: 'later', deadline: '2027-01-20' }), item({ id: 'closed', deadline: '2026-11-01' }), item({ id: 'soon', deadline: '2026-12-09' }), item({ id: 'course', type: 'course' })]
   assert.deepEqual(sortItems(rows, 'smart', NOW).map(o => o.id), ['soon', 'later', 'course', 'closed'])
+})
+
+test('smart sort puts Ukrainian and curated items before discovered global and adult-only ones', () => {
+  const rows = [item({ id: 'adult', audience: 'adult', scope: 'global', deadline: '2026-12-08' }),
+    item({ id: 'found', scope: 'global', discovered: true, deadline: '2026-12-08' }),
+    item({ id: 'ua', deadline: '2027-01-20' }), item({ id: 'tba' }), item({ id: 'course', type: 'course' })]
+  assert.deepEqual(sortItems(rows, 'smart', NOW).map(o => o.id), ['ua', 'tba', 'course', 'found', 'adult'])
 })

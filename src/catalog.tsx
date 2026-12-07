@@ -1,3 +1,4 @@
+import type { KeyboardEvent } from 'react'
 import { useEffect, useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { Search, SlidersHorizontal, X } from 'lucide-react'
@@ -9,8 +10,20 @@ import { CatalogGate, Empty, OppList, TypeMark, useTitle } from './ui'
 const PAGE = 40
 
 function Choice<T extends string>({ name, value, options, onChange }: { name: string; value: T; options: [T, string][]; onChange: (v: T) => void }) {
-  return <div className="choice" role="radiogroup" aria-label={name}>
-    {options.map(([v, label]) => <button type="button" role="radio" aria-checked={value === v} key={v || 'any'} onClick={() => onChange(v)}>{label}</button>)}
+  // A radio group: one tab stop, arrow keys move the choice (WAI-ARIA radio group pattern).
+  const current = Math.max(0, options.findIndex(([v]) => v === value))
+  const move = (e: KeyboardEvent<HTMLDivElement>) => {
+    const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key]
+    if (!step) return
+    e.preventDefault()
+    // Start from the focused button: quick key presses can arrive before the new value renders.
+    const focused = [...e.currentTarget.children].indexOf(document.activeElement as Element)
+    const next = ((focused >= 0 ? focused : current) + step + options.length) % options.length
+    onChange(options[next][0])
+    ;(e.currentTarget.children[next] as HTMLElement | undefined)?.focus()
+  }
+  return <div className="choice" role="radiogroup" aria-label={name} onKeyDown={move}>
+    {options.map(([v, label], i) => <button type="button" role="radio" aria-checked={value === v} tabIndex={i === current ? 0 : -1} key={v || 'any'} onClick={() => onChange(v)}>{label}</button>)}
   </div>
 }
 
@@ -53,7 +66,7 @@ export function CatalogPage() {
     <fieldset>
       <legend>Для кого</legend>
       <Choice name="Для кого" value={filters.audience} onChange={audience => update({ audience })}
-        options={[['', 'Усі'], ['school', audiences.school], ['student', audiences.student]]} />
+        options={[['', 'Усі'], ['school', audiences.school], ['student', 'Студентам і 18+']]} />
     </fieldset>
     <fieldset>
       <legend><label htmlFor="grade">Мій клас</label></legend>

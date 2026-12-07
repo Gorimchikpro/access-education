@@ -42,7 +42,7 @@ SCHEMA = {
         "title": {"type": "string", "description": "Official name of the opportunity, in the page's language, without dates or emojis."},
         "summary": {"type": "string", "description": "One or two sentences in Ukrainian: what participants do and who it is for. At most 220 characters."},
         "organizer": _text(),
-        "audience": {"type": "string", "enum": ["school", "student", "all"], "description": "school = pupils of grades 1-11; student = university students; all = anyone."},
+        "audience": {"type": "string", "enum": ["school", "student", "adult", "all"], "description": "school = pupils of grades 1-11; student = university students; adult = 18+ only; all = anyone."},
         "grade_min": {"type": ["integer", "null"]},
         "grade_max": {"type": ["integer", "null"]},
         "format": {"type": "string", "enum": ["online", "offline", "hybrid", "unknown"]},

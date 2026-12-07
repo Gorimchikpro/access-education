@@ -20,6 +20,7 @@ function Section({ title, note, link, linkLabel, items }: { title: string; note:
 export function Home() {
   useTitle('')
   const { opportunities, sources, grade } = useApp()
+  const active = sources.filter(s => (s.count ?? 0) > 0).length
   const navigate = useNavigate()
   const [query, setQuery] = useState('')
   const now = today()
@@ -31,7 +32,7 @@ export function Home() {
   }, [live])
   const week = addDays(now, 7)
   const soon = useMemo(() => {
-    const dated = sortItems(live.filter(o => { const k = keyDate(o, now); return k?.label === 'дедлайн' && k.date <= addDays(now, 14) && fitsGrade(o, grade) }), 'date', now)
+    const dated = sortItems(live.filter(o => { const k = keyDate(o, now); return k?.label === 'дедлайн' && k.date <= addDays(now, 14) && o.audience !== 'adult' && fitsGrade(o, grade) }), 'date', now)
     // Keep room for Ukrainian deadlines: international hackathon listings would otherwise fill the whole list.
     let global = 0
     return dated.filter(o => o.scope !== 'global' || ++global <= 3)
@@ -39,11 +40,11 @@ export function Home() {
   const sections = useMemo(() => {
     const dated = (list: Opp[]) => sortItems(list, 'smart', now)
     return {
-      hackathons: dated(live.filter(o => o.type === 'hackathon' && canApply(o, now))),
+      hackathons: dated(live.filter(o => o.type === 'hackathon' && canApply(o, now) && fitsGrade(o, grade))),
       olympiads: dated(live.filter(o => (o.type === 'olympiad' || o.type === 'contest') && o.audience === 'school' && fitsGrade(o, grade))),
       courses: sortItems(live.filter(o => o.type === 'course' && o.cost === 'free' && o.language === 'Українська' && fitsGrade(o, grade) && !o.discovered), 'smart', now)
         .concat(live.filter(o => o.type === 'course' && o.cost === 'free' && o.language === 'Українська' && o.discovered && o.image)),
-      fresh: sortItems(live.filter(o => o.added >= addDays(now, -7) && o.type !== 'course'), 'new', now),
+      fresh: sortItems(live.filter(o => o.added >= addDays(now, -7) && o.type !== 'course' && o.audience !== 'adult'), 'new', now),
     }
   }, [live, now, grade])
 
@@ -52,7 +53,7 @@ export function Home() {
       <div className="wrap hero-grid">
         <div className="hero-copy">
           <h1>Олімпіади, хакатони й курси, на які ще можна встигнути</h1>
-          <p className="lede">{live.length} {plural(live.length, 'можливість', 'можливості', 'можливостей')} для школярів і студентів з України та світу. Каталог щодня оновлюється з {sources.length} джерел.</p>
+          <p className="lede">{live.length} {plural(live.length, 'можливість', 'можливості', 'можливостей')} для школярів і студентів з України та світу. Каталог щодня оновлюється з {active} {plural(active, 'джерела', 'джерел', 'джерел')}.</p>
           <form className="hero-search" role="search" onSubmit={e => { e.preventDefault(); navigate('/catalog' + (query.trim() ? '?q=' + encodeURIComponent(query.trim()) : '')) }}>
             <Search size={20} aria-hidden />
             <input type="search" value={query} onChange={e => setQuery(e.target.value)} placeholder="Математика, AI, Python, Київ…" aria-label="Пошук у каталозі" />
@@ -74,7 +75,7 @@ export function Home() {
         </aside>
       </div>
     </section>
-    <Section title="Хакатони з відкритою реєстрацією" note="Онлайн і наживо: від шкільних game jam до міжнародних AI-челенджів." link="/catalog?type=hackathon" linkLabel="Усі хакатони" items={sections.hackathons.slice(0, 6)} />
+    <Section title="Хакатони з відкритою реєстрацією" note="Онлайн і в Україні: від шкільних game jam до міжнародних AI-челенджів." link="/catalog?type=hackathon" linkLabel="Усі хакатони" items={sections.hackathons.slice(0, 6)} />
     <Section title="Олімпіади й конкурси для школярів" note={grade ? `Підібрано для ${grade} класу.` : 'Предметні олімпіади, турніри та конкурси МАН.'} link="/catalog?type=olympiad,contest&for=school" linkLabel="Усі олімпіади" items={sections.olympiads.slice(0, 6)} />
     <Section title="Безкоштовні курси українською" note="Можна почати сьогодні й навчатися у власному темпі." link="/catalog?type=course&free=1" linkLabel="Усі курси" items={sections.courses.slice(0, 6)} />
     <Section title="Нове за тиждень" note="Що з’явилося в каталозі за останні сім днів." link="/catalog?sort=new" linkLabel="Усе нове" items={sections.fresh.slice(0, 6)} />

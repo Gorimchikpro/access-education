@@ -83,7 +83,7 @@ button:disabled { cursor: default; opacity: 0.45; }
 /* Header and footer */
 .site-header { background: var(--sheet); border-bottom: 2px solid var(--ink); position: sticky; top: 0; z-index: 20; }
 .header-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; }
-.wordmark { font-family: var(--display); font-weight: 800; font-size: 1.35rem; letter-spacing: 0.04em; color: var(--ink); text-decoration: none; padding: 2px 0; background: linear-gradient(transparent 62%, var(--hl-olympiad) 62%, var(--hl-olympiad) 92%, transparent 92%); }
+.wordmark { font-family: var(--display); font-weight: 800; font-size: 1.35rem; letter-spacing: 0.04em; color: var(--ink); text-decoration: none; padding: 10px 0; background-origin: content-box; background-clip: content-box; background: linear-gradient(transparent 62%, var(--hl-olympiad) 62%, var(--hl-olympiad) 92%, transparent 92%); }
 .site-header nav { display: flex; gap: 4px; }
 .site-header nav a { display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: var(--radius); color: var(--text); text-decoration: none; font-weight: 600; }
 .site-header nav a:hover { background: var(--paper); }
@@ -92,6 +92,7 @@ button:disabled { cursor: default; opacity: 0.45; }
 .site-footer { background: var(--sheet); border-top: 1px solid var(--line); padding: 28px 0; color: var(--muted); font-size: 0.92rem; }
 .footer-row { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
 .footer-row p { max-width: 62ch; }
+.footer-row a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; }
 
 /* The sheet: white paper with the red margin rule */
 .sheet { position: relative; background: var(--sheet); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 1px 0 var(--line), 0 10px 24px -18px rgb(30 47 140 / 0.35); }
@@ -234,7 +235,7 @@ input[type='checkbox'] { width: 18px; height: 18px; accent-color: var(--ink); ma
 .status-open { color: #11823b; }
 .status-upcoming { color: var(--ink); }
 .status-closed { color: var(--rule); }
-.status-ongoing { color: var(--muted); }
+.status-ongoing, .status-tba { color: var(--muted); }
 @media (prefers-color-scheme: dark) { .status-open { color: #5fd38a; } }
 .variants, .steps { margin-top: 28px; }
 .variants h2, .steps h2 { font-size: 1.05rem; margin-bottom: 10px; }
@@ -305,6 +306,10 @@ input[type='checkbox'] { width: 18px; height: 18px; accent-color: var(--ink); ma
 .sources { list-style: none; margin: 0; padding: 0; }
 .sources li { display: grid; grid-template-columns: 1fr 64px 220px; gap: 16px; align-items: center; padding: 14px 20px; border-top: 1px solid var(--line); }
 .sources li:first-child { border-top: 0; }
+.sources-idle { margin-top: 40px; }
+.sources-idle h2 { font-family: var(--display); font-size: 1.15rem; }
+.sources-idle > p { color: var(--muted); max-width: 66ch; margin: 6px 0 14px; }
+.sources-idle .source-count { color: var(--muted); }
 .sources li a { font-weight: 700; }
 .sources li p { color: var(--muted); font-size: 0.9rem; margin-top: 2px; }
 .source-count { font-family: var(--display); font-weight: 600; text-align: right; color: var(--ink); font-variant-numeric: tabular-nums; }

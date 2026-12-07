@@ -144,7 +144,7 @@ def from_llm(result, today):
         return None
     if result.get("ongoing") and not last:
         fields["state"] = "ongoing"
-    if result.get("audience") in {"school", "student", "all"}:
+    if result.get("audience") in {"school", "student", "adult", "all"}:
         fields["audience"] = result["audience"]
     lo, hi = result.get("grade_min"), result.get("grade_max")
     if isinstance(lo, int) and isinstance(hi, int) and 1 <= lo <= hi <= 12:

@@ -2,7 +2,7 @@ import { useEffect } from 'react'
 import type { ReactNode } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { Bookmark, CalendarDays, Globe2, GraduationCap, MapPin, Trophy, Wallet } from 'lucide-react'
-import { countdown, formats, gradesLabel, keyDate, monthShort, status, types } from './data'
+import { countdown, formats, gradesLabel, keyDate, monthShort, plural, status, types } from './data'
 import type { Opp, Type } from './data'
 import { useApp } from './state'
 
@@ -15,6 +15,7 @@ export function Layout({ children }: { children: ReactNode }) {
   const { saved, sources } = useApp()
   useEffect(() => { window.scrollTo(0, 0) }, [pathname])
   const savedCount = Object.keys(saved).length
+  const active = sources.filter(s => (s.count ?? 0) > 0).length
   return <>
     <a className="skip" href="#content">До основного вмісту</a>
     <header className="site-header">
@@ -30,7 +31,7 @@ export function Layout({ children }: { children: ReactNode }) {
     <main id="content" tabIndex={-1}>{children}</main>
     <footer className="site-footer">
       <div className="wrap footer-row">
-        <p>ACCESS збирає олімпіади, хакатони, курси й вебінари з {sources.length || 'сотні'} офіційних джерел і оновлює каталог щодня.</p>
+        <p>ACCESS збирає олімпіади, хакатони, курси й вебінари з {active || 'десятків'} офіційних {plural(active, 'джерела', 'джерел', 'джерел')} і оновлює каталог щодня.</p>
         <Link to="/sources">Джерела й стан оновлення</Link>
       </div>
     </footer>
@@ -52,7 +53,7 @@ export function SaveButton({ o, large = false }: { o: Opp; large?: boolean }) {
 
 export function MarginDate({ o }: { o: Opp }) {
   const key = keyDate(o)
-  if (!key) return <div className="margin margin-open" aria-hidden><span className="margin-note">{status(o) === 'closed' ? 'завершено' : 'будь-коли'}</span></div>
+  if (!key) return <div className="margin margin-open" aria-hidden><span className="margin-note">{{ closed: 'завершено', tba: 'дати згодом' }[status(o) as string] ?? 'будь-коли'}</span></div>
   return <div className="margin">
     <span className="margin-day">{Number(key.date.slice(8))}</span>
     <span className="margin-month">{monthShort(key.date)}</span>

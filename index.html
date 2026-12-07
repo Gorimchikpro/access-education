@@ -6,17 +6,26 @@
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#191d28" media="(prefers-color-scheme: dark)">
   <meta name="description" content="Олімпіади, конкурси, хакатони, безкоштовні курси й вебінари для школярів і студентів з України та світу. Каталог оновлюється щодня з офіційних джерел.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ACCESS">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:title" content="ACCESS · олімпіади, хакатони й курси, на які ще можна встигнути">
+  <meta property="og:description" content="Каталог можливостей для школярів і студентів з України: дедлайни, календар і безкоштовні курси з офіційних джерел, щодня.">
+  <meta property="og:url" content="https://gorimchikpro.github.io/access-education/">
+  <meta name="twitter:card" content="summary">
   <link rel="icon" href="/mark.svg" type="image/svg+xml">
   <title>ACCESS · олімпіади, хакатони й курси</title>
 </head>
 <body>
-  <main id="local-launch" hidden style="max-width: 38rem; margin: 12vh auto; padding: 1.5rem; font: 1rem/1.6 system-ui, sans-serif; color: #211936">
-    <h1>Відкрийте ACCESS через локальний сервер</h1>
-    <p><a href="http://127.0.0.1:5173/">Перейти до ACCESS</a></p>
-    <p>Якщо сторінка недоступна, виконайте <code>pnpm dev</code> у папці проєкту й відкрийте адресу, яку виведе Vite.</p>
-  </main>
+  <noscript><p style="max-width: 38rem; margin: 12vh auto; padding: 1.5rem; font: 1rem/1.6 system-ui, sans-serif">Каталог ACCESS працює з увімкненим JavaScript.</p></noscript>
   <script>
-    if (location.protocol === 'file:') document.querySelector('#local-launch').hidden = false
+    // Opened as a file: the app cannot load its modules, so explain how to start it instead.
+    if (location.protocol === 'file:') {
+      const note = document.createElement('main')
+      note.style.cssText = 'max-width: 38rem; margin: 12vh auto; padding: 1.5rem; font: 1rem/1.6 system-ui, sans-serif'
+      note.innerHTML = '<h1>Відкрийте ACCESS через локальний сервер</h1><p>Виконайте <code>pnpm dev</code> у папці проєкту й відкрийте адресу, яку виведе Vite.</p>'
+      document.body.prepend(note)
+    }
   </script>
   <div id="root"></div><script type="module" src="/src/main.tsx"></script>
 </body>

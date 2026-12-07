@@ -1,8 +1,8 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
-import { addDays, dateLabel, sortItems, status, today } from './data'
-import type { Opp } from './data'
+import { addDays, dateLabel, plural, sortItems, status, today } from './data'
+import type { Opp, Source } from './data'
 import { useApp } from './state'
 import { CatalogGate, Empty, OppList, TypeMark, useTitle } from './ui'
 
@@ -66,15 +66,15 @@ export function CalendarPage() {
     </div>
     <div className="wrap">
       <p className="legend"><span className="legend-deadline" aria-hidden />Червона риска означає дедлайн подачі заявки, без неї подія починається цього дня.</p>
-      <div className="sheet month" role="grid" aria-label={title}>
-        {WEEKDAYS.map(d => <div key={d} className="weekday" role="columnheader">{d}</div>)}
+      <div className="sheet month" aria-hidden="true">
+        {WEEKDAYS.map(d => <div key={d} className="weekday">{d}</div>)}
         {cells.map((n, i) => {
           if (n < 1 || n > length) return <div key={i} className="day day-blank" />
           const date = `${month}-${String(n).padStart(2, '0')}`
           const entries = byDay.get(date) ?? []
-          return <div key={i} role="gridcell" className={`day${date === now ? ' is-today' : ''}${date < now ? ' is-past' : ''}`}>
+          return <div key={i} className={`day${date === now ? ' is-today' : ''}${date < now ? ' is-past' : ''}`}>
             <span className="day-number">{n}</span>
-            {entries.slice(0, 3).map(({ o, kind }) => <Link key={o.id + kind} to={`/o/${o.id}`} className={`day-item day-${o.type}${kind === 'deadline' ? ' is-deadline' : ''}`} title={(kind === 'deadline' ? 'Дедлайн: ' : 'Початок: ') + o.title}>{o.title}</Link>)}
+            {entries.slice(0, 3).map(({ o, kind }) => <Link key={o.id + kind} to={`/o/${o.id}`} tabIndex={-1} className={`day-item day-${o.type}${kind === 'deadline' ? ' is-deadline' : ''}`} title={(kind === 'deadline' ? 'Дедлайн: ' : 'Початок: ') + o.title}>{o.title}</Link>)}
             {entries.length > 3 && <span className="day-more">ще {entries.length - 3}</span>}
           </div>
         })}
@@ -95,18 +95,23 @@ export function SourcesPage() {
   useTitle('Джерела')
   const { sources, updatedAt } = useApp()
   const sorted = [...sources].sort((a, b) => (b.count ?? 0) - (a.count ?? 0) || a.name.localeCompare(b.name, 'uk'))
+  const active = sorted.filter(s => (s.count ?? 0) > 0), idle = sorted.filter(s => !s.count)
+  const row = (s: Source) => <li key={s.id}>
+    <div><a href={s.url} target="_blank" rel="noreferrer">{s.name}</a>{s.description && <p>{s.description}</p>}</div>
+    <span className="source-count">{s.count ?? 0}</span>
+    <span className={`source-state state-${s.state ?? 'manual'}`}>{s.state ? stateText[s.state] ?? s.state : 'Додано вручну'}{s.updated ? `, ${dateLabel(s.updated)}` : ''}</span>
+  </li>
   const stamp = updatedAt ? new Intl.DateTimeFormat('uk-UA', { dateStyle: 'long', timeStyle: 'short', timeZone: 'Europe/Kyiv' }).format(new Date(updatedAt)) : ''
   return <CatalogGate>
     <div className="wrap page-head"><h1>Джерела</h1>
-      <p className="lede">Кожен запис має посилання на організатора. Каталог збирається автоматично з {sources.length} джерел{stamp ? `, останнє оновлення ${stamp} за Києвом` : ''}.</p></div>
+      <p className="lede">Кожен запис має посилання на організатора. Зараз записи дають {active.length} {plural(active.length, 'джерело', 'джерела', 'джерел')} з {sources.length}{stamp ? `, останнє оновлення ${stamp} за Києвом` : ''}.</p></div>
     <div className="wrap">
-      <ul className="sheet sources">
-        {sorted.map(s => <li key={s.id}>
-          <div><a href={s.url} target="_blank" rel="noreferrer">{s.name}</a>{s.description && <p>{s.description}</p>}</div>
-          <span className="source-count">{s.count ?? 0}</span>
-          <span className={`source-state state-${s.state ?? 'manual'}`}>{s.state ? stateText[s.state] ?? s.state : 'Додано вручну'}{s.updated ? `, ${dateLabel(s.updated)}` : ''}</span>
-        </li>)}
-      </ul>
+      <ul className="sheet sources">{active.map(row)}</ul>
+      {idle.length > 0 && <section className="sources-idle" aria-labelledby="idle-title">
+        <h2 id="idle-title">Без записів зараз</h2>
+        <p>Ці сайти ми перевіряємо щодня, але відкритих можливостей на них зараз немає або сторінка тимчасово недоступна. Щойно з’явиться оголошення, воно потрапить у каталог.</p>
+        <ul className="sheet sources">{idle.map(row)}</ul>
+      </section>}
     </div>
   </CatalogGate>
 }

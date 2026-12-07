@@ -7,7 +7,8 @@ from urllib.parse import urlsplit
 from .text import shorten, space, topics_for, youtube_link
 
 TYPES = {"olympiad", "contest", "hackathon", "course", "webinar", "program"}
-AUDIENCES = {"school", "student", "all"}
+# adult = 18+ only (most international hackathons and professional IT events)
+AUDIENCES = {"school", "student", "adult", "all"}
 SCOPES = {"regional", "national", "global"}
 FORMATS = {"online", "offline", "hybrid"}
 COSTS = {"free", "paid"}

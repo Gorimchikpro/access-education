@@ -1,5 +1,5 @@
 export type Type = 'olympiad' | 'contest' | 'hackathon' | 'course' | 'webinar' | 'program'
-export type Audience = 'school' | 'student' | 'all'
+export type Audience = 'school' | 'student' | 'adult' | 'all'
 export type Variant = { label: string; url?: string; grades?: [number, number] }
 export type Opp = {
   id: string; title: string; organizer: string; description?: string; url: string; source: string
@@ -24,7 +24,7 @@ export const types: Record<Type, { one: string; many: string }> = {
   program: { one: 'Програма', many: 'Програми й стипендії' },
 }
 export const typeOrder: Type[] = ['olympiad', 'contest', 'hackathon', 'course', 'webinar', 'program']
-export const audiences: Record<Audience, string> = { school: 'Школярам', student: 'Студентам', all: 'Усім охочим' }
+export const audiences: Record<Audience, string> = { school: 'Школярам', student: 'Студентам', adult: 'Від 18 років', all: 'Усім охочим' }
 export const formats = { online: 'Онлайн', offline: 'Наживо', hybrid: 'Онлайн і наживо' } as const
 export const scopes = { regional: 'Регіональний рівень', national: 'Україна', global: 'Міжнародний рівень' } as const
 export const modes = { individual: 'Подаєшся сам', team: 'Подається команда', school: 'Реєструє школа або вчитель', either: 'Сам або через школу' } as const
@@ -66,18 +66,19 @@ export function gradesLabel(o: Opp) {
   return ''
 }
 
-export type Status = 'open' | 'upcoming' | 'ongoing' | 'closed'
+export type Status = 'open' | 'upcoming' | 'tba' | 'ongoing' | 'closed'
 export function status(o: Opp, now = today()): Status {
   const last = o.end ?? o.deadline
   // Registration that has closed counts as closed even if the event itself is still ahead.
   if (o.state === 'closed' || (o.deadline && o.deadline < now) || (last && last < now)) return 'closed'
   if (o.opens && o.opens > now) return 'upcoming'
   if (o.start && o.start > now && !o.deadline) return 'upcoming'
-  if (!o.deadline && !o.start && !o.end) return 'ongoing'
+  // Olympiads, contests and hackathons always have dates; without them the organiser has not announced them yet.
+  if (!o.deadline && !o.start && !o.end) return ['olympiad', 'contest', 'hackathon'].includes(o.type) ? 'tba' : 'ongoing'
   if (o.type === 'course' && !o.deadline && (!o.start || o.start <= now)) return 'ongoing'
   return 'open'
 }
-export const statusLabels: Record<Status, string> = { open: 'Можна податися', upcoming: 'Незабаром', ongoing: 'Доступно будь-коли', closed: 'Завершено' }
+export const statusLabels: Record<Status, string> = { open: 'Можна податися', upcoming: 'Незабаром', tba: 'Дати уточнюються', ongoing: 'Доступно будь-коли', closed: 'Завершено' }
 
 /** The one date that matters most right now, shown in the notebook margin. */
 export function keyDate(o: Opp, now = today()): { date: string; label: string } | null {
@@ -131,7 +132,13 @@ export function fitsGrade(o: Opp, grade: number) {
   if (o.grades) return o.grades[0] <= grade && grade <= o.grades[1]
   if (o.gradeOptions) return o.gradeOptions.includes(grade)
   if (o.age) return o.age[0] <= grade + 7 && grade + 6 <= o.age[1]
-  return o.audience !== 'student'
+  return o.audience !== 'student' && o.audience !== 'adult'
+}
+
+/** Students also see 18+ events; everyone sees events open to all. */
+export function forAudience(o: Opp, audience: Audience) {
+  if (o.audience === audience || (audience !== 'all' && o.audience === 'all')) return true
+  return audience === 'student' && o.audience === 'adult'
 }
 
 export type Filters = {
@@ -175,7 +182,7 @@ export function applyFilters(items: Opp[], f: Filters, now = today()) {
     const s = status(o, now)
     if (!f.past && s === 'closed') return false
     if (f.types.length && !f.types.includes(o.type)) return false
-    if (f.audience && o.audience !== f.audience && !(f.audience !== 'all' && o.audience === 'all')) return false
+    if (f.audience && !forAudience(o, f.audience)) return false
     if (f.format === 'online' && o.format === 'offline') return false
     if (f.format === 'offline' && (o.format ?? 'online') === 'online') return false
     if (f.scope === 'ukraine' && o.scope === 'global') return false
@@ -188,14 +195,17 @@ export function applyFilters(items: Opp[], f: Filters, now = today()) {
   })
 }
 
-const rank: Record<Status, number> = { open: 0, upcoming: 1, ongoing: 2, closed: 3 }
+const rank: Record<Status, number> = { open: 0, upcoming: 1, tba: 2, ongoing: 3, closed: 4 }
+/** 0: Ukrainian or hand-picked, 1: found automatically abroad, 2: adults only. */
+export const relevance = (o: Opp) => o.audience === 'adult' ? 2 : o.scope === 'global' && o.discovered ? 1 : 0
 export function sortItems(items: Opp[], sort: Filters['sort'], now = today()) {
   const when = (o: Opp) => keyDate(o, now)?.date ?? '9999'
   return [...items].sort((a, b) => {
     if (sort === 'new') return b.added.localeCompare(a.added) || when(a).localeCompare(when(b))
     if (sort === 'date') return when(a).localeCompare(when(b)) || a.title.localeCompare(b.title, 'uk')
-    // smart: things you can act on soon first, curated before discovered, courses after dated events
-    return rank[status(a, now)] - rank[status(b, now)] || when(a).localeCompare(when(b)) ||
+    // smart: past last, then what suits a Ukrainian pupil, then things you can act on soon, curated before discovered
+    const sa = status(a, now), sb = status(b, now)
+    return Number(sa === 'closed') - Number(sb === 'closed') || relevance(a) - relevance(b) || rank[sa] - rank[sb] || when(a).localeCompare(when(b)) ||
       Number(Boolean(a.discovered)) - Number(Boolean(b.discovered)) || a.title.localeCompare(b.title, 'uk')
   })
 }

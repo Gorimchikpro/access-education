@@ -135,6 +135,41 @@ def devpost_dates(text):
 DEVPOST_CLASSWORK = re.compile(r"senior design|capstone|\bclass of\b|\bcourse\b|\bsemester\b|\bhomework\b|(?-i:\b[A-Z]{2,4}[ -]?(?!20\d\d)\d{3,4}[A-Z]?\b)|internal|employees only", re.I)
 
 
+DEVPOST_TEENS = re.compile(r"high ?school|\bteens?\b|\byouth\b|middle school|k-12|secondary school|\bhs\b|under 18|ages? 1[3-7]", re.I)
+UKRAINE = re.compile(r"ukrain|україн|kyiv|київ|kiev|lviv|львів|kharkiv|харків|odesa|одеса|dnipro|дніпро", re.I)
+DEVPOST_ELIGIBILITY = {
+    "adult": "Devpost зазвичай допускає лише повнолітніх (18+), а деякі хакатони обмежують країни участі. "
+             "Перевір блок «Who can participate» на сторінці хакатону.",
+    "school": "Хакатон для школярів. Вікові умови й країни участі перевір у блоці «Who can participate» на сторінці хакатону.",
+}
+DEVPOST_THEMES = {
+    "Machine Learning/AI": "штучний інтелект", "Beginner Friendly": "для початківців", "Web": "веброзробка",
+    "Mobile": "мобільні застосунки", "Gaming": "ігри", "Education": "освіта", "Social Good": "соціальні проєкти",
+    "Health": "здоров’я", "Fintech": "фінтех", "Blockchain": "блокчейн", "Cybersecurity": "кібербезпека",
+    "Design": "дизайн", "Productivity": "продуктивність", "Enterprise": "рішення для бізнесу", "Open Ended": "вільна тема",
+    "IoT": "інтернет речей", "AR/VR": "AR/VR", "Low/No Code": "no-code", "Databases": "бази даних", "DevOps": "DevOps",
+    "Communication": "комунікації", "Lifehacks": "лайфхаки", "Music/Art": "музика й мистецтво", "Quantum": "квантові обчислення",
+    "Robotic Process Automation": "автоматизація", "Voice skills": "голосові асистенти", "E-commerce/Retail": "електронна комерція",
+    "Government": "держсервіси", "Hardware": "апаратні проєкти", "Space": "космос", "Sustainability": "сталий розвиток",
+    "Environment": "екологія", "Science": "наука", "Animals": "тварини", "Graphics": "графіка", "Video": "відео",
+}
+
+
+def devpost_summary(online, audience, themes, prize, registrations):
+    kind = "Онлайн-хакатон" if online else "Хакатон"
+    who = " для школярів" if audience == "school" else " для повнолітніх учасників"
+    text = kind + who
+    topics = [DEVPOST_THEMES[t] for t in themes if t in DEVPOST_THEMES][:4]
+    if topics:
+        text += ". Теми: " + ", ".join(topics)
+    text += "."
+    if prize and re.search(r"[1-9]", prize):
+        text += f" Призовий фонд {prize}."
+    if registrations and int(registrations) >= 20:
+        text += f" Зареєструвалося {int(registrations)} учасників."
+    return text
+
+
 def organizer_name(value):
     name = space(value or "")
     if not name or name != name.lower():
@@ -169,22 +204,25 @@ def parse_devpost(items, source, ctx):
             continue
         place = (h.get("displayed_location") or {}).get("location") or ""
         online = place.lower() == "online"
+        if not online and not UKRAINE.search(place):
+            continue  # in-person events abroad are out of reach for the catalog's readers
         themes = [t["name"] for t in h.get("themes", []) if t.get("name")]
         prize = space(re.sub(r"<[^>]+>", "", unescape(h.get("prize_amount") or "")))
-        audience = "school" if re.search(r"high school|teen|secondary", title, re.I) else \
-                   "student" if re.search(r"student|university|college|campus", title, re.I) else "all"
+        # Devpost pages, where age and country rules are listed, refuse automated readers, and
+        # Devpost's standard rules admit only participants above the age of majority. Unless the
+        # title says the event is for teenagers, treat it as 18+.
+        audience = "school" if DEVPOST_TEENS.search(title) else "adult"
         image = h.get("thumbnail_url") or ""
         if image.startswith("//"):
             image = "https:" + image
-        summary = ("Онлайн-хакатон" if online else "Хакатон") + " на Devpost"
-        if themes:
-            summary += ". Теми: " + ", ".join(themes[:4])
         row = base(source, url, ctx, f"devpost-{h['id']}", title=title, type="hackathon",
                    organizer=organizer_name(h.get("organization_name")) or "Devpost",
-                   description=summary + ".", tags=topics_for(title, " ".join(themes)) or ["Програмування"],
+                   description=devpost_summary(online, audience, themes, prize, h.get("registrations_count")),
+                   tags=topics_for(title, " ".join(themes)) or ["Програмування"],
                    scope="global", format="online" if online else "offline", cost="free", audience=audience,
                    state="open" if h.get("open_state") == "open" else "upcoming",
-                   deadline=end, registration=url, applicationMode="either", language="Англійська")
+                   deadline=end, registration=url, language="Англійська",
+                   eligibility=DEVPOST_ELIGIBILITY[audience])
         if start and start <= end:
             row["opens"] = start
         if not online and place:
@@ -230,7 +268,8 @@ def mlh(ctx, source, options):
     season = mlh_season(ctx.today)
     page = ctx.fetch.get(f"https://mlh.io/seasons/{season}/events", source_html=True)
     rows = parse_mlh(page.text, source, ctx)
-    if not rows:
+    if not rows and '"startsAt"' not in page.text:
+        # No rows is fine when every event is in person abroad; no event data at all means the page changed.
         raise ValueError("no MLH events found in page data")
     return rows, []
 
@@ -250,13 +289,16 @@ def parse_mlh(text, source, ctx):
         fmt = {"physical": "offline", "virtual": "online", "digital": "online", "hybrid": "hybrid"}.get(event.get("formatType"), "offline")
         venue = event.get("venueAddress") or {}
         location = space(event.get("location") or ", ".join(v for v in (venue.get("city"), venue.get("country")) if v))
+        if fmt == "offline" and not UKRAINE.search(location):
+            continue  # in-person student hackathons abroad are out of reach for the catalog's readers
         image = event.get("backgroundUrl") or event.get("logoUrl") or ""
         row = base(source, link, ctx, "mlh-" + re.sub(r"[^a-z0-9-]", "", event.get("slug", "").lower())[:60],
                    title=space(event["name"]), type="hackathon", organizer="Major League Hacking",
-                   description=("Онлайн-хакатон" if fmt == "online" else "Студентський хакатон") + " з мережі Major League Hacking.",
+                   description={"online": "Онлайн-хакатон", "hybrid": "Гібридний хакатон"}.get(fmt, "Хакатон") + " для студентів з мережі Major League Hacking.",
+                   eligibility="Хакатони MLH розраховані на студентів; більшість приймає учасників від 18 років. Умови вказані на сторінці події.",
                    tags=topics_for(event["name"], " ".join((event.get("customFields") or {}).get("hackathon_focus") or [])) or ["Програмування"],
                    scope="global", format=fmt, cost="free", audience="student", state="upcoming" if start > ctx.today else "open",
-                   start=start, end=end, registration=link, applicationMode="either", language="Англійська", series="MLH")
+                   start=start, end=end, registration=link, language="Англійська", series="MLH")
         if fmt != "online" and location:
             row["location"] = location
         if image.startswith("https://"):

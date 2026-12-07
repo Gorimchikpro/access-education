@@ -14,7 +14,15 @@ from . import Skip, base, make_record_id, plugin
 from .ukraine import follow
 from ..extract import FREE, IGNORE, SUBJECT, WEBINAR, HACKATHON, kind_of
 from ..net import Html
-from ..text import MONTH, convert, host_of, shorten, space, topics_for, youtube_link
+from ..text import MONTH, SCHOOL, STUDENT, convert, host_of, shorten, space, topics_for, youtube_link
+
+def dou_audience(heading, text):
+    """DOU is a calendar for IT professionals: events are for adults unless they say otherwise."""
+    probe = f"{heading} {text[:1500]}"
+    if re.search(SCHOOL, probe, re.I):
+        return "school"
+    return "student" if re.search(STUDENT, probe, re.I) else "adult"
+
 
 NOTICE = re.compile(r"школяр|учн|старшоклас|студент|реєстрац|заявк|запрошу|register|apply|school|students|20\d{2}", re.I)
 
@@ -131,7 +139,7 @@ def dou_calendar(ctx, source, options):
         row = base(source, url, ctx, make_record_id("dou", url), title=heading, type=kind, organizer="DOU",
                    description=description or "Онлайн-подія з IT-календаря DOU.", tags=topics_for(heading, text[:600]) or ["Програмування"],
                    scope="national", format="online" if online else "offline", start=start, end=end,
-                   state="upcoming", audience="all", language="Українська", registration=url, series="IT-події DOU")
+                   state="upcoming", audience=dou_audience(heading, text), language="Українська", registration=url, series="IT-події DOU")
         if free:
             row["cost"] = "free"
         elif paid:
