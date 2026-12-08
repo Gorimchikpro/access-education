@@ -144,12 +144,6 @@
     "status": "pending_review"
   },
   {
-    "url": "https://kman.kyiv.ua/ua/II-etap-Konkursu-zakhistu",
-    "title": "ІІ етап Конкурсу-захисту (міський)",
-    "source": "kman",
-    "status": "pending_review"
-  },
-  {
     "url": "https://kman.kyiv.ua/ua/III-etap-Konkursu-zakhistu",
     "title": "ІІІ етап Конкурсу-захисту (всеукраїнський)",
     "source": "kman",
@@ -338,6 +332,18 @@
   {
     "url": "https://kpi.ua/2020-olimp",
     "title": "Всеукраїнські олімпіади з хімії, математики, фізики та біології для вступників скасовано",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/2026-12-fmf",
+    "title": "Аспірант КПІ здобув стипендію Міжнародного математичного союзу!",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/2026-12-univ",
+    "title": "КПІ ім. Ігоря Сікорського посилює управлінську спроможність і розвиває академічне лідерство",
     "source": "kpi",
     "status": "pending_review"
   },
