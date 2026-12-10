@@ -150,6 +150,12 @@
     "status": "pending_review"
   },
   {
+    "url": "https://kman.kyiv.ua/ua/II-etap-Konkursu-zakhistu",
+    "title": "ІІ етап Конкурсу-захисту (міський)",
+    "source": "kman",
+    "status": "pending_review"
+  },
+  {
     "url": "https://kman.kyiv.ua/ua/III-etap-Konkursu-zakhistu",
     "title": "ІІІ етап Конкурсу-захисту (всеукраїнський)",
     "source": "kman",
@@ -230,6 +236,12 @@
   {
     "url": "https://kman.kyiv.ua/ua/mizhnarodni-konkursy",
     "title": "Міжнародні конкурси",
+    "source": "kman",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kman.kyiv.ua/ua/novyny/Pershii-nacionalnii-konkurs-Planet-Pulse-Check",
+    "title": "Перший національний конкурс Planet Pulse Check 10 Грудня 2026 Відбувся перший національний конкурс Planet Pulse Check у межах всеукраїнського проєкту Innovation Days від Ukrainian Future Ukrainian Future Incubator.",
     "source": "kman",
     "status": "pending_review"
   },
@@ -338,6 +350,12 @@
   {
     "url": "https://kpi.ua/2020-olimp",
     "title": "Всеукраїнські олімпіади з хімії, математики, фізики та біології для вступників скасовано",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/2026-11-kpischool",
+    "title": "KPISchool - школа для тих, хто прагне стати інженером",
     "source": "kpi",
     "status": "pending_review"
   },
