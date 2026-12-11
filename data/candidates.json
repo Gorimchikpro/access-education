@@ -6,6 +6,18 @@
     "status": "pending_review"
   },
   {
+    "url": "https://oipopp.ed-sp.net/node/83300",
+    "title": "СТАРТУЄМО! Всеукраїнський етап Міжнародного математичного конкурсу «Кенгуру 2026–2027» розпочинається!",
+    "source": "cherkasy-ippo",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://oipopp.ed-sp.net/node/83301",
+    "title": "НА ЧЕРКАЩИНІ СТАРТУВАВ І ТУР ВСЕУКРАЇНСЬКОГО КОНКУРСУ «УЧИТЕЛЬ РОКУ – 2027»",
+    "source": "cherkasy-ippo",
+    "status": "pending_review"
+  },
+  {
     "url": "https://checkpointhacks.org",
     "title": "checkpoint 1 — games for good January 8–10, 2027",
     "source": "hack-club-calendar",
@@ -146,12 +158,6 @@
   {
     "url": "https://kman.kyiv.ua/ua/I-etap-Konkursu-zakhistu",
     "title": "І етап Конкурсу-захисту (районний)",
-    "source": "kman",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://kman.kyiv.ua/ua/II-etap-Konkursu-zakhistu",
-    "title": "ІІ етап Конкурсу-захисту (міський)",
     "source": "kman",
     "status": "pending_review"
   },
@@ -384,6 +390,12 @@
     "status": "pending_review"
   },
   {
+    "url": "https://kpi.ua/2026-borychenko-iee",
+    "title": "Викладачка КПІ Олена Бориченко перемогла в номінації «Освітянка року» конкурсу «Жінки української енергетики – 2026»",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
     "url": "https://kpi.ua/academic-integrity",
     "title": "Академічна доброчесність",
     "source": "kpi",
@@ -404,6 +416,12 @@
   {
     "url": "https://kpi.ua/index%2Ephp/2026-aic",
     "title": "Міжнародний конкурс студентських наукових робіт зі штучного інтелекту 2026 року: інноваційні ідеї, дослідження та молоді таланти 🎥",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/index%2Ephp/2026-au",
+    "title": "Українські школярі — на Міжнародній олімпіаді з кібербезпеки та ШІ в Сіднеї",
     "source": "kpi",
     "status": "pending_review"
   },
