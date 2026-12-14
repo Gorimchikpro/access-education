@@ -396,6 +396,12 @@
     "status": "pending_review"
   },
   {
+    "url": "https://kpi.ua/2026-shtns",
+    "title": "У КПІ ім. Ігоря Сікорського розпочали реалізацію проєкту \"Школа тренерів національного спротиву КПІ\"",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
     "url": "https://kpi.ua/academic-integrity",
     "title": "Академічна доброчесність",
     "source": "kpi",
@@ -528,6 +534,12 @@
     "status": "pending_review"
   },
   {
+    "url": "https://man.gov.ua/about/news/inventorua-2026-hto-peremig-u-vseukrayinsskomu-konkursi-yunih-vinahidnikiv",
+    "title": "14.12.2026 InventorUA-2026: хто переміг у всеукраїнському конкурсі юних винахідників",
+    "source": "man",
+    "status": "pending_review"
+  },
+  {
     "url": "https://man.gov.ua/about/news/nacionalsnij-centr-mala-akademiya-nauk-ukrayini-ta-rada-zemlyactv-oblastej-i-regioniv-ukrayini-ob-yednuyuts-zusillya-zadlya-pidtrimki-obdarovanoyi-molodi",
     "title": "04.12.2026 Національний центр «Мала академія наук України» та Рада земляцтв областей і регіонів України об’єднують зусилля задля підтримки обдарованої молоді",
     "source": "man",
@@ -560,6 +572,12 @@
   {
     "url": "https://chernihiv-man.com/%d0%bc%d0%b5%d1%82%d0%be%d0%b4%d0%b8%d1%87%d0%bd%d1%96-%d1%80%d0%b5%d0%ba%d0%be%d0%bc%d0%b5%d0%bd%d0%b4%d0%b0%d1%86%d1%96%d1%97-%d0%b4%d0%bb%d1%8f-%d0%bf%d1%96%d0%b4%d0%b3%d0%be%d1%82%d0%be%d0%b2/",
     "title": "МЕТОДИЧНІ РЕКОМЕНДАЦІЇ ДЛЯ ПІДГОТОВКИ ДО ОЛІМПІАД В 2026/2027 Н.Р.",
+    "source": "man-chernihiv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://chernihiv-man.com/%d0%be%d0%bb%d1%96%d0%bc%d0%bf%d1%96%d0%b0%d0%b4%d0%bd%d0%b8%d0%b9-%d0%bc%d0%b0%d1%80%d0%b0%d1%84%d0%be%d0%bd-%d1%82%d1%80%d0%b8%d0%b2%d0%b0%d1%94/",
+    "title": "ОЛІМПІАДНИЙ МАРАФОН ТРИВАЄ!",
     "source": "man-chernihiv",
     "status": "pending_review"
   },
@@ -698,6 +716,12 @@
   {
     "url": "https://oman.lviv.ua/turnyr-ynuh-istorykiv-2026/",
     "title": "Турнір юних істориків імені Богдана Сольчаника – 2026",
+    "source": "man-lviv",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://oman.lviv.ua/vagom/",
+    "title": "🏆Вагомі здобутки манівців львівщини на всеукраїнському конкурсі «INVENTORUA – 2026»",
     "source": "man-lviv",
     "status": "pending_review"
   },
@@ -872,6 +896,12 @@
   {
     "url": "https://nenc.gov.ua/wp-content/uploads/2026/09/Krok_do_znan2027.pdf",
     "title": "Положення про організацію і проведення Всеукраїнської інтернет-олімпіади “Крок до знань” у 2026/2027 навчальному році",
+    "source": "nenc",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://nenc.gov.ua/wp-content/uploads/2026/12/2026-12-390.pdf",
+    "title": "фінал Всеукраїнського конкурсу учнівської молоді «Атланти бізнесу» у 2027 році",
     "source": "nenc",
     "status": "pending_review"
   },
