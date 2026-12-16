@@ -156,6 +156,12 @@
     "status": "pending_review"
   },
   {
+    "url": "https://osvita.khm.gov.ua/startuvav-i-etap-konkursu-man-podano-226-uchnivskyh-doslidzhen/",
+    "title": "СТАРТУВАВ І ЕТАП КОНКУРСУ МАН. ПОДАНО 226 УЧНІВСЬКИХ ДОСЛІДЖЕНЬ",
+    "source": "khmelnytskyi-don",
+    "status": "pending_review"
+  },
+  {
     "url": "https://kman.kyiv.ua/ua/I-etap-Konkursu-zakhistu",
     "title": "І етап Конкурсу-захисту (районний)",
     "source": "kman",
@@ -434,6 +440,12 @@
   {
     "url": "https://kpi.ua/index%2Ephp/2026-circuit_theory",
     "title": "Вітаємо переможців ХIX олімпіади з теорії електронних кіл \"ТЕК`2026\" !!!",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/index%2Ephp/2026-shtns",
+    "title": "У КПІ ім. Ігоря Сікорського розпочали реалізацію проєкту \"Школа тренерів національного спротиву КПІ\"",
     "source": "kpi",
     "status": "pending_review"
   },
