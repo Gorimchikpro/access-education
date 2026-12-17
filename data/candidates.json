@@ -450,8 +450,26 @@
     "status": "pending_review"
   },
   {
+    "url": "https://kpi.ua/index%2Ephp/academic-integrity",
+    "title": "Академічна доброчесність",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/index%2Ephp/sc",
+    "title": "Sikorsky Challenge",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
     "url": "https://kpi.ua/index%2Ephp/web_mobilnist",
     "title": "🕔 Дайджест актуальних подій та конкурсів від Відділу академічної мобільності",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/index%2ephp/2026-shtns",
+    "title": "У КПІ ім. Ігоря Сікорського розпочали реалізацію проєкту \"Школа тренерів національного спротиву КПІ\"",
     "source": "kpi",
     "status": "pending_review"
   },
