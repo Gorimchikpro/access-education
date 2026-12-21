@@ -288,6 +288,12 @@
     "status": "pending_review"
   },
   {
+    "url": "https://kman.kyiv.ua/ua/podiyi/Akademichna-dobrochesnist-u-naukovikh-doslidzhennyakh-v-umovakh-rozvitku-tekhnolohii-shtuchnoho-intelektu",
+    "title": "07 Січня 2027 16:00 - Онлайн-семінар \"Академічна доброчесність у наукових дослідженнях в умовах розвитку технологій штучного інтелекту\"",
+    "source": "kman",
+    "status": "pending_review"
+  },
+  {
     "url": "https://kman.kyiv.ua/ua/pro-akademiyu",
     "title": "Про академію",
     "source": "kman",
@@ -422,6 +428,12 @@
   {
     "url": "https://kpi.ua/best-textbooks-competition",
     "title": "Конкурс на кращі підручники",
+    "source": "kpi",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kpi.ua/board-job",
+    "title": "✅ Оголошується конкурс на заміщення посад",
     "source": "kpi",
     "status": "pending_review"
   },
