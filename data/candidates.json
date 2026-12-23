@@ -612,6 +612,12 @@
     "status": "pending_review"
   },
   {
+    "url": "https://man.gov.ua/about/news/vifleyemsskij-vogons-miru-vzhe-j-u-malij-akademiyi-nauk-ukrayini",
+    "title": "22.12.2026 Вифлеємський вогонь миру — вже й у Малій академії наук України 🕯️",
+    "source": "man",
+    "status": "pending_review"
+  },
+  {
     "url": "https://man.gov.ua/about/news/yuni-ukrayinsski-vcheni-v-parizhi-yak-vidbulasya-mizhnarodna-akademiya-molodih-doslidnikiv",
     "title": "02.12.2026 Юні українські вчені в Парижі: як відбулася Міжнародна академія молодих дослідників",
     "source": "man",
@@ -1251,6 +1257,12 @@
     "url": "https://olimp.oa.edu.ua/user/profile.php?id=7100",
     "title": "Острозької академії Братство спудеїв Викладач",
     "source": "oa",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://osvita-omr.gov.ua/odeski-shkoliari-vypusknyky-akademii-molodykh-lideriv/",
+    "title": "Одеські школярі – випускники Академії молодих лідерів",
+    "source": "odesa-don",
     "status": "pending_review"
   },
   {
