@@ -301,7 +301,7 @@
   },
   {
     "url": "https://kman.kyiv.ua/ua/podiyi/Lektorii-Istoriya-podii-ludi-Tema-Yak-kozaki-Rizdvo-svyatkuvali",
-    "title": "29 Грудня 2026 16:00 - Лекторій «Історія, події, люди». Тема: «Як козаки Різдво святкували»",
+    "title": "29 Грудня 2026 14:00 - Лекторій «Історія, події, люди». Тема: «Як козаки Різдво святкували»",
     "source": "kman",
     "status": "pending_review"
   },
@@ -1280,6 +1280,12 @@
   {
     "url": "https://osvita-omr.gov.ua/odeski-shkoliari-vypusknyky-akademii-molodykh-lideriv/",
     "title": "Одеські школярі – випускники Академії молодих лідерів",
+    "source": "odesa-don",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://osvita-omr.gov.ua/shkola-rezervu-kerivnykh-kadriv-2027-rozpochala-robotu/",
+    "title": "Школа резерву керівних кадрів 2027 розпочала роботу",
     "source": "odesa-don",
     "status": "pending_review"
   },
