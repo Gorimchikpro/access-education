@@ -168,6 +168,12 @@
     "status": "pending_review"
   },
   {
+    "url": "https://osvita.khm.gov.ua/naczionalna-akademiya-naczionalnoyi-gvardiyi-ukrayiny-zaproshuye-abituriyentiv/",
+    "title": "НАЦІОНАЛЬНА АКАДЕМІЯ НАЦІОНАЛЬНОЇ ГВАРДІЇ УКРАЇНИ ЗАПРОШУЄ АБІТУРІЄНТІВ",
+    "source": "khmelnytskyi-don",
+    "status": "pending_review"
+  },
+  {
     "url": "https://osvita.khm.gov.ua/startuvav-i-etap-konkursu-man-podano-226-uchnivskyh-doslidzhen/",
     "title": "СТАРТУВАВ І ЕТАП КОНКУРСУ МАН. ПОДАНО 226 УЧНІВСЬКИХ ДОСЛІДЖЕНЬ",
     "source": "khmelnytskyi-don",
@@ -176,6 +182,12 @@
   {
     "url": "https://kman.kyiv.ua/ua/I-etap-Konkursu-zakhistu",
     "title": "І етап Конкурсу-захисту (районний)",
+    "source": "kman",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kman.kyiv.ua/ua/II-etap-Konkursu-zakhistu",
+    "title": "ІІ етап Конкурсу-захисту (міський)",
     "source": "kman",
     "status": "pending_review"
   },
@@ -270,6 +282,12 @@
     "status": "pending_review"
   },
   {
+    "url": "https://kman.kyiv.ua/ua/novyny/Stipendiati-Prezidenta-Ukraini-2026-Devyatiklasniki",
+    "title": "Стипендіати Президента України – 2026! Дев’ятикласники 30 Грудня 2026 Продовжуємо знайомити вас із юними талантами столиці, які цьогоріч отримуватимуть стипендію Президента України! Сьогодні в центрі уваги – 12 дев’ятикласників!",
+    "source": "kman",
+    "status": "pending_review"
+  },
+  {
     "url": "https://kman.kyiv.ua/ua/podiyi/1700-Orhanizaciya-ta-provedennya-prosvitnickikh-zustrichei-Shkola-unoho-diplomata-dlya-vikhovanciv-studii-VunderMANi2",
     "title": "09 Грудня 2026 17:00 - Організація та проведення просвітницьких зустрічей \"Школа юного дипломата\" (для вихованців студії ВундерМАНи)",
     "source": "kman",
@@ -302,6 +320,12 @@
   {
     "url": "https://kman.kyiv.ua/ua/podiyi/Lektorii-Istoriya-podii-ludi-Tema-Yak-kozaki-Rizdvo-svyatkuvali",
     "title": "29 Грудня 2026 14:00 - Лекторій «Історія, події, люди». Тема: «Як козаки Різдво святкували»",
+    "source": "kman",
+    "status": "pending_review"
+  },
+  {
+    "url": "https://kman.kyiv.ua/ua/podiyi/Zimova-naukovo-profilna-shkola-za-napryamom-Matematika_2026",
+    "title": "24 Грудня 2026 — 30 Грудня 2026 Зимова науково-профільна школа за напрямом «Математика»",
     "source": "kman",
     "status": "pending_review"
   },
@@ -1280,12 +1304,6 @@
   {
     "url": "https://osvita-omr.gov.ua/odeski-shkoliari-vypusknyky-akademii-molodykh-lideriv/",
     "title": "Одеські школярі – випускники Академії молодих лідерів",
-    "source": "odesa-don",
-    "status": "pending_review"
-  },
-  {
-    "url": "https://osvita-omr.gov.ua/shkola-rezervu-kerivnykh-kadriv-2027-rozpochala-robotu/",
-    "title": "Школа резерву керівних кадрів 2027 розпочала роботу",
     "source": "odesa-don",
     "status": "pending_review"
   },
